@@ -2,6 +2,8 @@
 
 Status: proposal only. The patch in this folder is not applied to any operative rulebook file.
 
+Rulings recorded: findings 2, 4 and 5. Open: findings 1, 3, 6, 7, 8 and 9, and flag F1.
+
 ## Scope and baseline
 - Scope: worked examples in the core rulebook and all its includes. Excluded: Testament of Dust, drafts, PDFs.
 - Baseline: main at 4537df06f483511da9b405f27f07c416ffd9c966 plus `priority-1-action-sequence.patch` and `priority-1-action-sequence-addendum.patch` (review branch `fix/core-action-sequence-priority-1`).
@@ -26,7 +28,7 @@ Status: proposal only. The patch in this folder is not applied to any operative 
 - Current wording: "Kade can give the GM 1 Woe to cancel it, spend 1 surplus Power to reduce it to nothing (leaving the clock one segment short), Resist it, or accept it."
 - Problem: 4 Power and a 4-segment clock leave no surplus. Taking Power from the clock to mitigate is what §2.6 forbids.
 - Proposed wording: "Kade first chooses whether to give the GM 1 Woe to cancel it. If he doesn't, all 4 Power stays reserved for the clock, so he has no surplus to mitigate with. He can then spend his second Effort (1 Mētis) for +1 Power and use it to reduce the complication to nothing, Resist it once, or accept it (@core-doubles)."
-- Decision needed: confirm the order Woe buyoff, then Effort, then Resist or accept.
+- Ruling (2026-12-10): approved. The order is Woe buyoff, then Effort, then Resist or accept. Patch unchanged.
 
 ### 3. Compel target (§13)
 - Location: §13, the compel.
@@ -45,7 +47,7 @@ Status: proposal only. The patch in this folder is not applied to any operative 
 - Proposed wording: "The first guard is Established (Grit 5, Guard +1) and the second is Minor (Grit 3, Guard +0). Their Grit gives their side"; "The second guard's Complication die shows 4 and its ordinary die 6; its Best rating, Defend +3, gives 13."
 - Mechanical impact: none. The total is still 13 and 4 < 6 is still a Failure with a Benefit.
 - Possible readings: (a) recommended, change the die; (b) keep die 5 with Defend +3 for 12. Mira then wins by 3 for 3 Power, which leaves the guards at 4 and changes every later total.
-- Decision needed: (a) or (b).
+- Ruling (2026-12-10): reading (a). Change the die as proposed. Patch unchanged.
 
 ### 5. Kade's tags (§13, §13.1)
 - Location: §13 setup; §13.1 volley 1.
@@ -55,7 +57,7 @@ Status: proposal only. The patch in this folder is not applied to any operative 
 - Problem: *knows this district* isn't one of Kade's tags.
 - Proposed wording: use the Furcifer tag *I Belong Where No One Looks*, and call *quiet boots* his gear tag.
 - Possible readings: (a) recommended, the Furcifer tag; (b) keep it and say it was bought with an Advance.
-- Decision needed: (a) or (b).
+- Ruling (2026-12-10): reading (a). Use the Furcifer tag *I Belong Where No One Looks* and call *quiet boots* a gear tag. Patch unchanged.
 
 ### 6. Terror (§13, §13.1)
 - Location: §13 spirit's lash; §13.1 aftermath.

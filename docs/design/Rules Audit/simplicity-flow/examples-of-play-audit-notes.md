@@ -2,7 +2,7 @@
 
 Status: proposal only. The patch in this folder is not applied to any operative rulebook file.
 
-Rulings recorded: findings 2, 4 and 5. Open: findings 1, 3, 6, 7, 8 and 9, and flag F1.
+Rulings recorded: all findings, flag F1 and the optional additions (2026-12-10). Awaiting approval to apply.
 
 ## Scope and baseline
 - Scope: worked examples in the core rulebook and all its includes. Excluded: Testament of Dust, drafts, PDFs.
@@ -20,6 +20,7 @@ Rulings recorded: findings 2, 4 and 5. Open: findings 1, 3, 6, 7, 8 and 9, and f
 - Problem: a Furcifer starts with Mētis Edge 2, so Edge 1 isn't possible.
 - Proposed wording: "(Mētis Edge 2)"; "3 − 2 Edge = 1 Mētis"; "spends another 1 Mētis".
 - Mechanical impact: Kade spends less Mētis. Other totals are unchanged.
+- Ruling (2026-12-10): approved as proposed. Patch unchanged.
 
 ### 2. Alternative complication mitigation (§13)
 - Location: §13, the alternative-complication bullet.
@@ -37,6 +38,7 @@ Rulings recorded: findings 2, 4 and 5. Open: findings 1, 3, 6, 7, 8 and 9, and f
 - Current wording: "the GM compels #emph[Reckless];:"
 - Problem: Reckless is a Descriptor, not a tag. Its tag *First Into Trouble* has the compel "You enter danger before your allies are ready".
 - Proposed wording: "the GM compels #emph[First Into Trouble], one of Kade's #emph[Reckless] tags:", and add (@core-tyche-points) after "the GM gains no Woe for it".
+- Ruling (2026-12-10): approved as proposed. Patch unchanged.
 
 ### 4. Guards' stats (§13.1)
 - Location: §13.1 setup and the second guard's Defend roll.
@@ -67,13 +69,14 @@ Rulings recorded: findings 2, 4 and 5. Open: findings 1, 3, 6, 7, 8 and 9, and f
 - Problem: "treated" is for lasting injuries. The status also had no scope or removal condition.
 - Proposed wording: "lashes out with #emph[terror −3] --- personal status, tier 3 --- facing or acting against the spirit --- ends when the spirit's influence ends."; "Kade's #emph[terror −1] ended with the spirit's influence, its recorded removal condition (@core-rest-recovery)."
 - Possible readings: (a) recommended, it ends with its cause; (b) an ally's routine care removes the last tier.
-- Decision needed: (a) or (b).
+- Ruling (2026-12-10): reading (a). Patch unchanged.
 
 ### 7. Entangled notation (§10.6)
 - Location: chapter-2.10-conflict-system.typ.
 - Type: style (STYLE-GUIDE signed notation).
 - Current wording: "#emph[Entangled] --- harmful status 2 ---"
 - Proposed wording: "#emph[entangled −2] --- personal status, tier 2 ---"
+- Ruling (2026-12-10): approved as proposed. Patch unchanged.
 
 ### 8. Module D event Condition
 - Location: chapter-3-module-d-downtime.typ, worked example.
@@ -81,6 +84,7 @@ Rulings recorded: findings 2, 4 and 5. Open: findings 1, 3, 6, 7, 8 and 9, and f
 - Current wording: "(#emph[Short-Handed];)"; "Brannock rolls Craft, the companion Helps"
 - Proposed wording: "(#emph[short-handed 2], hindering Recuperate and Make)"; "Brannock rolls Craft with #emph[short-handed 2] hindering the roll (−2), the companion Helps"
 - Decision needed: confirm rating 2 and the hindered activities. The roll result in the example isn't given as dice, so no totals change.
+- Ruling (2026-12-10): rating 2, hindering Recuperate and Make, as proposed. Patch unchanged.
 
 ### 9. Module E.13 comparison sentence
 - Location: chapter-3-module-e.7-favours.typ.
@@ -88,19 +92,23 @@ Rulings recorded: findings 2, 4 and 5. Open: findings 1, 3, 6, 7, 8 and 9, and f
 - Current wording: "Without the evidence, the same total against 15 would produce 3 Power."
 - Problem: 18 against 15 gives 2 Power. It's 3 only with the clerks' Tag Power.
 - Proposed wording: "Without the evidence, the same total of 18 against 15 would produce 2 Power, or 3 with the clerks' Tag Power."
+- Ruling (2026-12-10): approved as proposed. Patch unchanged.
 
-## Flags only (not patched)
+## Flags (now patched after rulings)
 
 ### F1. Evidence lowering the target (E.13)
 - Current wording: "The evidence lowers the Standard 15 target to Easy 12"
 - Problem: §8 says a Truth doesn't change Difficulty by itself.
 - Possible readings: (a) GM-set task difficulty under E.7 "adjusted by task difficulty"; (b) record the evidence as a Situational Condition 3 (same arithmetic); (c) keep Standard 15 (3 Power, 3 segments).
-- Decision needed: (a), (b) or (c).
+- Possible readings note: the "adjusted by task difficulty" wording is in E.10 World Turns, not E.7.
+- Ruling (2026-12-10): reading (a).
+- Patched wording: "The evidence is a Truth and doesn't change the Difficulty by itself, but with it in hand the GM judges the challenge an easier task and sets it at Easy 12 instead of Standard 15 (@mod-world-turns)."
 
 ### F2. Optional additions
-- Kade's Critical Success could name its flourish.
-- The guard's volley 1 Maneuver doesn't describe an approach.
-- The Discover answer naming Tarin could say it doesn't reveal the PCs' script.
+- Ruling (2026-12-10): add all three.
+- Kade's Critical Success (§13): "...for #strong[5 Power], and a flourish that fits what he buys: he moves so smoothly that not one floorboard creaks under him. The flourish adds no Effect of its own."
+- First guard's volley 1 Maneuver (§13.1): "The first guard sidesteps along the wall to keep every way out of the yard in view. Its Complication die shows 6..."
+- Discover answer (§13.1): "The answer identifies Tarin, but not what he's scripted to do."
 
 ## Verified correct
 §2.1 modifier example (15); odds example (11+, 68.75%); Effort Level example; §2.6 mitigation example; dice-manipulation example; §5.1 stacking and Condition stacking examples; running-dry example; area examples (6 Disposition); Interpose example; Adversaries §9.8 against the Hound Pack, Knife in the Dark and Bounty Veteran cards; §13.1 setup (19 → 6, +2 = 8), rotation, volleys 1–3, the injury trade (tier 3 cancels 2) and the Significant compromise at 4 of 8; P1 §13.2 cases 1–4. Character Creation and Belief examples are narrative only.
@@ -108,7 +116,8 @@ Rulings recorded: findings 2, 4 and 5. Open: findings 1, 3, 6, 7, 8 and 9, and f
 ## Checks performed
 - `git apply --check` against main alone and after both Priority 1 patches: clean.
 - Built the core rulebook with Typst (Python `typst` package) with all three patches applied: compiled with no errors. Spot-checked the edited text in the PDF text.
-- All `@label` targets added by the patch (`core-doubles`, `core-tyche-points`, `core-rest-recovery`) exist.
+- All `@label` targets added by the patch (`core-doubles`, `core-tyche-points`, `core-rest-recovery`, `mod-world-turns`) exist.
+- Rechecked after the rulings: the patch applies to main alone and after both Priority 1 patches, and the book compiles.
 
 ## Checks not performed
 - Visual inspection of the rendered pages.

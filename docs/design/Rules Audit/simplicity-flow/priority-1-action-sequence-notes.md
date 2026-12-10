@@ -1,6 +1,6 @@
 # Priority 1 review notes: action sequence and success versus sufficient effect
 
-Status: proposal only. The patch in this folder is not applied to any operative rulebook file.
+Status: applied on branch fix/core-action-sequence-priority-1 (2026-12-10), one commit per rulebook file: 3ed2349 (chapter-2.2), 43ea118 (chapter-2.13), 2199e6c (chapter-7), 3acb8fe (Adversaries Part 3). Not yet merged to main. Patch order was priority-1-action-sequence.patch, then priority-1-action-sequence-addendum.patch.
 
 ## Baseline
 - Repository SkroxiousDM/2d12GameSystem, base main at 4537df06f483511da9b405f27f07c416ffd9c966.

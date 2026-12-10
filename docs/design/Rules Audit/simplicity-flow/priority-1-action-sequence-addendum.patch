@@ -1,0 +1,7 @@
+--- a/docs/2d12System/chapter-7-appendix-a-quick-reference.typ
++++ b/docs/2d12System/chapter-7-appendix-a-quick-reference.typ
+@@ -89,3 +89,3 @@
+ 
+-Independent consequences still apply, including a permitted Risky action's separate Risk die. Eligible post-success Effort may purchase Power at normal costs and limits before allocation and mitigation. Pending Impede and Gain Position expire unused on a no-roll action; neither modifies the Power award or transfers to Risk or Resistance dice.
++Independent consequences still apply, including a permitted Risky action's separate Risk die. Eligible post-success Effort may purchase Power at normal costs and limits, with the timing in Core Rules @core-doubles. Pending Impede and Gain Position expire unused on a no-roll action; neither modifies the Power award or transfers to Risk or Resistance dice.
+ 

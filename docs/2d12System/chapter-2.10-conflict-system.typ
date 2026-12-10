@@ -225,7 +225,7 @@ Additional grants don't stack, refresh or extend pending Gain Position.
 
 Impede isn't a tiered status. Multiple pending Impedes don't stack, increase its penalty or extend its duration. Restore doesn't remove it merely because Restore removes statuses. Impede doesn't itself restrain, immobilise or render someone helpless.
 
-An ongoing hindrance needs its own name, tier or rating, scope and removal condition (@core-effects), and Impede and other tactical effects don't become statuses or #colbreak()Conditions automatically. For example: #emph[Entangled] --- harmful status 2 --- movement and actions requiring free limbs --- ends when the net is cut or the target escapes. State fictional restrictions directly; a helpless body or inaccessible weapon isn't shorthand for temporary Impede.
+An ongoing hindrance needs its own name, tier or rating, scope and removal condition (@core-effects), and Impede and other tactical effects don't become statuses or #colbreak()Conditions automatically. For example: #emph[entangled −2] --- personal status, tier 2 --- movement and actions requiring free limbs --- ends when the net is cut or the target escapes. State fictional restrictions directly; a helpless body or inaccessible weapon isn't shorthand for temporary Impede.
 
 ==== Disarming and Denying Options
 Identify the disabled asset and explain how. Disabling one asset removes an action category only if it was the side's only plausible means of performing that action. A replacement may restore access when the fiction permits. Switching equipment doesn't itself change a script.

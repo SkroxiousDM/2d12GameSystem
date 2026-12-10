@@ -10,11 +10,13 @@ The Priority 2 timing audit found that the Quick Reference Automatic success par
 - Priority 2 direction: build a dedicated player-facing volley sequence in the core conflict chapter, with the interaction matrix and the permitted-purchase table beside it. Adversaries 7.7 stays the adversary detail.
 - In a scripted conflict, Woe buyoff, Effort and Weal purchases, mitigation and Resistance all finish before purchases and supplementary declarations close under Adversaries 7.7. Later windows, such as Scan's cancellation of a purchased Impede or Gain Position, follow the close.
 
+## Ruling recorded 2026-12-10
+- Supplementary Special declarations aren't Power purchases, so the close at the start of Resistance doesn't apply to them. The GM declares and pays for them (usually with Woe) in the supplementary declaration step of Adversaries 7.7, which stays open through Resistance and closes with purchases and supplementary declarations as 7.7 sets out. No patch change is needed.
+
 ## Terminology note
 Reaction is not a defined term in the core rules. Adversaries 7.7 and the Quick Reference GM Strip use it loosely for named abilities with their own windows, chiefly Scan; a PLAYTEST comment in the cyphers module uses it for the Ward token. The Priority 2 volley sequence should name those abilities and their windows and should not introduce reaction as a rules term.
 
 ## Still open
-- Under the ruling above, Power purchases close when Resistance begins, while Adversaries 7.7 closes purchases and supplementary Special declarations together after Resistance would already have finished. Do Special declarations stay open through Resistance, or do they also close when Resistance begins?
 - Ordering of a GM-bought complication's Woe relative to the GM's Special declarations.
 
 ## Validation

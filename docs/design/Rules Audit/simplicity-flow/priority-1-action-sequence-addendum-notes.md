@@ -1,6 +1,6 @@
 # Priority 1 addendum notes
 
-Status: proposal only. Apply priority-1-action-sequence.patch first, then priority-1-action-sequence-addendum.patch. Neither is applied to any rulebook file.
+Status: applied on branch fix/core-action-sequence-priority-1 (2026-12-10), one commit per rulebook file: 3ed2349 (chapter-2.2), 43ea118 (chapter-2.13), 2199e6c (chapter-7), 3acb8fe (Adversaries Part 3). Not yet merged to main. Patch order was priority-1-action-sequence.patch, then priority-1-action-sequence-addendum.patch.
 
 ## Why
 The Priority 2 timing audit found that the Quick Reference Automatic success paragraph still said post-success Effort Power is bought before allocation and mitigation. The main patch changed the equivalent sentence in Core Rules 2.4 but missed this one. The addendum makes the Quick Reference point to the same timing in Core Rules 2.6.

@@ -75,6 +75,8 @@ For each distinct complication, state its concrete consequence and original seve
 + Resist the remainder once, if permitted, reducing one narrative severity band or an incoming harmful status by 2 tiers, not both.
 + Resolve what remains.
 
+Power bought after success with Effort or Weal is assigned once every complication is described and the buyoff choices are made. It can fund Effects, mitigation or both. No more Power can be bought once Resistance begins.
+
 Buyoff closes once mitigation or Resistance begins. Reserve required Effect Power first; all complications share the action's budget. Removing a complication doesn't reverse failure or grant replacement Woe. Protected payments remain excluded (Core Rules @core-doubles).
 
 *GM-bought complication:* After a roll resolves and before the player responds, the GM may spend Woe to add one complication to it, whatever the outcome: 1 for minor, 2 for moderate, 3 for major. At most one per roll. State the consequence and severity first; it must arise from the established danger or situation. Buyoff, mitigation and Resistance apply normally, and the Woe isn't refunded if the player buys it off. In scripted conflicts the usual limits apply (Core Rules @core-costs-failures-complications).
@@ -85,7 +87,7 @@ Buyoff closes once mitigation or Resistance begins. Reserve required Effect Powe
 
 In versus tests, one automatic success wins and neither actor rolls action dice; the opponent receives no comparison-based failure outcome. Two automatic successes produce a neutral stalemate unless explicitly overridden. Paid costs remain spent.
 
-Independent consequences still apply, including a permitted Risky action's separate Risk die. Eligible post-success Effort may purchase Power at normal costs and limits before allocation and mitigation. Pending Impede and Gain Position expire unused on a no-roll action; neither modifies the Power award or transfers to Risk or Resistance dice.
+Independent consequences still apply, including a permitted Risky action's separate Risk die. Eligible post-success Effort may purchase Power at normal costs and limits, with the timing in Core Rules @core-doubles. Pending Impede and Gain Position expire unused on a no-roll action; neither modifies the Power award or transfers to Risk or Resistance dice.
 
 #emph[Core Rules @core-roll[§§]–@core-risky-rolls[]; conflict exceptions in @core-conflict-system.]
 

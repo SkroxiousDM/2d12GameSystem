@@ -12,6 +12,7 @@ The Priority 2 timing audit found that the Quick Reference Automatic success par
 
 ## Ruling recorded 2026-12-10
 - Supplementary Special declarations aren't Power purchases, so the close at the start of Resistance doesn't apply to them. The GM declares and pays for them (usually with Woe) in the supplementary declaration step of Adversaries 7.7, which stays open through Resistance and closes with purchases and supplementary declarations as 7.7 sets out. No patch change is needed.
+- Buyoff of a GM-bought complication stays as written in Core Rules 2.6, 2.9 and the Quick Reference: the player gives the GM 1/2/3 Woe by original severity, and the GM's purchasing Woe isn't refunded. No change.
 
 ## Terminology note
 Reaction is not a defined term in the core rules. Adversaries 7.7 and the Quick Reference GM Strip use it loosely for named abilities with their own windows, chiefly Scan; a PLAYTEST comment in the cyphers module uses it for the Ward token. The Priority 2 volley sequence should name those abilities and their windows and should not introduce reaction as a rules term.

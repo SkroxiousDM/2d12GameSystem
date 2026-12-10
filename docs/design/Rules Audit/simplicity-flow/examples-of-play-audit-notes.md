@@ -1,8 +1,8 @@
 # Examples-of-play audit: worked examples against the rules as written
 
-Status: proposal only. The patch in this folder is not applied to any operative rulebook file.
+Status: applied on branch fix/core-action-sequence-priority-1 (2026-12-10), one commit per rulebook file: ac470aa (chapter-2.13), 4fcc38a (chapter-2.10), b542bf4 (Module D), 448cbdf (Module E.7). Not yet merged to main. The Priority 1 patches stay unapplied and still apply cleanly on top.
 
-Rulings recorded: all findings, flag F1 and the optional additions (2026-12-10). Awaiting approval to apply.
+Rulings recorded: all findings, flag F1 and the optional additions (2026-12-10).
 
 ## Scope and baseline
 - Scope: worked examples in the core rulebook and all its includes. Excluded: Testament of Dust, drafts, PDFs.

@@ -185,6 +185,39 @@ Aim to keep individual editable text and source files **smaller than 28 KB (28,0
 - Keep a structural split separate from changes to rules or wording where practical, so reviewers can distinguish moved text from substantive edits.
 - After splitting Typst files, rebuild the affected book and check that content order, numbering, references, tables and layout remain correct. Check text-file sizes in bytes rather than character counts.
 
+#### Procedure for splitting a file
+
+Use this procedure when a file you're editing is over 28,000 bytes. Do the split in its own PR, before or after any rules or wording changes, never in the same PR.
+
+1. **Find large files.** Measure in bytes, not characters. This skips `.git` and `docs/Archive/`:
+
+   ```sh
+   find . -path ./.git -prune -o -path ./docs/Archive -prune -o \
+     -type f \( -name '*.typ' -o -name '*.md' -o -name '*.py' \) \
+     -size +28000c -printf '%s %p\n' | sort -rn
+   ```
+
+2. **Open an Issue** that names the file, its size, and the split points you propose. One file per Issue and per PR.
+3. **Plan the split points.** Split at headings: a chapter, a numbered section (`10.8`), a lettered module section (`E.7`) or one Playbook. Give each part a heading that already exists. If a part would still be over 28,000 bytes, split it again at its next heading level. Don't split inside a table, a procedure, an example or a sidebar.
+4. **Name the parts** after the parent file plus the section number and a short name, in lowercase with hyphens:
+   - `chapter-2.10-conflict-system.typ` → `chapter-2.10-conflict-system-aftermath.typ`
+   - `chapter-3-module-e-factions.typ` → `chapter-3-module-e.7-favours.typ`
+   - `aetas_obscura_setting_bible.md` → a folder `aetas-obscura-setting-bible/` with `01-…md`, `02-…md` and so on.
+5. **Make a baseline build** of the book from `main` before you change anything (see [Building the PDFs](README.md#building-the-pdfs)). Save the PDF as `before.pdf` outside the repository. Skip this step for Markdown.
+6. **Create each part file.**
+   - Typst: start it with the same `#import` line as the parent (`#import "common.typ": *`, or `"tod-common.typ"` in Testament of Dust). If the moved text sat inside `#columns(...)[ … ]` or another wrapper, repeat that wrapper in the part.
+   - Move the text **unchanged**: same headings, labels (`<core-scenery-maneuvers>`), wording, typographic marks and blank lines. Cut and paste; don't retype.
+7. **Replace the moved text in the parent** with `#include "part-file.typ"` at the same place, so the reading order doesn't change. For Markdown, replace it with a link to the part, and add a `README.md` in the new folder that lists the parts in reading order.
+8. **Fix paths.** If a part is in a different folder from the parent, update its `#import`, `#include` and image paths. Search the repository for links to the old file name or old anchors (`README.md`, `CONTRIBUTING.md`, `docs/design/`, `web/`) and update them.
+9. **Check the result.**
+   - Byte size: `wc -c <file>` for the parent and every part. Each should be under 28,000 bytes, or as close as a coherent split allows.
+   - Build the book as `after.pdf`. Typst must compile with no new warnings, and no `@label` reference may break.
+   - Compare the text: `pdftotext before.pdf - > before.txt`, the same for `after.pdf`, then `diff before.txt after.txt`. There should be no difference other than page breaks. Check page count, table of contents, section numbering and the pages around each split point for layout changes.
+   - If you changed `docs/2d12System/`, run the web tests: `python3 -m unittest discover -s web -p 'test_*.py'`.
+10. **Commit, one file per commit.** First commit each new part file on its own (`refactor(core): add chapter-2.10-conflict-system-aftermath.typ`). The parts aren't included yet, so the build still works after each commit. Then commit the parent with the text removed and the `#include` lines added (`refactor(core): split §10.8–10.14 out of chapter-2.10-conflict-system.typ`). Commit each fixed link in another file on its own. Last, commit the CHANGELOG entry.
+11. **Add a CHANGELOG entry**, `### Changed — Split <file> (YYYY-MM-DD)`. List the new files and the sections each one holds, and state that the text moved unchanged and the build output is the same.
+12. **Open the PR.** Link the Issue, list the before and after byte sizes, and say how you compared the builds. Reviewers check that the diff only moves text.
+
 ### When a change ripples
 
 If a change renumbers sections or changes a term, search **both** books, both character sheets, the Optional Modules, the one-shots, the setting Markdown files and the Frontier Markdown editions for every reference, and fix them in the same PR. Update the Quick Reference of any book whose summary has changed.

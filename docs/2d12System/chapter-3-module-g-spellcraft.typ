@@ -84,7 +84,7 @@ At session zero, choose one Campaign Truth about magic (@core-scale). It tells t
   [#emph[Magic Is Wild]], [Risky 3], [Power always comes at a price],
 ))
 
-A Site or Region Truth can raise or lower the rating for spells cast there (#emph[The Veil Is Thin at Hob's Barrow]), to a maximum of Risky 3. The GM may still spend 1 Woe to raise a roll's rating (@core-risky-rolls). A rote lowers it (G.5).
+A Site or Region Truth can raise or lower the rating for spells cast there (#emph[The Veil Is Thin at Hob's Barrow]), to a maximum of Risky 3. The GM may still spend 1 Woe to raise a roll's rating (@core-risky-rolls). A rote doesn't change it.
 
 === G.4 Casting a Spell <mod-spell-casting>
 + #strong[Declare the spell.] Name its Element, Art and Conduit, the target, the goal and how long it lasts. The GM confirms the spell is possible (@core-possibility-before-difficulty) and that its Conduit's requirement is met.
@@ -101,12 +101,12 @@ A Site or Region Truth can raise or lower the rating for spells cast there (#emp
 === G.5 Rotes <mod-spell-rotes>
 A #strong[rote] is a spell written down and practised until it's familiar. Record its name, its three components, its target, its Effect and scope, its duration and its usual danger: #emph[Ember Ring] --- Fire-Warding Circle --- everyone inside --- Create a Situational Condition --- Significant --- the scene --- Weariness.
 
-- #strong[Cast as written.] A rote follows G.4, but outside a scripted conflict its Difficulty is #strong[one step lower] on the ladder (minimum Easy 12).
-- #strong[In a scripted conflict,] Difficulty doesn't change, so a rote lowers the Risky rating by 1 instead (minimum not Risky).
+- #strong[Cast as written.] A rote follows G.4 and adds #strong[one free bonus die] (@core-bonus-dice-effort), the same way a Specialisation does. It counts toward the +2 cap and gives no substitute benefit at the cap. It works the same inside and outside scripted conflicts.
+- #strong[Stacking.] The rote die and a Specialisation die can both apply to one casting, within the +2 cap.
 - #strong[Change it and it's improvised.] A different target type, Effect, scope or Conduit makes it an ordinary spell.
 - #strong[Learning rotes.] Learn a rote you have all the components for from another caster in a day of instruction, or from a written copy in three days. With Module D, either takes one endeavour. You can also write up an improvised spell you've cast successfully as a rote in the same time.
 
-// PLAYTEST: rote benefit. Is −1 step outside conflicts and −1 Risky inside them the right size, or should rotes use one benefit everywhere?
+// PLAYTEST: rote die. Track how often casters reach the +2 cap with it, and whether rotes crowd out improvised spells.
 
 === G.6 Dangers and Backlash <mod-spell-dangers>
 Before the roll, the GM names the danger: what could go wrong with this spell (@core-roll). Choose one or two that fit the Element and Conduit. A backlash is an ordinary complication drawn from a named danger. Its severity is stated before you respond (@core-doubles).
@@ -145,12 +145,12 @@ Use any, all or none. Each replaces nothing in G.4; it adds a price.
 #emph[Wording example, not a new rule.]
 
 - #strong[Situation.] Wren, an Arcana Adept, knows Fire, Warding, Circle and Brew. The campaign uses #emph[Magic Is Wary]. The barn the party is sheltering in catches fire, and they need to reach the far door through smoke and heat. This isn't a scripted conflict.
-- #strong[Spell.] Her rote #emph[Ember Ring]: a Fire-Warding Circle she scratches in the ash around the party. Its scope is Significant (Standard 15); as a rote it's one step lower, Easy 12. The GM names the danger, Weariness, and calls it Risky 1. Wren pays 1 Pneuma.
-- #strong[Roll.] Her dice show 8 and 5; the 8 is the Complication die. The total is 13, plus Arcana +4, is 17. The Complication die is higher, so it's a Success with Complication. The Risk die shows 6, so Risky 1 triggers nothing.
-- #strong[Power.] Fire is a relevant tag (+1), plus 1 for success, plus 1 for 5 points above Difficulty (one full 3 points): 3 Power.
-- #strong[Buy.] Warding can buy Create. She spends 2 Power on #emph[ember ring 1] --- Situational Condition/1 --- those inside the circle crossing the burning barn --- ends when they leave the circle or the scene ends. 1 Power is surplus.
-- #strong[Backlash.] The GM states a moderate Weariness backlash: #emph[drained −2]. Wren spends the surplus 1 Power to reduce it to minor, and takes #emph[winded −1]. Under the optional Corruption cost she'd also mark 1 box, because she didn't reduce it to none.
-- #strong[Afterward.] Wren has spent 1 Pneuma. #emph[winded −1] recovers normally.
+- #strong[Spell.] Her rote #emph[Ember Ring]: a Fire-Warding Circle she scratches in the ash around the party. Its scope is Significant, so the Difficulty is Standard 15. As a rote it adds one free bonus die. The GM names the danger, Weariness, and calls it Risky 1. Wren pays 1 Pneuma.
+- #strong[Roll.] She rolls 3d12 keep 2. The Complication die shows 9 and the other dice show 8 and 5. She retains the 9 and the 8 and discards the 5. The total is 17, plus Arcana +4, is 21. The Complication die is higher, so it's a Success with Complication. The Risk die shows 6, so Risky 1 triggers nothing.
+- #strong[Power.] Fire is a relevant tag (+1), plus 1 for success, plus 2 for 6 points above Difficulty (two full 3 points): 4 Power.
+- #strong[Buy.] Warding can buy Create. She spends 2 Power on #emph[ember ring 1] --- Situational Condition/1 --- those inside the circle crossing the burning barn --- ends when they leave the circle or the scene ends. 2 Power is surplus.
+- #strong[Backlash.] The GM states a moderate Weariness backlash: #emph[drained −2]. Wren spends 1 surplus Power to reduce it to minor, and takes #emph[winded −1]. Under the optional Corruption cost she'd also mark 1 box, because she didn't reduce it to none.
+- #strong[Afterward.] Wren has spent 1 Pneuma. Her last 1 Power becomes Weal. #emph[winded −1] recovers normally.
 
 #strong[Sources.] Module G adapts the Element, Art and Conduit structure and the list of dangers from #emph[Witchery: A System of Magic for Tabletop Roleplaying] (2022).
 ]

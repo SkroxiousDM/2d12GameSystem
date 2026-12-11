@@ -6,6 +6,15 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — CONTRIBUTING brought up to date (2026-12-11)
+
+- Submitting a Change: contributors check layout locally but no longer commit PDFs. A new What CI does section lists the five workflows, the `[skip ci]` PDF commits on `main` and the web edition PR to SkroxiousDM/SkroxiousDM.
+- Where Things Live now covers the split chapter files, both character sheets (fixing the old character-sheet path), Aetas Obscura, Acheron, `docs/OneShots/`, `docs/playtest/`, `docs/Playtest tools.md`, the drafts folder and `web/`. `pdf/` is marked as CI-only.
+- Commit scopes added: `acheron`, `oneshot`, `playtest`, `web` and `ci`. Modules use `core`.
+- A new Optional Modules section covers file naming, the next free letter, the Optional Modules chapter updates, PLAYTEST marking, design notes, feature branches and the CHANGELOG entry format.
+- A new AI editors section: agree the scope, get approval before changing the repository, decide design flags one at a time, and make one commit per changed file in multi-file passes. The one-commit-per-file rule also applies to everyone in step 5.
+- When a change ripples: the search now includes both character sheets, the modules, the one-shots and the setting Markdown files.
+
 ### Added — Module H: True Names (2026-12-11)
 
 - New optional module, Core Rules Module H, for use with Module G (Spellcraft). A True Name is a one-sentence statement of a creature's central truth, usually beginning "I always" and running 1d6+2 words. It is recorded like a Truth about its owner but adds nothing to rolls, and it is never a core clue.

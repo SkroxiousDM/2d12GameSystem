@@ -6,6 +6,16 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Acheron setting draft (2026-12-11)
+
+- New draft setting folder docs/Acheron/: a gritty, low-fantasy sword-and-sorcery setting with a world overview, eight setting Descriptors, six draft Focuses, a configuration of Modules G and H, equipment and treasure, and a seven-card bestiary. It uses the six generic Playbooks and adds no core rule.
+- Sorcery uses Module G with the campaign Magic Truth Magic Is Hungry (Risky 2), eight of the twelve Elements, and all three Module G.8 costs (Corruption, Debt, Blood Price). Blood Price under Hungry reaches the Risky 3 cap.
+- Module H (True Names) is used as an optional dependency. It exists only on feat/core-module-h-true-names and isn't on main.
+River-Marked (Weird Focus) rerolls the Risk die once per scene, as an explicit exception to the generic rule in Core Rules §2.8.
+- New commit scope proposed: acheron.
+- Marked PLAYTEST. Gear is expressed as tags only; PC armour is unresolved. Not built or playtested; Markdown only, no PDF.
+- Design note: docs/design/acheron-setting-design-note.md. Issue: #78.
+
 ### Added — Module G: Spellcraft (2026-12-10)
 
 - New optional module, Core Rules Module G. Spells combine an Element, an Art and a Conduit, adapted from *Witchery* (2022). Arts limit which existing Effects a spell can buy; no new Effects are added.

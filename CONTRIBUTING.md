@@ -62,6 +62,7 @@ Use these scopes so the history stays readable:
 | `tod`     | Testament of Dust setting book            |
 | `sheet`   | Character sheet                           |
 | `aetas`   | Aetas Obscura                             |
+| `acheron` | Acheron setting                           |
 | `repo`    | README, CONTRIBUTING, rulesets, structure |
 
 How to choose a type for rules work:

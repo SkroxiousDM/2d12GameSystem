@@ -10,7 +10,7 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 - New optional module, Core Rules Module G. Spells combine an Element, an Art and a Conduit, adapted from *Witchery* (2022). Arts limit which existing Effects a spell can buy; no new Effects are added.
 - Casting costs 1 Pneuma and rolls Arcana. Difficulty uses the Adept working table, the spell's Element supplies Tag Power, and any complication is a backlash drawn from a named danger.
-- A session-zero Magic Truth sets spells' Risky rating (not Risky to Risky 3). Rotes cast as written are one Difficulty step lower outside scripted conflicts, or 1 Risky rating lower inside them.
+- A session-zero Magic Truth sets spells' Risky rating (not Risky to Risky 3). Rotes cast as written add one free bonus die, like a Specialisation, within the +2 cap.
 - Spellcraft replaces the Arcana Adept's Domain; spells count as workings for Adept abilities. Adds Witch Talent and optional Corruption (a double-sided corruption tag at 3 boxes, a Pneuma Scar at 6), Debt and Blood Price costs.
 - Optional Modules chapter: blurb, Combining Modules and Sources updated, and Module G included.
 - Marked PLAYTEST. Built locally to check layout; PDF not committed (CI rebuilds on `main`).

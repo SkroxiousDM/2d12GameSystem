@@ -6,6 +6,17 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Module H: True Names (2026-12-11)
+
+- New optional module, Core Rules Module H, for use with Module G (Spellcraft). A True Name is a one-sentence statement of a creature's central truth, usually beginning "I always" and running 1d6+2 words. It is recorded like a Truth about its owner but adds nothing to rolls, and it is never a core clue.
+- Words are learned through Module F Insight (a Probe or Buy can give a Word), through a Name-Divining spell, or placed by the GM in sources, bargains and dangerous places.
+- Guessing and commanding are Name spells under Module G casting. A guess is Standard 15 with 1 word missing, Hard 18 with 2, and Formidable 21 with 3 or more. A command needs a fully known name, which acts as a Taglock that isn't used up; a command related to the sentence is one step easier (−3 to the Difficulty).
+- Exposure is defined only in H.4, not added to the Module G danger table. The GM names it in addition to the listed dangers. It is an ordinary complication: minor (the owner senses it is being named), moderate (the owner learns 1 word of the caster's name) or major (2 words). It counts as backlash under Module G's optional Corruption cost.
+- Sharpening: when the owner obeys a command unrelated to its sentence, the GM adds a limitation of 1d6 words. The caster must relearn the name before commanding again, and Weal and Woe can't buy it.
+- Optional Modules chapter: blurb, Combining Modules, Sources and includes updated. Adapted from "True Names in Elf Games" by W. F. Smith.
+- Marked PLAYTEST (guess Difficulties, the related-command step and the Exposure severities). Not built or rendered; CI rebuilds the PDFs on `main`.
+- Review notes: `docs/design/Rules Audit/simplicity-flow/true-names-pass1-notes.md`.
+
 ### Added — Module G: Spellcraft (2026-12-10)
 
 - New optional module, Core Rules Module G. Spells combine an Element, an Art and a Conduit, adapted from *Witchery* (2022). Arts limit which existing Effects a spell can buy; no new Effects are added.

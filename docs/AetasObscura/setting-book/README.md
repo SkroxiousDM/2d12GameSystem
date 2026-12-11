@@ -14,7 +14,7 @@ Setting and rules only. It uses the core Descriptors, Playbooks and Focuses and 
 - **Part II — Rules of the Hidden World:** campaign Truths and dials, renamed skills, origins (culture and station) and allegiance, magic traditions and paths, the Seven Seals and the Breach clock, worship and Hieratica, Dread and Nemesion, the Veiled Sphere and Debts, the blood-drinkers, the Concordat's oaths, setting conflicts, scene Truths, Woe spends, opposition and a bestiary.
 - **Appendices:** glossary, quick reference, design notes.
 
-**Canon:** `aetas_obscura_setting_bible.md` and the faction files in `docs/AetasObscura`. `setting adjustments.md` was not used. The `docs/Archive/2d12 Version 1` drafts were used as inspiration and rebuilt for v2 (see Design Notes in the book).
+**Canon:** the setting bible in [`aetas-obscura-setting-bible/`](../aetas-obscura-setting-bible/README.md) and the faction files in `docs/AetasObscura`. `setting adjustments.md` was not used. The `docs/Archive/2d12 Version 1` drafts were used as inspiration and rebuilt for v2 (see Design Notes in the book).
 
 ## The Player's Book
 

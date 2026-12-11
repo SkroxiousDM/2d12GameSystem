@@ -3,7 +3,7 @@
 // =====================================================================
 //  CHAPTER — OPTIONAL MODULES
 // =====================================================================
-#chapter("Optional Modules", [Six drop-in modules for longer campaigns: one-use cyphers and dangerous artifacts, the grinding cost of travel and hardship, a sandbox where the world itself is written in Truths, downtime, factions and investigation.], epigraph: [Use any, all, or none. A setting book may recommend some.])
+#chapter("Optional Modules", [Seven drop-in modules for longer campaigns: one-use cyphers and dangerous artifacts, the grinding cost of travel and hardship, a sandbox where the world itself is written in Truths, downtime, factions, investigation and spellcraft.], epigraph: [Use any, all, or none. A setting book may recommend some.])
 
 #columns(2, gutter: 6mm)[
 == Combining Modules
@@ -15,12 +15,13 @@ Choose the modules the campaign needs. Use an explicit replacement instead of ru
 #colbreak()
 longer stay does not create extra World Turns or faster Strain recovery.
 - #strong[Inquiry (F)] adds clue and Insight procedures to Inquiry scenes. It doesn't replace conflicts, and relabelling a scene doesn't reset one.
+- #strong[Spellcraft (G)] replaces the Arcana Adept's Domain (G.1). Tech Adepts and other casters keep their own rules.
 
 Module rules override core rules only where they say so: the Grind's 2-Woe tick isn't the danger-clock rate, and a cypher's no-roll use isn't an extra scripted turn. Pools, statuses, Disposition, project clocks and faction Qualities stay separate unless a rule links them.
 
 Anything a module doesn't cover is an open ruling, not permission to add effects, costs or resets. Each module lists its own.
 
-#strong[Sources.] Module A adapts the Cypher System; B, Mouse Guard; C, 2d20; D, Torchbearer and Imperium Maledictum. C.8 and E.1A adapt Long Knives from #emph[Situations for Tabletop Roleplaying].
+#strong[Sources.] Module A adapts the Cypher System; B, Mouse Guard; C, 2d20; D, Torchbearer and Imperium Maledictum. G, #emph[Witchery]. C.8 and E.1A adapt Long Knives from #emph[Situations for Tabletop Roleplaying].
 ]
 
 #include "chapter-3-module-a-cyphers-and-artifacts.typ"
@@ -34,3 +35,5 @@ Anything a module doesn't cover is an open ruling, not permission to add effects
 #include "chapter-3-module-e-factions.typ"
 
 #include "chapter-3-module-f-inquiry-and-revelation.typ"
+
+#include "chapter-3-module-g-spellcraft.typ"

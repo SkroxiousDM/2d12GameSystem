@@ -8,16 +8,32 @@ Contributors and AI editors must also follow the [Contributor and AI editorial s
 
 ## Where Things Live
 
-| You want to change | Edit this file |
+Each book is split into chapter and section files. The top-level `.typ` file of each book is only the build entry point: it sets up the document and `#include`s the parts in order. Edit the part file that holds the text, not the entry point, unless you're adding, removing or reordering parts.
+
+| You want to change | Edit this |
 |---|---|
-| Core rules, Optional Modules, generic Descriptors, Playbooks or Focuses, the core Quick Reference | `docs/2d12System/the-2d12-system-v2-core-rulebook.typ` |
-| Frontier rules, Descriptors, Playbooks or Focuses, the Frontier Quick Reference | `docs/TestamentOfDust/testament-of-dust-v2-setting-book.typ` |
-| The character sheet | `docs/2d12-character-sheet-v2.typ` |
-| Design reasoning, drafts, playtest reports | A new or existing file in `docs/design/` |
+| Core rules (§2.1–2.14) | `docs/2d12System/chapter-2.*.typ` (for example, `chapter-2.10-conflict-system.typ`) |
+| An Optional Module | `docs/2d12System/chapter-3-module-<letter>-<name>.typ` (see [Optional Modules](#optional-modules)) |
+| Generic Descriptors, Playbooks or Focuses | `docs/2d12System/chapter-4-descriptors.typ`, `chapter-5*.typ`, `chapter-6*.typ` |
+| Adversaries | `docs/2d12System/chapter-adversaries*.typ` and `adversaries-common.typ` |
+| The core Quick Reference or Glossary | `docs/2d12System/chapter-7-appendix-a-quick-reference.typ`, `chapter-8-appendix-b-glossary.typ` |
+| Shared core helpers | `docs/2d12System/common.typ` |
+| The generic character sheet | `docs/2d12System/generic-character-sheet.typ` |
+| Frontier rules, Descriptors, Playbooks or Focuses, the Frontier Quick Reference | `docs/TestamentOfDust/tod-*.typ` (entry point `testament-of-dust-v2-setting-book.typ`) |
+| The Testament of Dust character sheet | `docs/TestamentOfDust/2d12-character-sheet-v2.typ` and `tod-character-sheet-page.typ` |
+| Aetas Obscura | Markdown files in `docs/AetasObscura/` (setting book drafts in `docs/AetasObscura/setting-book/`) |
+| Acheron | Markdown files in `docs/Acheron/`, starting from its `README.md` (drafted on `feat/acheron-setting-draft`) |
+| One-shot adventures | One folder per adventure in `docs/OneShots/`, such as `docs/OneShots/saltwell-levy/` |
+| Playtest reports, calibration cards, session templates | `docs/playtest/` |
+| The combat simulation engine | `docs/playtest/engine_v2/` (the older `engine/` is kept for comparison) |
+| The playtester's primer and bug tracker link | `docs/Playtest tools.md` |
+| Design reasoning and rulings | A new or existing file in `docs/design/` (audit work in `docs/design/Rules Audit/`) |
+| Early core drafts and ideas | `docs/2d12System/drafts/` |
+| The web edition of the core rulebook | `web/` (see [What CI does](#what-ci-does)) |
 
 **Which book does a rule belong in?** If it works in any genre, it goes in the core rulebook. If it names Frontier things (vampires, dhampirs, the Bled, old-world works, Frontier skills), it goes in the setting book. The core rulebook mustn't refer to any specific setting. Talk about "setting rules" or "creature rank" in general terms instead.
 
-**Don't edit** anything in `docs/Archive/`. They're kept for history only.
+**Don't edit** anything in `docs/Archive/`. They're kept for history only. **Don't edit** `pdf/` by hand either: CI writes it.
 
 ## Reporting an Issue
 
@@ -35,14 +51,54 @@ For balance concerns, describe the playtest: the characters, the opposition, wha
 All changes reach `main` through a pull request. Direct pushes, force-pushes and deleting `main` aren't allowed. The ruleset is in [`branch-rulesets/PRs and commits.json`](branch-rulesets/PRs%20and%20commits.json).
 
 1. **Branch** off an up-to-date `main` with a topic branch: `fix/core-10-6-feint-wording`, `feat/tod-new-focus`, `docs/readme`.
-2. **Edit** the Typst source, not the PDF.
-3. **Rebuild** the PDF for every book you changed (see [Building the PDFs](README.md#building-the-pdfs)) with the correct fonts installed. Check the affected pages for overflow, clipped text and broken tables. Commit the source and the PDF together.
+2. **Edit** the Typst or Markdown source, not the PDF.
+3. **Check the layout locally** for any book you changed (see [Building the PDFs](README.md#building-the-pdfs)) with the correct fonts installed. Look at the affected pages for overflow, clipped text and broken tables. **Don't commit the PDF.** CI rebuilds it after the merge (see [What CI does](#what-ci-does)).
 4. **Update the CHANGELOG** (see below).
-5. **Commit** using conventional commit messages (see below).
+5. **Commit** using conventional commit messages (see below). In a pass that changes several files, make **one commit per changed file**, so each file's change can be reviewed and reverted on its own.
 6. **Open a pull request** into `main`. Say what changed and why, list the sections you touched, and link the related Issue.
 7. **Review.** A PR needs **two approving reviews**. Approval must come after the last push, and a new push dismisses earlier approvals.
 
 Keep each PR to one topic. If a change touches both books, such as a core rule that the Frontier text also restates, update both books in the same PR.
+
+### What CI does
+
+When a PR merges, GitHub Actions on `main` rebuilds the books with Typst 0.15.0 and the EB Garamond and Source Sans 3 fonts:
+
+| Workflow | Output |
+|---|---|
+| Build core rulebook | `pdf/the-2d12-system-v2-core-rulebook.pdf` |
+| Build generic character sheet | `pdf/generic-character-sheet.pdf` |
+| Build Testament of Dust setting book | `pdf/testament-of-dust-v2-setting-book.pdf` |
+| Build Testament of Dust character sheet | `pdf/2d12-character-sheet-v2.pdf` |
+| Build core rulebook web edition | HTML of the core rulebook, sent as a PR to `rules/core/` in [SkroxiousDM/SkroxiousDM](https://github.com/SkroxiousDM/SkroxiousDM) |
+
+Each PDF workflow commits its PDF straight to `main` as `docs: update … PDF [skip ci]`. Those bot commits are expected; don't revert them or copy them into your branch. If a build fails, its log and the PDF are kept as a workflow artifact for a short time. Fix the source in a new PR.
+
+The web edition only runs when `docs/2d12System/` or `web/` changes. It runs the tests in `web/` first, so keep them passing if you change `web/build_html.py`.
+
+### Optional Modules
+
+Optional Modules live in the core rulebook, one file per module: `docs/2d12System/chapter-3-module-<letter>-<name>.typ`, such as `chapter-3-module-g-spellcraft.typ`. A large module can split its sections into extra files (`chapter-3-module-e.7-favours.typ`).
+
+When you add a module:
+
+- Take the next free letter. Modules A–H are in use.
+- Include it in order in `chapter-3-optional-modules.typ`. In the same PR, update that chapter's blurb (the module count and list), **Combining Modules** (what it replaces, needs or links to) and **Sources** (what it adapts and from whom).
+- Keep a module's rules inside the module. If it adds a danger, cost or condition, define it in the module rather than adding it to core tables, and say which core rules it overrides.
+- Mark untested numbers **PLAYTEST** and list the open rulings.
+- Put review or design notes in `docs/design/`, and link them from the CHANGELOG entry.
+- Draft a new module on its own `feat/core-module-<letter>-<name>` branch, and open a PR when it's ready for review.
+
+Every module gets its own CHANGELOG entry, `### Added — Module <letter>: <Name> (YYYY-MM-DD)`, that says what the module does, what it needs or replaces, the chapter changes, what is marked PLAYTEST and where the notes are. Later changes to a module get their own `Changed` or `Fixed` entry that names the module and section (`Module G.3`).
+
+### AI editors
+
+AI editors follow these extra rules as well as the style guide:
+
+- **Agree the scope first.** Confirm which files and sections a pass will touch before editing.
+- **Get approval before changing the repository.** Show the proposed change, then wait for approval before you commit, push or open a PR.
+- **Decide open design flags one at a time** with the maintainer. Don't settle several at once or invent a ruling to fill a gap.
+- **One commit per changed file** in a pass that changes several files, as in step 5 above.
 
 ### Commit messages
 
@@ -62,7 +118,14 @@ Use these scopes so the history stays readable:
 | `tod`     | Testament of Dust setting book            |
 | `sheet`   | Character sheet                           |
 | `aetas`   | Aetas Obscura                             |
+| `acheron` | Acheron                                   |
+| `oneshot` | One-shot adventures in `docs/OneShots/`   |
+| `playtest`| Playtest reports, cards, tools and engine |
+| `web`     | The core rulebook web edition (`web/`)    |
+| `ci`      | GitHub Actions workflows                  |
 | `repo`    | README, CONTRIBUTING, rulesets, structure |
+
+For an Optional Module, use `core` and name the module in the description, such as `feat(core): add Module H True Names`.
 
 How to choose a type for rules work:
 
@@ -71,7 +134,7 @@ How to choose a type for rules work:
 - `refactor`: a rewrite or renumbering that doesn't change how the game plays.
 - `style`: layout, fonts, colours or art placement only.
 - `docs`: repository documentation, design notes or playtest reports.
-- `build`: regenerated PDFs on their own.
+- `build`: build scripts or tooling. Regenerated PDFs come from CI, so you won't normally commit them yourself.
 
 Add `!` for a change that breaks existing characters or cross-references, such as renumbered sections or a changed pool formula.
 
@@ -82,6 +145,9 @@ feat(core): Attack and Feint remove committed Power + 1 Disposition
 fix(tod): correct Hard to Kill reference to Frontier Rules §5.2
 refactor(core)!: renumber Core Rules §10.3–10.14
 docs(repo): rewrite README for the split books
+feat(acheron): add bestiary
+fix(oneshot): correct a Saltwell Levy cross-reference
+test(playtest): add seeded batch for Collectors rotation
 ```
 
 ### Changelog
@@ -121,7 +187,7 @@ Aim to keep individual editable text and source files **smaller than 28 KB (28,0
 
 ### When a change ripples
 
-If a change renumbers sections or changes a term, search **both** books, the character sheet and the Frontier Markdown editions for every reference, and fix them in the same PR. Update the Quick Reference of any book whose summary has changed.
+If a change renumbers sections or changes a term, search **both** books, both character sheets, the Optional Modules, the one-shots, the setting Markdown files and the Frontier Markdown editions for every reference, and fix them in the same PR. Update the Quick Reference of any book whose summary has changed.
 
 ## Errata vs. Revisions
 

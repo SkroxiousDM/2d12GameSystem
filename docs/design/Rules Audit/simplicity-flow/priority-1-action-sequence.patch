@@ -1,0 +1,67 @@
+--- a/docs/2d12System/chapter-2.2-core-resolution.typ
++++ b/docs/2d12System/chapter-2.2-core-resolution.typ
+@@ -4,2 +4,22 @@
+   #columns(2, gutter: 6mm)[
++#strong[Action sequence.] Most actions follow this order. Each step names the section that holds its rules; this list doesn't replace them.
++
+++ #strong[Goal and approach.] Say what you want to accomplish and how (@core-roll).
+++ #strong[Permission and requirement.] Confirm the character can attempt it (@core-difficulty-ladder). Agree what accomplishing the goal takes, and what a smaller result achieves (@core-roll).
+++ #strong[Difficulty and danger.] The GM sets the Difficulty or names the opposing procedure, names the danger, states unavoidable costs separately and, if the action is Risky, its rating (@core-roll, @core-risky-rolls).
+++ #strong[Before the roll.] Declare and pay bonus dice (@core-bonus-dice-effort).
+++ #strong[Roll.] Retain the Complication die and the highest other action die, then resolve any dice manipulation (@core-roll, @core-dice-manipulation).
+++ #strong[Outcome and Power.] Compare the total with the Difficulty, classify the outcome and generate Power (@core-outcomes).
+++ #strong[Complications.] The GM states every complication's concrete consequence and severity at the same time. For each one, you choose whether to buy it off with Woe (@core-doubles).
+++ #strong[Buy the result.] Spend Power on Effects (@core-effects). Power bought after success with Effort or Weal joins the budget and can fund Effects, mitigation or both (@core-bonus-dice-effort, @core-weal). Keep enough for the Effect agreed before the roll.
+++ #strong[Mitigate and Resist.] For each complication not bought off, spend surplus Power to mitigate it, then Resist what remains once if permitted (@core-doubles).
+++ #strong[Record.] Note progress, lasting facts and resource changes (@core-effects), then return to the fiction.
++
++#strong[Success isn't the goal.] A successful roll lets you buy Effects; the Effects you buy are what the action accomplishes. If they meet the requirement agreed before the roll, the goal is achieved. If they fall short, record the progress they make. A complication can't cancel or empty a purchased Effect, and a Failure with a Benefit is a fictional opening, not a success (@core-outcomes).
++
++#strong[Cases that change the sequence.]
++- #strong[Automatic success] replaces the roll and uses its own stated Power award and restrictions (@core-outcomes, @core-bonus-dice-effort).
++- #strong[Versus tests] compare opposing totals instead of using a Difficulty (@core-outcomes).
++- #strong[Scripted conflicts] keep their own scripting, interaction, permitted-Effect and timing rules (@core-conflict-system, @core-costs-failures-complications). Where they differ from this list, they decide.
++
+ === 2.1 The Roll <core-roll>
+@@ -104,3 +124,3 @@
+ 
+-Eligible automatic successes also permit post-success Power purchases. Establish the specified Power award, then purchase Power before allocation and mitigation. Normal pool costs, Effort limits and explicit restrictions still apply. Lost, tied and trumped actions don't qualify; two opposing automatic successes that produce a stalemate don't qualify either. Bonus-die purchases have no effect on an action roll that isn't made.
++Eligible automatic successes also permit post-success Power purchases. Establish the specified Power award, then purchase Power with the timing in @core-doubles. Normal pool costs, Effort limits and explicit restrictions still apply. Lost, tied and trumped actions don't qualify; two opposing automatic successes that produce a stalemate don't qualify either. Bonus-die purchases have no effect on an action roll that isn't made.
+ 
+@@ -128,7 +148,7 @@
+ 
++#strong[Tag Power.] Each relevant tag supplies #strong[+1 Power];, #strong[maximum +2 per action];. A tag is relevant only when it materially supports the declared approach; being on your sheet isn't enough. The same tag can help one action and be compelled in another (@core-tags, @core-tyche-points). On a Failure, tags supply nothing, and their Power doesn't become Weal.
++
++#strong[Power buys the result.] Spend Power on #strong[Effects] (@core-effects); the Effects you buy are what the action accomplishes. A successful roll lets you buy them, but doesn't grant the declared goal by itself. If your purchases meet the requirement agreed before the roll, the goal is achieved; if they fall short, record the progress they make. Any Power you don\'t spend becomes #strong[Weal] (party pool, max 6), and accomplishes nothing in the fiction now.
++
+ #strong[Failure Power.] Failure generates no Power, including Tag Power, and no automatic failure Woe. Accepting, mitigating or Resisting a complication grants no replacement Woe. Other explicit Woe triggers retain their own rules.
+-
+-#strong[Tag Power.] Each relevant tag supplies #strong[+1 Power];, #strong[maximum +2 per action];. A tag is relevant only when it materially supports the declared approach; being on your sheet isn't enough. The same tag can help one action and be compelled in another (@core-tags, @core-tyche-points). On a Failure, tags supply nothing, and their Power doesn't become Weal.
+-
+-#strong[Power buys the result.] Spend Power on #strong[Effects] (@core-effects); the Effects you buy are what the action accomplishes. A successful roll lets you buy them, but doesn't grant the declared goal by itself. If your purchases meet the requirement agreed before the roll, the goal is achieved; if they fall short, record the progress they make. Any Power you don\'t spend becomes #strong[Weal] (party pool, max 6), and accomplishes nothing in the fiction now.
+ 
+@@ -180,2 +200,4 @@
+ 
++#strong[Power bought after success.] Power bought with Effort (@core-bonus-dice-effort) or Weal (@core-weal) after a success is assigned once every complication has been described and the Woe buyoff choices made. It joins the action's Power and can fund Effects, mitigation or both. No more Power can be bought once Resistance begins.
++
+ Before resources are committed, the GM explains what reduction changes in the fiction. Each distinct complication receives its own severity, buyoff decision, mitigation and possible Resistance. Don't charge twice for different descriptions of the same consequence.
+--- a/docs/2d12System/chapter-2.13-example-of-play.typ
++++ b/docs/2d12System/chapter-2.13-example-of-play.typ
+@@ -48,2 +48,10 @@
+ #strong[Afterward.] Fresh Disposition in a new conflict won't refill pools or heal Tarin's shoulder. Treatment removes at most one tier of a lasting injury before a healing interval removes another (@core-treatment-healing). A Taken Out character who is healed still needs explicit permission to rejoin an ongoing conflict (@core-being-taken-out).
++
++=== 13.2 Four Outcomes of One Goal <core-example-four-outcomes>
++Tarin, with Stealth +2 and the tag #emph[quick hands] (Effort Level 1), wants to copy a shipping ledger in a customs office before the clerk returns. The table agrees that means filling the 3-segment #emph[Copy the Ledger] clock; each segment costs 1 Power (Advance). The GM names the danger: the clerk returns and spots him. The Difficulty is Standard 15, so Tarin needs 13+ on the dice (15 − 2). No status or Situational Condition applies, and he buys no bonus dice. If he succeeds, #emph[quick hands] supplies 1 Tag Power. Each case below is a separate roll of this same action.
++
++- #strong[1. Enough Power.] The Complication die shows 4 and the other die 12. Retain 4 + 12 = 16, then add Stealth +2 for a total of 18. That is 3 over Standard 15, and the lower Complication die makes it a Clean Success. Power: 1 base + 1 for the full 3 points + 1 Tag Power = #strong[3 Power]. Tarin buys Advance for 3 segments (3 Power). The clock fills, so he has the agreed goal. No Power is left, so no Weal.
++- #strong[2. Not enough Power.] The Complication die shows 3 and the other die 11. Retain 3 + 11 = 14, plus 2 for a total of 16. That is 1 over, which adds no Power, and the lower Complication die makes it a Clean Success. Power: 1 base + 1 Tag Power = #strong[2 Power]. Tarin buys Advance for 2 segments (2 Power): the clock stands at 2 of 3, and he has copied only part of the ledger. The roll succeeded, but the agreed goal needed 3 segments, so it isn't achieved. He could have spent Effort for +1 Power after success (3 points from the relevant pool, minus its Edge) to fill the clock; he doesn't.
++- #strong[3. Complication.] The Complication die shows 9 and the other die 7. Retain 9 + 7 = 16, plus 2 for a total of 18: the same 3 Power as case 1, but the higher Complication die makes it a Success with Complication. The GM names a minor consequence from the named danger: the clerk returns early and notices someone at the desk, and starts asking questions around the office. Tarin chooses first whether to buy it off, and declines the 1 Woe buyoff. He keeps all 3 Power for Advance, the Effect agreed before the roll, so he has no surplus. He could now spend Effort for +1 Power (3 points from the relevant pool, minus its Edge) and use it to mitigate the minor complication to nothing, or Resist it once. He accepts it instead. The clock is full and the ledger is copied: the complication can't empty a purchased Effect. Accepting it grants no Woe.
++- #strong[4. Failure with a Benefit.] The Complication die shows 3 and the other die 8. Retain 3 + 8 = 11, plus 2 for a total of 13, below Standard 15. The roll fails, and the lower Complication die makes it a Failure with a Benefit. It generates no Power, including Tag Power, and Effort can't buy Power after a failure, so the clock stays at 0 of 3. The GM names a useful opening: the ledger drawer is locked, but the clerk's key ring hangs by the door. That doesn't copy any of the ledger, and it grants no free key, Weal or bonus. If Tarin acts on it, that is a new action under normal rules.
+ // ART: Players around a kitchen table mid-game: dice, tokens and a half-filled clock between them.
+--- a/docs/2d12System/chapter-7-appendix-a-quick-reference.typ
++++ b/docs/2d12System/chapter-7-appendix-a-quick-reference.typ
+@@ -77,2 +77,4 @@
+ 
++Power bought after success with Effort or Weal is assigned once every complication is described and the buyoff choices are made. It can fund Effects, mitigation or both. No more Power can be bought once Resistance begins.
++
+ Buyoff closes once mitigation or Resistance begins. Reserve required Effect Power first; all complications share the action's budget. Removing a complication doesn't reverse failure or grant replacement Woe. Protected payments remain excluded (Core Rules @core-doubles).

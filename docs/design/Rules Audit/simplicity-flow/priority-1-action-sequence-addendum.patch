@@ -1,0 +1,18 @@
+--- a/docs/2d12System/chapter-7-appendix-a-quick-reference.typ
++++ b/docs/2d12System/chapter-7-appendix-a-quick-reference.typ
+@@ -89,3 +89,3 @@
+ 
+-Independent consequences still apply, including a permitted Risky action's separate Risk die. Eligible post-success Effort may purchase Power at normal costs and limits before allocation and mitigation. Pending Impede and Gain Position expire unused on a no-roll action; neither modifies the Power award or transfers to Risk or Resistance dice.
++Independent consequences still apply, including a permitted Risky action's separate Risk die. Eligible post-success Effort may purchase Power at normal costs and limits, with the timing in Core Rules @core-doubles. Pending Impede and Gain Position expire unused on a no-roll action; neither modifies the Power award or transfers to Risk or Resistance dice.
+ 
+--- a/docs/2d12System/chapter-adversaries-part-3.typ
++++ b/docs/2d12System/chapter-adversaries-part-3.typ
+@@ -13,7 +13,7 @@
+ 
+ === 7.7 Shared Special Timing <adv-shared-special-timing>
+ // PLAYTEST: Close declarations before reactions; Self-Repair before Bolt; phases before arrivals.
+-After a successful action, determine Power, allocate it, declare supplementary Specials and pay their costs. Check existing effects and effects already declared for this action. Close purchases and supplementary declarations, resolve expressly permitted reactions including Scan, then resolve uncancelled effects. Reactions don't reopen declarations. Cancelled purchases remain spent; no reallocation, substitution or late supplementary activation unless expressly permitted. This grants no additional action, reaction or activation permission. Self-Repair retains its expressly listed volley-end activation and payment window (@adv-guardian-self-repair).
++After a successful action, determine Power, allocate it, declare supplementary Specials and pay their costs. If the GM buys a complication on an opposing player character's roll in the same volley, add it and finish the player's response first, including any buyoff; Woe gained from that buyoff can pay for Specials declared here (Core Rules @core-doubles). Check existing effects and effects already declared for this action. Close purchases and supplementary declarations, resolve expressly permitted reactions including Scan, then resolve uncancelled effects. Reactions don't reopen declarations. Cancelled purchases remain spent; no reallocation, substitution or late supplementary activation unless expressly permitted. This grants no additional action, reaction or activation permission. Self-Repair retains its expressly listed volley-end activation and payment window (@adv-guardian-self-repair).
+ 
+ Complete both independent actions, their immediate consequences and permitted reactions. Then:
+ + Resolve eligible Self-Repair. Disposition recovery requires the side to remain above 0; status repair can't cancel pending defeat.

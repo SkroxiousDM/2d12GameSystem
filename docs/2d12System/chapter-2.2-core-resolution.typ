@@ -2,6 +2,26 @@
 
 == 2. Core Resolution <core-core-resolution>
   #columns(2, gutter: 6mm)[
+#strong[Action sequence.] Most actions follow this order. Each step names the section that holds its rules; this list doesn't replace them.
+
++ #strong[Goal and approach.] Say what you want to accomplish and how (@core-roll).
++ #strong[Permission and requirement.] Confirm the character can attempt it (@core-difficulty-ladder). Agree what accomplishing the goal takes, and what a smaller result achieves (@core-roll).
++ #strong[Difficulty and danger.] The GM sets the Difficulty or names the opposing procedure, names the danger, states unavoidable costs separately and, if the action is Risky, its rating (@core-roll, @core-risky-rolls).
++ #strong[Before the roll.] Declare and pay bonus dice (@core-bonus-dice-effort).
++ #strong[Roll.] Retain the Complication die and the highest other action die, then resolve any dice manipulation (@core-roll, @core-dice-manipulation).
++ #strong[Outcome and Power.] Compare the total with the Difficulty, classify the outcome and generate Power (@core-outcomes).
++ #strong[Complications.] The GM states every complication's concrete consequence and severity at the same time. For each one, you choose whether to buy it off with Woe (@core-doubles).
++ #strong[Buy the result.] Spend Power on Effects (@core-effects). Power bought after success with Effort or Weal joins the budget and can fund Effects, mitigation or both (@core-bonus-dice-effort, @core-weal). Keep enough for the Effect agreed before the roll.
++ #strong[Mitigate and Resist.] For each complication not bought off, spend surplus Power to mitigate it, then Resist what remains once if permitted (@core-doubles).
++ #strong[Record.] Note progress, lasting facts and resource changes (@core-effects), then return to the fiction.
+
+#strong[Success isn't the goal.] A successful roll lets you buy Effects; the Effects you buy are what the action accomplishes. If they meet the requirement agreed before the roll, the goal is achieved. If they fall short, record the progress they make. A complication can't cancel or empty a purchased Effect, and a Failure with a Benefit is a fictional opening, not a success (@core-outcomes).
+
+#strong[Cases that change the sequence.]
+- #strong[Automatic success] replaces the roll and uses its own stated Power award and restrictions (@core-outcomes, @core-bonus-dice-effort).
+- #strong[Versus tests] compare opposing totals instead of using a Difficulty (@core-outcomes).
+- #strong[Scripted conflicts] keep their own scripting, interaction, permitted-Effect and timing rules (@core-conflict-system, @core-costs-failures-complications). Where they differ from this list, they decide.
+
 === 2.1 The Roll <core-roll>
 #strong[Declare the goal first.] Before rolling, say what you want to accomplish and how. Agree which Effects can express it and what it takes: the Truth, tier, rating or clock segments needed (@core-effects). Settle this before the roll, and don't announce a new requirement afterward. If one action can't accomplish the whole goal, say what a smaller result achieves, or use a clock or a conflict.
 
@@ -102,7 +122,7 @@ You can add d12s to the roll. Always retain the Complication die and highest sin
 
 Example: Effort Level 2 lets you buy one bonus die before the roll, then spend again for +1 Power if you succeed.
 
-Eligible automatic successes also permit post-success Power purchases. Establish the specified Power award, then purchase Power before allocation and mitigation. Normal pool costs, Effort limits and explicit restrictions still apply. Lost, tied and trumped actions don't qualify; two opposing automatic successes that produce a stalemate don't qualify either. Bonus-die purchases have no effect on an action roll that isn't made.
+Eligible automatic successes also permit post-success Power purchases. Establish the specified Power award, then purchase Power with the timing in @core-doubles. Normal pool costs, Effort limits and explicit restrictions still apply. Lost, tied and trumped actions don't qualify; two opposing automatic successes that produce a stalemate don't qualify either. Bonus-die purchases have no effect on an action roll that isn't made.
 
 #strong[Paying costs.] Pay Effort and Help in full; you can't spend points a pool doesn't have unless a rule says so (@core-running-dry). Paying the last point runs the pool dry; a cost of 0 never does. Pay each listed cost separately, when its rule says. If a cost takes you out, finish that action, but buy no more Effort or abilities for it.
 
@@ -126,11 +146,11 @@ Every total below Difficulty fails. Matching retained dice produce one critical 
 
 #strong[Success Power.] Generate applicable Tag Power + 1 Power, +1 per full 3 points above Difficulty. Clean Success and Success with Complication generate the same Power. Critical Success adds +1 Power and a flourish fitting the purchased result, not an unpaid Effect or mechanical benefit.
 
-#strong[Failure Power.] Failure generates no Power, including Tag Power, and no automatic failure Woe. Accepting, mitigating or Resisting a complication grants no replacement Woe. Other explicit Woe triggers retain their own rules.
-
 #strong[Tag Power.] Each relevant tag supplies #strong[+1 Power];, #strong[maximum +2 per action];. A tag is relevant only when it materially supports the declared approach; being on your sheet isn't enough. The same tag can help one action and be compelled in another (@core-tags, @core-tyche-points). On a Failure, tags supply nothing, and their Power doesn't become Weal.
 
 #strong[Power buys the result.] Spend Power on #strong[Effects] (@core-effects); the Effects you buy are what the action accomplishes. A successful roll lets you buy them, but doesn't grant the declared goal by itself. If your purchases meet the requirement agreed before the roll, the goal is achieved; if they fall short, record the progress they make. Any Power you don\'t spend becomes #strong[Weal] (party pool, max 6), and accomplishes nothing in the fiction now.
+
+#strong[Failure Power.] Failure generates no Power, including Tag Power, and no automatic failure Woe. Accepting, mitigating or Resisting a complication grants no replacement Woe. Other explicit Woe triggers retain their own rules.
 
 #strong[Failure with a Benefit.] The attempt fails. The GM names a useful fictional opening arising from the attempt and informed by the approach. It may reveal another route, clarify an obstacle or create an opportunity, but doesn't accomplish the failed goal. It grants no Power, Weal, Tychē Points, numerical bonus, status tier or Condition rating. Acting on it follows normal rules and doesn't guarantee success. Independent complications must remain compatible with the opening.
 
@@ -177,6 +197,8 @@ Resolve each distinct complication separately:
 + If not, spend eligible surplus Power on mitigation, if desired.
 + Resist the remaining consequence once, if permitted and desired.
 + Resolve what remains.
+
+#strong[Power bought after success.] Power bought with Effort (@core-bonus-dice-effort) or Weal (@core-weal) after a success is assigned once every complication has been described and the Woe buyoff choices made. It joins the action's Power and can fund Effects, mitigation or both. No more Power can be bought once Resistance begins.
 
 Before resources are committed, the GM explains what reduction changes in the fiction. Each distinct complication receives its own severity, buyoff decision, mitigation and possible Resistance. Don't charge twice for different descriptions of the same consequence.
 

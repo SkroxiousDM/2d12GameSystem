@@ -6,6 +6,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Split Aetas Obscura setting bible (2026-12-11)
+
+- `docs/AetasObscura/aetas_obscura_setting_bible.md` (149,569 bytes) is split into `docs/AetasObscura/aetas-obscura-setting-bible/`: a `README.md` with the title, Table of Contents and the files in reading order, plus 11 parts of 5–18 KB: `01-premise-and-world.md` (§1–2), `02-cosmology.md` (§3 to How Magic Works), `03-secret-history-nephilim.md` (§3.4, 3.4.A), `04-secret-history-ages.md` (3.4.B–3.4 F, Who Knows What), `05-concordat-and-seven-seals.md` (§4, §5, 5.1), `06-sanguine-courts.md` (5.2), `07-twilight-courts-and-black-pharaoh.md` (5.3–5.4), `08-dagon-yith-apokryphon.md` (5.5–5.7), `09-cult-of-mormo.md` (5.8), `10-historical-magi.md` (§6) and `11-locations-timeline-running-glossary.md` (§7–9, §11).
+- Text moved unchanged. Only link targets changed: 72 cross-references now name the part file (`05-concordat-and-seven-seals.md#51-the-concord-of-the-seven-seals`). Ten anchors that were already broken are left as they were.
+- The old path is now a stub that links to the new folder. `setting-book/README.md` points its Canon line to the new folder.
+- Closes #83.
+
 ### Changed — CONTRIBUTING brought up to date (2026-12-11)
 
 - Submitting a Change: contributors check layout locally but no longer commit PDFs. A new What CI does section lists the five workflows, the `[skip ci]` PDF commits on `main` and the web edition PR to SkroxiousDM/SkroxiousDM.

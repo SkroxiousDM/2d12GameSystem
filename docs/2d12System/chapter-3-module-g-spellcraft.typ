@@ -152,5 +152,5 @@ Use any, all or none. Each replaces nothing in G.4; it adds a price.
 - #strong[Backlash.] The GM states a moderate Weariness backlash: #emph[drained −2]. Wren spends 1 surplus Power to reduce it to minor, and takes #emph[winded −1]. Under the optional Corruption cost she'd also mark 1 box, because she didn't reduce it to none.
 - #strong[Afterward.] Wren has spent 1 Pneuma. Her last 1 Power becomes Weal. #emph[winded −1] recovers normally.
 
-#strong[Sources.] Module G adapts the Element, Art and Conduit structure and the list of dangers from #emph[Witchery: A System of Magic for Tabletop Roleplaying] (2022)."Some text is from Witchery by Levi Kornelsen; used with permission."
+#strong[Sources.] Module G adapts the Element, Art and Conduit structure and the list of dangers from #link("https://levikornelsen.itch.io/witchery")[Witchery: A System of Magic for Tabletop Roleplaying]."Some text is from Witchery by Levi Kornelsen; used with permission."
 ]

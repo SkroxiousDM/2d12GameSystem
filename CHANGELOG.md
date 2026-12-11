@@ -14,6 +14,7 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 - A new Optional Modules section covers file naming, the next free letter, the Optional Modules chapter updates, PLAYTEST marking, design notes, feature branches and the CHANGELOG entry format.
 - A new AI editors section: agree the scope, get approval before changing the repository, decide design flags one at a time, and make one commit per changed file in multi-file passes. The one-commit-per-file rule also applies to everyone in step 5.
 - When a change ripples: the search now includes both character sheets, the modules, the one-shots and the setting Markdown files.
+- File size and splitting large files: a new 12-step procedure for splitting a file over 28,000 bytes. It covers finding large files, choosing split points and names, moving text unchanged, `#include` and Markdown index files, comparing before and after builds with `pdftotext`, one commit per file in a build-safe order, and the CHANGELOG entry and PR.
 
 ### Added — Module H: True Names (2026-12-11)
 

@@ -48,7 +48,7 @@ The draft covers a world overview, setting Descriptors and Focuses, a configurat
 2. Resolved: `acheron` is in the commit scope table in CONTRIBUTING.md on `main`.
 3. Resolved: Module H merged to `main` in PR #80, so the dependent text stays.
 4. What is the PC armour and weapon model? The draft leaves armour unresolved.
-5. Should the six Focuses go into the existing Focus chapters, or into a new setting chapter?
+5. Resolved: each Focus goes in the Generic Focuses chapter for its category, §3 Combat to §8 Weird.
 6. Should the setting add a Kind for the dead?
 7. Is the Risky 3 pressure acceptable?
 8. Are the adversary values and setting Specials priced correctly?

@@ -13,6 +13,15 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 - Both use the shared card in `docs/2d12System/blank-adversary-card.typ`. Each card follows Adversaries §2, The Card: Name, Threat, Kind, Rank and Role; boxes for Grit, Guard, Shrugs / Bodies and Armour; boxes for Attack, Defend, Feint, Maneuver and Other; and write-on lines for Harm, Power, Weakness, Kind traits, Role trait, Specials, Tell and Wants.
 - No rules change.
 
+### Added — Player quick reference sheets (2026-12-11)
+
+- Two new one-page A4 player sheets for The 2d12 System core rulebook, separate from Appendix A (Quick Reference). They cover the main flow of play only and leave out GM-only material.
+- `docs/2d12System/qr-sheet-core-resolution.typ`: the Core Rules §2 action sequence, modifiers, Difficulty ladder, odds, bonus dice and Effort, outcomes and Power, Effect prices (§5), Weal spends (§9.1) and complication responses with Resistance (§2.6, §6).
+- `docs/2d12System/qr-sheet-conflicts.typ`: Core Rules §§10.1–10.13 from setup to compromise: conflict types, setup and Superiority, scripting and rotation, action interactions, Power spending, conflict limits, accepting injury, defeat, compromise and concession.
+- `docs/2d12System/qr-sheet-style.typ` holds the shared page style, using the rulebook palette and fonts from `common.typ`.
+- New workflow `build-quick-reference-sheets.yml` builds both sheets into `pdf/` on `main`. CONTRIBUTING's What CI does table lists it.
+- No rules changed. Two Playtest Values are marked on the sheets: Woe-bought bonus dice and one pending Gain Position per side. Rule changes to §2, §5, §6, §9.1 or §§10.1–10.13 now need these sheets updated too.
+
 ### Changed — Split Aetas Obscura setting bible (2026-12-11)
 
 - `docs/AetasObscura/aetas_obscura_setting_bible.md` (149,569 bytes) is split into `docs/AetasObscura/aetas-obscura-setting-bible/`: a `README.md` with the title, Table of Contents and the files in reading order, plus 11 parts of 5–18 KB: `01-premise-and-world.md` (§1–2), `02-cosmology.md` (§3 to How Magic Works), `03-secret-history-nephilim.md` (§3.4, 3.4.A), `04-secret-history-ages.md` (3.4.B–3.4 F, Who Knows What), `05-concordat-and-seven-seals.md` (§4, §5, 5.1), `06-sanguine-courts.md` (5.2), `07-twilight-courts-and-black-pharaoh.md` (5.3–5.4), `08-dagon-yith-apokryphon.md` (5.5–5.7), `09-cult-of-mormo.md` (5.8), `10-historical-magi.md` (§6) and `11-locations-timeline-running-glossary.md` (§7–9, §11).

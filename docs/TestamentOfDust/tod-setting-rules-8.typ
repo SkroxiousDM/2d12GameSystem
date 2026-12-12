@@ -78,7 +78,7 @@ Old-world machines and relics use #strong[Module A --- Cyphers & Artifacts].
     table.hline(),
     [1], [True-light capsule], [4], [Attack (#emph[Sun-Sick] +2) against one vampire; a killing method only against a husk],
     [2], [Blood ampoule], [3], [Restore 3 Sōma; a dhampir also loses 2 Thirst],
-    [3], [Mist grenade], [3], [Create #emph[thick mist 3] for a scene],
+    [3], [Mist grenade], [3], [Create #emph[thick mist 2] for a scene],
     [4], [Gravity disc], [4], [Create #emph[Weightless] in a small area, or carry a heavy load as light],
     [5], [Mind-seal patch], [3], [Restore (fear); +1 to Resist intimidation and #emph[Presence] (§14)],
     [6], [Bloodline vial], [2], [Opens one door of a vampire's bloodline, or quiets one of its guardians for a scene],
@@ -129,7 +129,7 @@ Most sessions start with a contract, which is the party's shared #strong[Goal]. 
   , kind: table
   )
 
-Haggle over the fee as a core Negotiation conflict (Core Rules §10.4). A Hunter's reputation is a power tag (#emph[the Hunter who burned the Roth estate]) or a weakness tag (#emph[took the money and ran]). Rival crews use the World Turn (Module E.10, or Module C.5 without Module E). A dhampir negotiating with humans faces the Condition #emph[feared and despised 3] (§13).
+Haggle over the fee as a core Negotiation conflict (Core Rules §10.4). A Hunter's reputation is a power tag (#emph[the Hunter who burned the Roth estate]) or a weakness tag (#emph[took the money and ran]). Rival crews use the World Turn (Module E.10, or Module C.5 without Module E). A dhampir negotiating with humans faces the Condition #emph[feared and despised 2] (§13).
 
 === 10.2 Charter-Speech and Binding Instruments
 Charters, testaments, compacts and levy agreements bind only if they are written or sworn in #strong[charter-speech]: an archaic legal and liturgical form of the language. Notaries, clergy and record clerks can compose it, and so can some of the Kept.
@@ -197,23 +197,23 @@ Pick 1--3 for each scene, in addition to the #strong[time Truth] (§4). A Truth 
     align: (auto,auto,),
     table.header([Entry], [Typical effect],),
     table.hline(),
-    [#emph[Moonlit]], [Truth. Vampires and dhampirs see clearly. #emph[moonlit 1] hinders Stealth for everyone],
-    [#emph[Moonless]], [Truth. Vampires and dhampirs ignore it. #emph[moonless 3] hinders Notice],
+    [#emph[Moonlit]], [Truth. Vampires and dhampirs see clearly. #emph[moonlit 2] hinders Stealth for everyone],
+    [#emph[Moonless]], [Truth. Vampires and dhampirs ignore it. #emph[moonless 2] hinders Notice],
     [#emph[Merciless Sun]], [Truth. Sun-Sick gains rise (§7.1)],
     [#emph[Overcast]], [Truth. Sun-Sick +1 per scene for vampires; none for dhampirs],
     [#emph[Sunlit]], [Truth. Direct sun indoors (mirrors, a broken roof): Sun-Sick +1 per exchange],
-    [#emph[Warded Village]], [Truth. The townsfolk believe they're safe. Believers (§8.1) won't cross without defying a compel. Everyone else faces #emph[armed and watching 3], which hinders Stealth],
-    [#emph[Custom of Invitation]], [Truth. Entering a home uninvited breaks local custom: if seen, the scene gains #emph[hostile crowd 1]. Believers must defy a compel],
+    [#emph[Warded Village]], [Truth. The townsfolk believe they're safe. Believers (§8.1) won't cross without defying a compel. Everyone else faces #emph[armed and watching 2], which hinders Stealth],
+    [#emph[Custom of Invitation]], [Truth. Entering a home uninvited breaks local custom: if seen, the scene gains #emph[hostile crowd 2]. Believers must defy a compel],
     [#emph[Their Own House]], [Truth. Inside a place that answers to the vampire's bloodline: its Woe spends cost 1 less (minimum 1)],
-    [#emph[Frightened Villagers]], [Truth. Failures may start a mob. #emph[frightened villagers 3] hinders Persuade],
-    [#emph[Feared and Despised]], [Truth for dhampirs and mutants. #emph[feared and despised 3] hinders all their social rolls with humans],
-    [#emph[Coveted]], [Truth for a dhampir among a vampire household. #emph[coveted 3] helps their social rolls there, but every success puts them further in the household's debt],
-    [#emph[Thick Mist]], [Truth. #emph[thick mist 3] hinders Shoot and Notice],
+    [#emph[Frightened Villagers]], [Truth. Failures may start a mob. #emph[frightened villagers 2] hinders Persuade],
+    [#emph[Feared and Despised]], [Truth for dhampirs and mutants. #emph[feared and despised 2] hinders all their social rolls with humans],
+    [#emph[Coveted]], [Truth for a dhampir among a vampire household. #emph[coveted 2] helps their social rolls there, but every success puts them further in the household's debt],
+    [#emph[Thick Mist]], [Truth. #emph[thick mist 2] hinders Shoot and Notice],
     [#emph[Guardian Machines]], [Truth. A danger clock of 4: when it fills, the guardians attack],
     [#emph[Blood on the Air]], [Truth. Thirst +1 for dhampirs; a vampire at Blood Debt 3 or higher must act on it or take −1],
     [#emph[False Dawn]], [Truth. True-light lamps: vampires gain Sun-Sick +1 per exchange and can't recover. #emph[false dawn 1] hinders all their rolls (one exchange or scene)],
-    [#emph[Dust Storm]], [Truth. #emph[dust storm 3] hinders Ride, Shoot and Notice],
-    [#emph[Hostile Crowd]], [Truth. Violence draws a mob. #emph[hostile crowd 1] hinders social rolls],
+    [#emph[Dust Storm]], [Truth. #emph[dust storm 2] hinders Ride, Shoot and Notice],
+    [#emph[Hostile Crowd]], [Truth. Violence draws a mob. #emph[hostile crowd 2] hinders social rolls],
   )]
   , kind: table
   )

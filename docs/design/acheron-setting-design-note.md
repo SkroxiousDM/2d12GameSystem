@@ -39,14 +39,14 @@ The draft covers a world overview, setting Descriptors and Focuses, a configurat
 
 - **Risky 3 pressure.** *Magic Is Hungry* makes every spell Risky 2. Blood Price adds 1, which reaches the Risky 3 cap. Nothing can raise it further, including a Site Truth or the GM's 1 Woe. Corruption stacks on top, so a desperate caster can reach a Pneuma Scar quickly. This is intended, but it is untested.
 - **River-Marked Focus.** It rerolls the Risk die once per scene. That is an explicit exception to the generic rule that action rerolls leave the Risk die unchanged (Core Rules §2.8).
-- **Module H.** It exists only on `feat/core-module-h-true-names` and is a PLAYTEST proposal. The sorcery chapter's §3.6 and one bestiary True Name depend on it.
+- **Module H.** It merged to `main` in PR #80 and is itself marked PLAYTEST. The sorcery chapter's §3.6 and one bestiary True Name depend on it.
 - **Bestiary.** All seven cards use the core Rank table. "Other" is set to the Fair rating, and three setting Specials (Curse, Grave-Chill, Drag Under) are priced against the Woe table by estimate.
 
 ## 6. Open questions
 
 1. Is a new setting folder the right container, and should it later become a Typst book?
 2. Should `acheron` join the commit scope table in CONTRIBUTING.md?
-3. Should Module H merge before the setting, or should the dependent text be dropped?
+3. Resolved: Module H merged to `main` in PR #80, so the dependent text stays.
 4. What is the PC armour and weapon model? The draft leaves armour unresolved.
 5. Should the six Focuses go into the existing Focus chapters, or into a new setting chapter?
 6. Should the setting add a Kind for the dead?

@@ -39,11 +39,6 @@ Acheron is a gritty, low-fantasy sword-and-sorcery setting: thieves in rotting c
 - Problem: The bestiary uses only the core Human, Beast and Guardian Kinds. A setting may add Kinds (the dead, spawn of the river).
 - Decision needed: Add a setting Kind, or keep the stand-ins.
 
-### Editorial query: Module H dependency
-- Type: reference
-- Problem: Module H exists only on `feat/core-module-h-true-names` and is a PLAYTEST proposal. §3.6 of the sorcery chapter and the bestiary True Name notes depend on it.
-- Decision needed: Merge H first, or drop the dependent text.
-
 ### Editorial query: Risky 3 pressure
 - Type: mechanical impact
 - Problem: *Magic Is Hungry* (Risky 2) with Blood Price (+1) reaches the Risky 3 cap, and Corruption stacks on top.

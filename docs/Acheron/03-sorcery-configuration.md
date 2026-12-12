@@ -2,7 +2,7 @@
 
 Acheron uses **Module G (Spellcraft)** for all sorcery and **Module H (True Names)** for naming and commanding spirits. This chapter only configures them. It restates no G or H procedure; read those modules for the casting steps, the Art and Conduit rules and the danger table.
 
-> **Dependency:** Module G is on `main`. Module H is on the unmerged branch `feat/core-module-h-true-names` and is itself a PLAYTEST proposal. If H isn't merged, drop §3.6 and the bestiary True Name notes.
+> **Dependency:** Modules G and H are both on `main`. Module H is itself marked PLAYTEST.
 >
 > **PLAYTEST:** every choice below is a proposal. Verify citations against the current source before merging.
 

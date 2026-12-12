@@ -38,7 +38,7 @@ The draft covers a world overview, setting Descriptors and Focuses, a configurat
 ## 5. Mechanical implications
 
 - **Risky 3 pressure.** *Magic Is Hungry* makes every spell Risky 2. Blood Price adds 1, which reaches the Risky 3 cap. Nothing can raise it further, including a Site Truth or the GM's 1 Woe. Corruption stacks on top, so a desperate caster can reach a Pneuma Scar quickly. This is intended, but it is untested.
-- **River-Marked Focus.** It rerolls the Risk die once per scene. That is an explicit exception to the generic rule that action rerolls leave the Risk die unchanged (Core Rules §2.8).
+- **River-Marked Focus.** Tier 1 gives a Water rote through Module G.1 Witch Talent. Tier 2a rerolls the Risk die once per scene. That is an explicit exception to the generic rule that action rerolls leave the Risk die unchanged (Core Rules §2.8).
 - **Module H.** It merged to `main` in PR #80 and is itself marked PLAYTEST. The sorcery chapter's §3.6 and one bestiary True Name depend on it.
 - **Bestiary.** All seven cards use the core Rank table. "Other" is set to the Fair rating, and three setting Specials (Curse, Grave-Chill, Drag Under) are priced against the Woe table by estimate.
 

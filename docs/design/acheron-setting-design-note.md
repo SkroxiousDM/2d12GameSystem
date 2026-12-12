@@ -33,14 +33,14 @@ The draft covers a world overview, setting Descriptors and Focuses, a configurat
 
 - **A setting-specific Verb and Noun system.** Rejected because Module G already provides Element, Art and Conduit, and it would have added a second magic procedure.
 - **A new Playbook for the sorcerer.** Rejected because the Arcana Adept already covers the role through Module G.1.
-- **Setting-specific Kinds for the dead.** Deferred. The bestiary uses Human and Beast stand-ins until a Kind package is approved.
+- **A Kind for the dead.** One setting Kind, Dead, in `05-bestiary.md`. Mindless dead have no Feint and can't be reasoned with; Bound dead think and each has a True Name (Module H). The Drowned Hierophant is Bound dead; the Ghoul Pack stays Beast.
 
 ## 5. Mechanical implications
 
 - **Risky 3 pressure.** *Magic Is Hungry* makes every spell Risky 2. Blood Price adds 1, which reaches the Risky 3 cap. Nothing can raise it further, including a Site Truth or the GM's 1 Woe. Corruption stacks on top, so a desperate caster can reach a Pneuma Scar quickly. This is intended, but it is untested.
 - **River-Marked Focus.** Tier 1 gives a Water rote through Module G.1 Witch Talent. Tier 2a rerolls the Risk die once per scene. That is an explicit exception to the generic rule that action rerolls leave the Risk die unchanged (Core Rules §2.8).
 - **Module H.** It merged to `main` in PR #80 and is itself marked PLAYTEST. The sorcery chapter's §3.6 and one bestiary True Name depend on it.
-- **Bestiary.** All seven cards use the core Rank table. "Other" is set to the Fair rating, and three setting Specials (Curse, Grave-Chill, Drag Under) are priced against the Woe table by estimate.
+- **Bestiary.** All seven cards use the core Rank table. "Other" is set to the Fair rating, and the setting Specials (Curse and the Dead Specials) are priced against the Woe table by estimate. Grave-Chill is 3 Woe, as both an area effect and a tier-3 status.
 
 ## 6. Open questions
 
@@ -49,7 +49,7 @@ The draft covers a world overview, setting Descriptors and Focuses, a configurat
 3. Resolved: Module H merged to `main` in PR #80, so the dependent text stays.
 4. What is the PC armour and weapon model? The draft leaves armour unresolved.
 5. Resolved: each Focus goes in the Generic Focuses chapter for its category, §3 Combat to §8 Weird.
-6. Should the setting add a Kind for the dead?
+6. Resolved: one Dead Kind, with Mindless and Bound dead. Bound dead have a True Name.
 7. Is the Risky 3 pressure acceptable?
 8. Are the adversary values and setting Specials priced correctly?
 9. Do the Core Rules citations still match `main`? It changed after the first draft.

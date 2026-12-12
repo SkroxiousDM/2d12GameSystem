@@ -42,6 +42,7 @@ The rules come as separate books. The core rulebook is the complete engine. Each
 │   │   ├── 2d12-character-sheet-v2.typ   Character sheet
 │   │   └── art/playbooks/                    Frontier playbook art
 │   ├── Aetas Obscura/                        Aetas Obscura setting (in development)
+│   ├── Acheron/                        Acheron setting (in development)
 │   ├── design/                               Design documents, playtest reports, rule drafts
 │   └── Archive/
 │       ├── 2d12 Version 1/                   The retired Version 1 rules

@@ -45,7 +45,7 @@ The draft covers a world overview, setting Descriptors and Focuses, a configurat
 ## 6. Open questions
 
 1. Is a new setting folder the right container, and should it later become a Typst book?
-2. Should `acheron` join the commit scope table in CONTRIBUTING.md?
+2. Resolved: `acheron` is in the commit scope table in CONTRIBUTING.md on `main`.
 3. Resolved: Module H merged to `main` in PR #80, so the dependent text stays.
 4. What is the PC armour and weapon model? The draft leaves armour unresolved.
 5. Should the six Focuses go into the existing Focus chapters, or into a new setting chapter?

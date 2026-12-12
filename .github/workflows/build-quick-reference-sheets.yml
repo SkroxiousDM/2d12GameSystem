@@ -1,0 +1,90 @@
+name: Build player quick reference sheets
+on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'pdf/**'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: book-pdf-commit-${{ github.ref }}
+  cancel-in-progress: false
+  queue: max
+jobs:
+  compile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Check out source branch
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+      - name: Prepare output directory
+        run: mkdir -p build/quick-reference-sheets pdf
+      - name: Install Typst
+        uses: typst-community/setup-typst@v4
+        with:
+          typst-version: '0.15.0'
+      - name: Fetch sheet fonts
+        run: |
+          set -euo pipefail
+          {
+            git clone --depth 1 --filter=blob:none --sparse https://github.com/google/fonts.git .build-fonts
+            git -C .build-fonts sparse-checkout set ofl/ebgaramond ofl/sourcesans3
+            git -C .build-fonts rev-parse HEAD
+            test -n "$(find .build-fonts/ofl/ebgaramond -name '*.ttf' -print -quit)"
+            test -n "$(find .build-fonts/ofl/sourcesans3 -name '*.ttf' -print -quit)"
+          } 2>&1 | tee build/quick-reference-sheets/font-setup.log
+      - name: Record compiler and available fonts
+        run: |
+          set -euo pipefail
+          git rev-parse HEAD > build/quick-reference-sheets/source-commit.txt
+          typst --version | tee build/quick-reference-sheets/build-info.txt
+          typst fonts --font-path .build-fonts/ofl > build/quick-reference-sheets/fonts.txt
+          grep -Fx 'EB Garamond' build/quick-reference-sheets/fonts.txt
+          grep -Fx 'Source Sans 3' build/quick-reference-sheets/fonts.txt
+      - name: Compile quick reference sheets
+        run: |
+          set -euo pipefail
+          for sheet in qr-sheet-core-resolution qr-sheet-conflicts; do
+            typst compile --root . --font-path .build-fonts/ofl "docs/2d12System/$sheet.typ" "pdf/$sheet.pdf" 2>&1 | tee "build/quick-reference-sheets/$sheet-compile.log"
+            test -s "pdf/$sheet.pdf"
+          done
+      - name: Commit generated PDFs
+        env:
+          TARGET_BRANCH: ${{ github.ref_name }}
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -f -- pdf/qr-sheet-core-resolution.pdf pdf/qr-sheet-conflicts.pdf
+          if git diff --cached --quiet; then
+            echo 'Quick reference sheet PDFs are unchanged.'
+            exit 0
+          fi
+          git commit -m 'docs: update quick reference sheet PDFs [skip ci]'
+          git push origin "HEAD:refs/heads/$TARGET_BRANCH"
+      - name: Upload PDFs and diagnostic logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: quick-reference-sheets-${{ github.run_number }}
+          path: |
+            pdf/qr-sheet-core-resolution.pdf
+            pdf/qr-sheet-conflicts.pdf
+            build/quick-reference-sheets/
+          if-no-files-found: warn
+          retention-days: 2
+      - name: Write build summary
+        if: always()
+        run: |
+          {
+            echo '## Player quick reference sheets build'
+            echo 'Repository output: pdf/qr-sheet-core-resolution.pdf, pdf/qr-sheet-conflicts.pdf'
+            echo 'See the commit step for publication status and the artifact for diagnostic logs.'
+          } >> "$GITHUB_STEP_SUMMARY"

@@ -103,42 +103,116 @@ Each Descriptor gives +2 to one pool, two double-sided tags, a suggested Instinc
 
 ## 2.4 Focuses
 
-Focuses refine a Playbook. The six drafts below use the Trigger, Cost, Benefit, Limit fields. Each is a **PLAYTEST** proposal: numbers need checking against the existing Focus chapters.
+Focuses refine a Playbook. Each Acheron Focus follows Generic Focuses §1.1: two fixed double-sided tags, a PC link, a fixed Tier 1 ability, and a choice of two at Tiers 2 and 3. Each has exactly one ★ option, at Tier 3. All abilities follow the Ability limits in Generic Playbooks §1.2 and Generic Focuses §1.3. Every ability is **PLAYTEST**.
 
-> **Editorial query:** assign each Focus to an existing Focus chapter (Combat, Stealth and Precision, Knowledge, Social, Wilderness, Weird) or approve a new setting chapter. River-Marked is a Weird Focus and is the likely path for a non-Adept caster (Module G.1).
+Each heading gives the working name and a sentence form that completes "...who [Focus]".
+
+> **Editorial query:** assign each Focus to an existing Focus chapter (Combat, Stealth and Precision, Knowledge, Social, Wilderness, Weird) or approve a new setting chapter. River-Marked is a Weird Focus and the usual path for a non-Adept caster (Module G.1).
 
 ### Shieldwall (Combat)
-- **Trigger:** You Defend alongside an ally in the same conflict.
-- **Cost:** 1 Sōma.
-- **Benefit:** Your ally gains the Situational Condition *shield cover 1* for that volley.
-- **Limit:** Once per volley.
+Sentence form: **Stands in the Shieldwall**. Suits: Bellator, Explorator.
+
+> Shield to shield. The line holds, or everyone dies.
+
+- **PC link:** "[PC] stood beside me in the line when the rest ran."
+- **Tags:**
+  - *The Line Holds.* Power: Fight in formation, brace against a charge or hold a narrow place. Compel: You keep your place in the line when the smart move is to break.
+  - *My Shield Covers Two.* Power: Protect the person beside you or catch a blow meant for them. Compel: You cover someone who didn't ask and leave yourself open.
+
+| Tier | Ability | Trigger | Cost | Benefit | Limit |
+|---|---|---|---|---|---|
+| 1 | **Shieldwall** | You Defend alongside an ally in the same conflict. | 1 Sōma. | Your ally gains the Situational Condition *locked shields 1* for that volley. | Once per volley. |
+| 2a | **Brace** | You commit Power to a Defend. | 1 Sōma. | Restore 1 more Disposition, up to your side's starting value. | Once per scene. |
+| 2b | **Take the Blow** | An ally next to you takes an imposed physical status. Declare it before they Resist. | No additional cost. | You take the status in their place, then Resist it normally. | Once per scene. It redirects and doesn't reduce the tier. A protected payment can't be redirected. |
+| 3a | **Advance the Line** | You succeed on a Defend. | 1 Sōma. | Your side's next acting participant gains one bonus die on their action roll, as Gain Position. | Once per scene. Counts toward the +2 bonus die maximum. |
+| 3b | **★ Unbroken** | Your side would lose its last Disposition while you stand in the line. | Take *wounded −3* as an accepted payment. It must follow from holding the line. Apply normal stacking. | Your side keeps 1 Disposition. | Once per session. Not if you are Taken Out. This isn't an injury trade. |
 
 ### Alley Knife (Stealth and Precision)
-- **Trigger:** You win a Feint against an opponent who hasn't noticed you.
-- **Cost:** None.
-- **Benefit:** +1 Power on that action.
-- **Limit:** Once per scene.
+Sentence form: **Never Shows the Knife**. Suits: Furcifer, Explorator.
+
+> You never see the knife. That's the point.
+
+- **PC link:** "[PC] saw what I did in the alley and has never asked about it."
+- **Tags:**
+  - *Nobody Sees the Knife.* Power: Strike, hide a blade or move unseen in close quarters. Compel: You reach for the knife when words would have worked.
+  - *I Know Every Back Way.* Power: Find a place's alley, drain or back stair. Compel: A guild or gang claims the route you used.
+
+| Tier | Ability | Trigger | Cost | Benefit | Limit |
+|---|---|---|---|---|---|
+| 1 | **Alley Knife** | You succeed on a Feint against an opponent who hasn't noticed you. | No additional cost. | +1 Power on that action. | Once per scene. |
+| 2a | **Read the Mark** | You watch a target unseen for a scene. | 1 Mētis. | Ask one Discover question about their guard, purse or habits, without rolling or spending Power. | Once per target per session. |
+| 2b | **Into the Shadows** | You succeed on a Maneuver and buy Create a Situational Condition that hides you. | No additional cost. | The Create costs 1 Power less, to a minimum of 1. | Once per scene. |
+| 3a | **Cut and Gone** | You succeed on a Feint. | 1 Mētis. | You may spend that Feint's Power on Gain Position, as if it were a Maneuver. | Once per conflict. Gain Position only. |
+| 3b | **★ Silent Kill** | Outside a scripted conflict, you strike an unaware ordinary NPC from hiding. Use it before rolling. | 1 Mētis, and give the GM 1 Woe. | The action succeeds automatically and the NPC is Taken Out quietly. | Once per scene. Not against an Established or Great NPC or anyone in a conflict. |
 
 ### Old Hand Reader (Knowledge)
-- **Trigger:** You study a Karuun inscription or ward for a scene.
-- **Cost:** 1 Psychē.
-- **Benefit:** Your first Discover question on that inscription or ward costs 0 Power.
-- **Limit:** Further questions cost the normal 1 Power. Applies only to Karuun script or craft.
+Sentence form: **Reads the Old Hand**. Suits: Savant, Adept, Explorator.
 
-### Horse-Clan Rider (Wilderness)
-- **Trigger:** You travel overland on a mount.
-- **Cost:** None.
-- **Benefit:** Gain the tag *swift mount* for the journey.
-- **Limit:** Ends when the mount is hurt or lost.
+> The empire is dead. Its handwriting isn't.
+
+- **PC link:** "[PC] carried me out of the tomb where I stopped to read one more line."
+- **Tags:**
+  - *Karuun Craft Has Rules.* Power: Reason out how a Karuun ward, lock or guardian works. Compel: You trust old rules that a new danger doesn't follow.
+  - *Every Ruin Has a Plan.* Power: Map a ruin from its layout, or find the hidden room or the way out. Compel: You follow the old plan when the place has changed.
+
+| Tier | Ability | Trigger | Cost | Benefit | Limit |
+|---|---|---|---|---|---|
+| 1 | **Old Hand Reader** | You study a Karuun inscription or ward for a scene. | 1 Psychē. | Your first Discover question on that inscription or ward costs 0 Power. | Further questions cost the normal 1 Power. Applies only to Karuun script or craft. |
+| 2a | **Ward-Breaker** | You act against a Karuun ward, seal or Guardian. | 1 Psychē. | *Karuun Craft Has Rules* can supply Tag Power 1 above the tag cap (maximum +3). | Once per scene. That tag only. |
+| 2b | **Old Sources** | You spend a scene studying Karuun texts toward a clock. | 1 Psychē. | On a success, advance that clock 1 extra segment. | Once per session. That clock only. |
+| 3a | **Know It Cold** | You make a Lore roll about Karuun history, script or craft. | No additional cost. | The roll is one Difficulty step easier (−3). | Once per scene. Difficulty rolls only, never a versus test. |
+| 3b | **★ The Empire's Grammar** | You cast your one Karuun rote. | Take this ability as an Advance. Each casting costs the normal spell price (Module G.4). | Gain Witch Talent (Module G.1) with one rote, agreed with the GM, from a Karuun text you've read. Cast it with Lore instead of Arcana. | Requires Module G. Witch Talent's limits apply. |
+
+### Horse-Clan Rider (Wilderness and Travel)
+Sentence form: **Rides With the Ash Clans**. Suits: Explorator, Bellator.
+
+> The Marches are wide, and you were born to cross them.
+
+- **PC link:** "[PC] is the only city-dweller my clan would let ride with us."
+- **Tags:**
+  - *My Horse Knows Me.* Power: Ride hard, calm a mount or fight from the saddle. Compel: You won't leave your horse, even when you should.
+  - *Eyes on the Horizon.* Power: Spot riders, weather or smoke across open country. Compel: You see trouble far off and ride toward it.
+
+| Tier | Ability | Trigger | Cost | Benefit | Limit |
+|---|---|---|---|---|---|
+| 1 | **Horse-Clan Rider** | You travel overland on a mount. | No additional cost. | Gain the tag *swift mount* for the journey. | Ends when the mount is hurt or lost. |
+| 2a | **Ride Hard** | You succeed as Guide on a mounted leg (Module B.5). | 1 Sōma. | Advance the Journey clock 1 extra segment. | Once per leg. That clock only. Requires Module B. |
+| 2b | **Horse Archer** | You shoot from the saddle in a Fight or Chase conflict. | No additional cost. | Use Shoot instead of the skill your action would normally use. | Once per scene. You must be mounted. This changes only the skill, not the action's interaction or permitted Effects. |
+| 3a | **Run Them Down** | You commit Power to an Attack in a Chase conflict while mounted. | 1 Sōma. | Remove 1 more opposing Disposition. | Once per conflict. |
+| 3b | **★ Clan-Sworn Riders** | You call on your clan in open country. | 1 Pneuma. | A band of clan riders joins your side for the scene as a crew. | Once per session. The crew is one participant in your side's script and rotation, with no Disposition track or injury trade of its own (Generic Focuses §1.3). |
 
 ### Silver Tongue (Social)
-- **Trigger:** You Argue with a named person in a negotiation.
-- **Cost:** 1 Pneuma.
-- **Benefit:** Create the Situational Condition *trusted by (name) 1* at 1 Power less, minimum 1.
-- **Limit:** Once per negotiation.
+Sentence form: **Speaks With a Silver Tongue**. Suits: Interlocutor, Furcifer.
 
-### River-Marked (Weird)
-- **Trigger:** You cast a spell (Module G.4).
-- **Cost:** 1 Pneuma, in addition to the spell's own price.
-- **Benefit:** Reroll the Risk die once and keep the new result. This is an explicit ability and so an exception to the generic rule that action rerolls leave the Risk die unchanged (Core Rules §2.8).
-- **Limit:** Once per scene.
+> Every bargain in the Reach is a lie both sides agree to.
+
+- **PC link:** "[PC] has heard me lie to a magistrate and still trusts me."
+- **Tags:**
+  - *Everyone Has a Price.* Power: Bargain, bribe or find out what someone wants. Compel: You assume a price where there is only loyalty.
+  - *I Speak Their Tongue.* Power: Talk to anyone in their own dialect, guild cant or clan speech. Compel: Someone overhears you speaking a tongue you shouldn't know.
+
+| Tier | Ability | Trigger | Cost | Benefit | Limit |
+|---|---|---|---|---|---|
+| 1 | **Silver Tongue** | You succeed on a Persuade roll, or on a Maneuver in a Negotiation or Argument conflict, with a named person. | 1 Pneuma. | Create the Situational Condition *trusted by (name) 1* at 1 Power less, minimum 1. | Once per scene. |
+| 2a | **Read the Room** | A Negotiation or Argument conflict begins. | No additional cost. | Ask one Discover question about what the other side wants, without rolling or spending Power. | Once per conflict. |
+| 2b | **Smooth It Over** | A social roll triggers a complication. | 1 Pneuma. | Reduce its severity one step: major to moderate, or moderate to minor. | Once per scene. A protected payment can't be reduced. |
+| 3a | **Sealed Bargain** | Your side wins a Negotiation conflict. | No additional cost. | Record the Truth *(Name) Owes Us a Favour*. With Module E, record a favour instead (Module E.7). | Once per session. |
+| 3b | **★ Every Man's Price** | Before a Negotiation or Argument volley is revealed, you name what a supporter of the other side really wants. | Give the GM 2 Woe. | That supporter withdraws its support: the opposing side loses 2 Disposition, and the supporter takes no further part. | Once per session. Not against the opposing leader or anyone whose stake is the objective itself. |
+
+### River-Marked ◈ (Weird)
+Sentence form: **Came Back From the River**. Suits: Adept, Savant, any.
+
+> You drowned in the Acheron. It sent you back with something.
+
+- **PC link:** "[PC] pulled me out of the black water, and I haven't told them what I saw."
+- **Tags:**
+  - *The River Is in My Blood.* Power: Sense the dead, cold water or the Drowned Court's work. Compel: The river calls, and you go to it.
+  - *I Have Been Under.* Power: Hold your breath, endure cold or face drowning. Compel: The Drowned Court thinks you belong to it.
+
+| Tier | Ability | Trigger | Cost | Benefit | Limit |
+|---|---|---|---|---|---|
+| 1 | **Black Water** | You cast your one known Water rote. | Each casting costs the normal spell price (Module G.4). | Gain Witch Talent (Module G.1) with one Water rote agreed with the GM. | Requires Module G. Witch Talent's limits apply. |
+| 2a | **Turn the Current** | You cast a spell (Module G.4). | 1 Pneuma, in addition to the spell's price. | Reroll the Risk die once and keep the new result. This is an explicit ability, so it is an exception to Core Rules §2.8. | Once per scene. |
+| 2b | **Ask the Drowned** | You are by the Acheron or a drowned body. | 1 Pneuma. | Ask the dead one Discover question, without rolling or spending Power. | Once per scene. The dead know only what they knew. |
+| 3a | **Learn the River** | You take this ability. | No additional cost. | Learn the Water Element and the Art and Conduit of your Black Water rote. You can now improvise spells with them (Module G.1). | Requires Module G and Black Water. |
+| 3b | **★ The River Answers** | You cast a Water spell within sight of the Acheron. Use it before rolling. | 1 Pneuma, in addition to the spell's price. | The spell isn't Risky: roll no Risk die, whatever the Magic Truth or Site Truth. | Once per session. Other complications and backlash still apply. |

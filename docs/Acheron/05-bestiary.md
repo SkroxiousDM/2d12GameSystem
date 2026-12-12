@@ -2,7 +2,7 @@
 
 Adversaries use the core card format and Rank table (Adversaries §2–§3). Ratings follow the Rank table: Best, Fair and Weak by Role. Beasts have no Feint. "Other" is set to the Fair rating.
 
-> **Editorial query:** confirm that "Other = Fair" is right, and that the setting Specials (Curse, Grave-Chill, Drag Under) are priced correctly against the Woe table in Adversaries §3, Step 5.
+> **Editorial query:** confirm that "Other = Fair" is right, and that the setting Specials (Curse and the Dead Specials) are priced correctly against the Woe table in Adversaries §3, Step 5. Grave-Chill is set at 3 Woe, because it is both an area effect and a tier-3 status.
 
 ## Building notes
 
@@ -10,7 +10,25 @@ Adversaries use the core card format and Rank table (Adversaries §2–§3). Rat
 - Keep actors to party size + 1 or fewer. Use minion groups for crowds.
 - The budget numbers are legacy and under playtest (Adversaries §5).
 - **Adversary sorcery is not Module G.** Ordinary adversaries have no pools (Adversaries §1). Their sorcery is a priced Special, named for the Element and Art it echoes.
-- **True Names (Module H).** Only creatures the GM chooses have one. See `03-sorcery-configuration.md` §3.6.
+- **True Names (Module H).** Only creatures the GM chooses have one, except that every Bound dead has one (Dead Kind). See `03-sorcery-configuration.md` §3.6.
+
+## Dead Kind package
+
+**PLAYTEST.** Acheron's setting Kind, alongside the core Human, Beast and Guardian packages (Adversaries §4). Use it for anything that died and didn't stay down. A tomb-fed ghoul that never died is a Beast.
+
+- **No Morale.** The dead never flee or surrender.
+- **Fearless.** Immune to fear and Intimidate.
+- **Held here.** One of its weakness tags names what holds it: its grave, an oath, a debt or its name (*bound to the shrine*). It uses one of the Rank's weakness tags and doesn't add one.
+- **Mindless dead** have no Feint (Best, Fair, Fair, as a Beast) and can't be reasoned with. No Persuade, Argument or Negotiation works on them.
+- **Bound dead** think. They Feint normally and can be talked to, but not frightened. Each has a True Name (Module H.1), written by the GM. Without Module H, treat the True Name as an ordinary weakness tag the PCs can Discover.
+
+| Special | Woe | Effect |
+|---|---|---|
+| Dread | 0 | Once per scene, when it is first revealed, one PC who can see it takes *rattled −1*. Resist normally. |
+| Clutching Hands | 1 | Once per bearer per exchange, after a successful Attack, Impede the opposing next scripted action in a later volley. Uses Dirty Trick's timing (Adversaries §7.7–7.8). |
+| Grave-Chill | 3 | An area Attack. Every PC it affects also takes *chilled −3*, with separate Resistance. |
+| Rise Again | 3 | Once per conflict, after a successful assigned action, restore 3 of its side's shared Disposition, up to the side's starting value. Not from 0. |
+| Drag Under | 3 | Changes the scene. Create a Truth that turns the ground against the living (*Water Rises Through the Floor*). |
 
 ## Cards
 
@@ -80,18 +98,14 @@ Specials: Curse (2 Woe: Wyrd-Infusing. After a successful Maneuver, record *curs
 Tell: a smell of old paper and cold iron.
 Wants: your relic, and silence about how she got hers.
 
-### The Drowned Hierophant — Human · Great · Leader   Threat 8
+### The Drowned Hierophant — Dead · Great · Leader   Threat 8
 Grit 8 · Guard +2 · Shrugs 2 · Armour 1
 Attack +3 · Defend +6 · Feint +3 · Maneuver +1 · Other +3
 Harm: *claimed −3* (the river's touch)
 Power tags: *speaks for the Acheron*, *drowned court*, *cold hands of the dead*, *the river rises for him* · Weakness tags: *bound to the shrine*, *remembers his name*
-Kind: Human
+Kind: Dead (Bound: thinks, Feints, can be talked to; held by *bound to the shrine*)
 Role: Leader — **Command.** As in the Role table.
-Specials: Grave-Chill (2 Woe: Water-Infusing area Attack with a tier-3 *chilled −3*), Drag Under (3 Woe: scene change; create the Truth *Water Rises Through the Floor*), Call for Help (2 Woe per copy)
+Specials: Grave-Chill (3 Woe, Water-Infusing), Drag Under (3 Woe: *Water Rises Through the Floor*), Rise Again (3 Woe)
 Tell: his voice echoes when the water is still.
 Wants: the living brought to the river.
 True Name (GM-only, Module H): *I always keep the river's count*. The party knows only the words it has learned.
-
-## Open questions
-
-- Add a setting Kind for the dead (Undead) with its own package? The cards use Beast or Human as stand-ins.

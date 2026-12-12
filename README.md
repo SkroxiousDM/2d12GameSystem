@@ -1,6 +1,8 @@
 # The 2d12 System
 
-The **2d12 System** is a setting-neutral tabletop roleplaying engine. Every action is one roll:
+The **2d12 System** A setting-neutral engine of driven characters, tactical commitments and consequential success. 
+
+Every action is one roll:
 
 > **2d12 + Skill + Modifiers vs. Difficulty**
 

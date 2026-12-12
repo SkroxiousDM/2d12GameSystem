@@ -6,6 +6,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Core Rulebook Appendix C, Blank Adversary Cards (2026-12-11)
+
+- New Appendix C in the core rulebook, after Appendix B (Glossary): a divider page and one A4 landscape page with four blank adversary cards (`docs/2d12System/chapter-9-appendix-c-blank-adversary-cards.typ`, section *Four Cards*, label `<app-blank-adversary-cards>`).
+- New standalone sheet `docs/2d12System/blank-adversary-cards.typ`: the same four cards on one A4 landscape page, styled like the generic character sheet.
+- Both use the shared card in `docs/2d12System/blank-adversary-card.typ`. Each card follows Adversaries §2, The Card: Name, Threat, Kind, Rank and Role; boxes for Grit, Guard, Shrugs / Bodies and Armour; boxes for Attack, Defend, Feint, Maneuver and Other; and write-on lines for Harm, Power, Weakness, Kind traits, Role trait, Specials, Tell and Wants.
+- No rules change.
+
 ### Changed — CONTRIBUTING Acheron row (2026-12-11)
 
 - Where Things Live: the Acheron row no longer says it is drafted on `feat/acheron-setting-draft`, because the setting draft is on `main` (#81).

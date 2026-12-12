@@ -4,7 +4,7 @@
 
 ## 4.1 Principles
 
-- **Gear is a tag.** A good weapon or tool supplies a relevant tag. Tags supply +1 Power each, to a maximum of +2 per action (Core Rules §2.5). Gear adds nothing to the roll.
+- **Gear is a tag.** A good weapon or tool supplies a relevant tag. Tags supply +1 Power each, to a maximum of +2 per action (Core Rules §10.10). Gear adds nothing to the roll.
 - **Bronze and iron.** Bronze is common and iron is scarce. Iron gear carries a tag that bronze doesn't.
 - **Metric.** Weights are in kilograms and distances in metres.
 

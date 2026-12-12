@@ -20,7 +20,7 @@ The player characters are not saviours. They are the sort of people who go down 
 
 ## 1.3 Setting Truths
 
-Use these as scene Truths (Core Rules §2.8). Each decides what is possible, certain or needs something first. None adds to a roll.
+Use these as scene Truths (Core Rules §8). Each decides what is possible, certain or needs something first. None adds to a roll.
 
 1. *The Acheron Flows Away From the Sea*
 2. *The Old Gods Do Not Answer*

@@ -11,7 +11,7 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 - New draft setting folder docs/Acheron/: a gritty, low-fantasy sword-and-sorcery setting with a world overview, eight setting Descriptors, six draft Focuses, a configuration of Modules G and H, equipment and treasure, and a seven-card bestiary. It uses the six generic Playbooks and adds no core rule.
 - Sorcery uses Module G with the campaign Magic Truth Magic Is Hungry (Risky 2), eight of the twelve Elements, and all three Module G.8 costs (Corruption, Debt, Blood Price). Blood Price under Hungry reaches the Risky 3 cap.
 - Module H (True Names) is used as an optional dependency. It merged to main in #80 and is itself marked PLAYTEST.
-- The six Focuses use the full generic Focus format: two double-sided tags, a PC link, a fixed Tier 1, and a choice of two at Tiers 2 and 3 with one ★ at Tier 3.
+- The six Focuses use the full generic Focus format: two double-sided tags, a PC link, a fixed Tier 1, and a choice of two at Tiers 2 and 3 with one ★ at Tier 3. Each belongs to the Generic Focuses chapter for its category (§3 Combat to §8 Weird).
 - River-Marked (Weird Focus) gives a Water rote at Tier 1 through Module G.1 Witch Talent. Its Tier 2a ability rerolls the Risk die once per scene, as an explicit exception to the generic rule in Core Rules §2.8.
 - Uses the acheron commit scope, now in CONTRIBUTING.md on main.
 - Marked PLAYTEST. Gear is expressed as tags only; PC armour is unresolved. Not built or playtested; Markdown only, no PDF.

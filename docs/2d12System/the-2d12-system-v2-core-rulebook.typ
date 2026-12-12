@@ -185,6 +185,11 @@ Thank you for the examples, the challenges, and the moments that made me stop an
 // =====================================================================
 #include "chapter-8-appendix-b-glossary.typ"
 
+// =====================================================================
+//  APPENDIX C — BLANK ADVERSARY CARDS
+// =====================================================================
+#include "chapter-9-appendix-c-blank-adversary-cards.typ"
+
 #include "authors-note.typ"
 
 // ART: closing vignette above the end mark

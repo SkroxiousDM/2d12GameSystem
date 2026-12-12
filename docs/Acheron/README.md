@@ -45,11 +45,6 @@ Acheron is a gritty, low-fantasy sword-and-sorcery setting: thieves in rotting c
 
 - Decision needed: Playtest the balance.
 
-### Editorial query: Kind packages
-- Type: ambiguity
-- Problem: The bestiary uses only the core Human, Beast and Guardian Kinds. A setting may add Kinds (the dead, spawn of the river).
-- Decision needed: Add a setting Kind, or keep the stand-ins.
-
 ### Editorial query: Risky 3 pressure
 - Type: mechanical impact
 - Problem: *Magic Is Hungry* (Risky 2) with Blood Price (+1) reaches the Risky 3 cap, and Corruption stacks on top.

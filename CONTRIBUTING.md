@@ -70,6 +70,7 @@ When a PR merges, GitHub Actions on `main` rebuilds the books with Typst 0.15.0 
 | Build generic character sheet | `pdf/generic-character-sheet.pdf` |
 | Build Testament of Dust setting book | `pdf/testament-of-dust-v2-setting-book.pdf` |
 | Build Testament of Dust character sheet | `pdf/2d12-character-sheet-v2.pdf` |
+| Build player quick reference sheets | `pdf/qr-sheet-core-resolution.pdf` and `pdf/qr-sheet-conflicts.pdf` |
 | Build core rulebook web edition | HTML of the core rulebook, sent as a PR to `rules/core/` in [SkroxiousDM/SkroxiousDM](https://github.com/SkroxiousDM/SkroxiousDM) |
 
 Each PDF workflow commits its PDF straight to `main` as `docs: update … PDF [skip ci]`. Those bot commits are expected; don't revert them or copy them into your branch. If a build fails, its log and the PDF are kept as a workflow artifact for a short time. Fix the source in a new PR.

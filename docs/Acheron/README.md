@@ -29,10 +29,10 @@ Acheron is a gritty, low-fantasy sword-and-sorcery setting: thieves in rotting c
 - Problem: The adversary chapter defines Armour for NPCs (−1 tier of physical harm per point). I haven't confirmed how PC armour and weapons work, so `04-equipment-and-treasure.md` expresses gear as tags and leaves armour unresolved.
 - Decision needed: Confirm the PC armour and weapon model.
 
-### Editorial query: Focus format and balance
+### Editorial query: Focus balance
 - Type: ambiguity
 - Problem: The six Focuses now use the full generic Focus format (approved), but their costs and limits haven't been checked against the generic Focuses in play.
-- Proposed chapter assignments, following each Focus's category:
+- Chapter assignments (confirmed), following each Focus's category:
 
   | Focus | Generic Focuses chapter |
   |---|---|
@@ -43,7 +43,7 @@ Acheron is a gritty, low-fantasy sword-and-sorcery setting: thieves in rotting c
   | Horse-Clan Rider | §7 Wilderness & Travel Focuses |
   | River-Marked ◈ | §8 Weird Focuses |
 
-- Decision needed: Confirm these assignments, or approve a new setting chapter instead. Playtest the balance.
+- Decision needed: Playtest the balance.
 
 ### Editorial query: Kind packages
 - Type: ambiguity

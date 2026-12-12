@@ -29,7 +29,7 @@
 #let book-title    = "The 2d12 System"
 #let book-subtitle = "Version 2"
 #let book-kind     = "Core Rulebook"
-#let book-tagline  = "A setting-neutral game of driven characters, \ tactical commitments and consequential success."
+#let book-tagline  = "A setting-neutral game of driven characters,\ntactical commitments and consequential success."
 #let book-motto    = "One roll, many outputs. Roll 2d12 + Skill + Modifiers vs. Difficulty."
 #let book-author   = "SkroxiousDM"
 #let book-date     = datetime.today(offset: -6)

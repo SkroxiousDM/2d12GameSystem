@@ -6,6 +6,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Core Rulebook Appendix C, Blank Adversary Cards (2026-12-11)
+
+- New Appendix C in the core rulebook, after Appendix B (Glossary): a divider page and one A4 landscape page with four blank adversary cards (`docs/2d12System/chapter-9-appendix-c-blank-adversary-cards.typ`, section *Four Cards*, label `<app-blank-adversary-cards>`).
+- New standalone sheet `docs/2d12System/blank-adversary-cards.typ`: the same four cards on one A4 landscape page, styled like the generic character sheet.
+- Both use the shared card in `docs/2d12System/blank-adversary-card.typ`. Each card follows Adversaries §2, The Card: Name, Threat, Kind, Rank and Role; boxes for Grit, Guard, Shrugs / Bodies and Armour; boxes for Attack, Defend, Feint, Maneuver and Other; and write-on lines for Harm, Power, Weakness, Kind traits, Role trait, Specials, Tell and Wants.
+- No rules change.
+
 ### Changed — Split Aetas Obscura setting bible (2026-12-11)
 
 - `docs/AetasObscura/aetas_obscura_setting_bible.md` (149,569 bytes) is split into `docs/AetasObscura/aetas-obscura-setting-bible/`: a `README.md` with the title, Table of Contents and the files in reading order, plus 11 parts of 5–18 KB: `01-premise-and-world.md` (§1–2), `02-cosmology.md` (§3 to How Magic Works), `03-secret-history-nephilim.md` (§3.4, 3.4.A), `04-secret-history-ages.md` (3.4.B–3.4 F, Who Knows What), `05-concordat-and-seven-seals.md` (§4, §5, 5.1), `06-sanguine-courts.md` (5.2), `07-twilight-courts-and-black-pharaoh.md` (5.3–5.4), `08-dagon-yith-apokryphon.md` (5.5–5.7), `09-cult-of-mormo.md` (5.8), `10-historical-magi.md` (§6) and `11-locations-timeline-running-glossary.md` (§7–9, §11).

@@ -31,8 +31,8 @@ Acheron is a gritty, low-fantasy sword-and-sorcery setting: thieves in rotting c
 
 ### Editorial query: Focus format and balance
 - Type: ambiguity
-- Problem: The six Focuses use the Trigger, Cost, Benefit, Limit fields but haven't been checked against existing Focus costs and limits.
-- Decision needed: Approve the format and assign each Focus to a Focus chapter.
+- Problem: The six Focuses now use the full generic Focus format (approved), but their costs and limits haven't been checked against the generic Focuses in play.
+- Decision needed: Assign each Focus to a Focus chapter, and playtest the balance.
 
 ### Editorial query: Kind packages
 - Type: ambiguity

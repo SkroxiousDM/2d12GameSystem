@@ -14,6 +14,7 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 - The six Focuses use the full generic Focus format: two double-sided tags, a PC link, a fixed Tier 1, and a choice of two at Tiers 2 and 3 with one ★ at Tier 3. Each belongs to the Generic Focuses chapter for its category (§3 Combat to §8 Weird).
 - River-Marked (Weird Focus) gives a Water rote at Tier 1 through Module G.1 Witch Talent. Its Tier 2a ability rerolls the Risk die once per scene, as an explicit exception to the generic rule in Core Rules §2.8.
 - Uses the acheron commit scope, now in CONTRIBUTING.md on main.
+- The bestiary adds a Dead Kind package: no Morale, immune to fear and Intimidate, one weakness tag naming what holds it, and Specials Dread, Clutching Hands, Grave-Chill (3 Woe), Rise Again and Drag Under. Mindless dead have no Feint; Bound dead think and have a True Name (Module H). The Drowned Hierophant is Bound dead and takes Rise Again in place of Call for Help.
 - Marked PLAYTEST. Gear is expressed as tags only; PC armour is unresolved. Not built or playtested; Markdown only, no PDF.
 - Design note: docs/design/acheron-setting-design-note.md. Issue: #78.
 

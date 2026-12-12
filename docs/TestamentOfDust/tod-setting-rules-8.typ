@@ -14,7 +14,7 @@ A #strong[killing method] establishes how a vampire can be destroyed (§5.2). It
     [#strong[Beheading]], [Killing method], [The blade must be able to cut through (#emph[heavy], #emph[fine], or sufficient strength).],
     [#strong[Fire]], [Killing method against a vampire at physical status tier 6; destroys a husk at once], [A burning house, a funeral pyre.],
     [#strong[Sunlight]], [Killing method after a full day of direct sun (§7.1)], [A vampire left in the open.],
-    [#strong[Stake through the heart]], [Not a killing method. Gives the vampire the tag #emph[staked]: it can't act or recover while the stake remains], [Make it a Weaken or Create effect with the usual Power. Finish it with beheading or fire, or bargain while it's helpless.],
+    [#strong[Stake through the heart]], [Not a killing method. Gives the vampire the Truth #emph[staked]: it can't act or recover while the stake remains], [Create the Truth with a Maneuver (Core Rules §10.6). Finish it with beheading or fire, or bargain while it's helpless.],
     [#strong[Silver]], [Not a killing method. Wounds from #emph[silvered] weapons can't be recovered until the next full day], [An old custom. No one remembers why it works.],
     [#strong[Crosses, garlic, running water, invitations]], [No physical effect], [Folk practice. Some vampires believe in them anyway (below).],
   )]
@@ -64,7 +64,7 @@ Generic weapons and gear use Generic Playbooks §2. These items are specific to 
   , kind: table
   )
 
-#strong[Escalation (Core Rules §9.3).] Each of these gives the GM +1 Woe, once per scene: old-world weapons carried openly; Hunter's tools carried openly where a vampire rules (#emph[Their Own House], §13); waking an old-world work you don't understand; breaking into a sealed estate room; feeding, or showing afflicted blood, before witnesses.
+#strong[Escalation (Core Rules §9.3).] Openly carrying an old-world weapon, or Hunter's tools where a vampire rules (#emph[Their Own House], §13), gives the GM +1 Woe once per item per scene. Declaring one of these actions gives the GM +1 Woe before any roll: waking an old-world work you don't understand; breaking into a sealed estate room; feeding, or showing afflicted blood, before witnesses.
 
 == 9. Old-World Works
 Old-world machines and relics use #strong[Module A --- Cyphers & Artifacts].
@@ -129,7 +129,7 @@ Most sessions start with a contract, which is the party's shared #strong[Goal]. 
   , kind: table
   )
 
-Haggle over the fee as a core Negotiation conflict. A Hunter's reputation is a power tag (#emph[the Hunter who burned the Roth estate]) or a weakness tag (#emph[took the money and ran]). Rival crews use the Module E World Turn rules. A dhampir negotiating with humans faces the Truth #emph[Feared and Despised] (§13).
+Haggle over the fee as a core Negotiation conflict (Core Rules §10.4). A Hunter's reputation is a power tag (#emph[the Hunter who burned the Roth estate]) or a weakness tag (#emph[took the money and ran]). Rival crews use the World Turn (Module E.10, or Module C.5 without Module E). A dhampir negotiating with humans faces the Truth #emph[Feared and Despised] (§13).
 
 === 10.2 Charter-Speech and Binding Instruments
 Charters, testaments, compacts and levy agreements bind only if they are written or sworn in #strong[charter-speech]: an archaic legal and liturgical form of the language. Notaries, clergy and record clerks can compose it, and so can some of the Kept.
@@ -189,7 +189,7 @@ Use with Module C.3. Roll once per column or pick.
   )
 
 == 13. Scene Truths
-Pick 1--3 for each scene, in addition to the #strong[time Truth] (§4). Any can be #strong[rank 2] when the fiction is severe (#emph[Dust Storm 2]; Core Rules §8).
+Pick 1--3 for each scene, in addition to the #strong[time Truth] (§4).
 
 #figure(
   [#table(

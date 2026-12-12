@@ -16,6 +16,34 @@ River-Marked (Weird Focus) rerolls the Risk die once per scene, as an explicit e
 - Marked PLAYTEST. Gear is expressed as tags only; PC armour is unresolved. Not built or playtested; Markdown only, no PDF.
 - Design note: docs/design/acheron-setting-design-note.md. Issue: #78.
 
+### Changed — Split Aetas Obscura setting bible (2026-12-11)
+
+- `docs/AetasObscura/aetas_obscura_setting_bible.md` (149,569 bytes) is split into `docs/AetasObscura/aetas-obscura-setting-bible/`: a `README.md` with the title, Table of Contents and the files in reading order, plus 11 parts of 5–18 KB: `01-premise-and-world.md` (§1–2), `02-cosmology.md` (§3 to How Magic Works), `03-secret-history-nephilim.md` (§3.4, 3.4.A), `04-secret-history-ages.md` (3.4.B–3.4 F, Who Knows What), `05-concordat-and-seven-seals.md` (§4, §5, 5.1), `06-sanguine-courts.md` (5.2), `07-twilight-courts-and-black-pharaoh.md` (5.3–5.4), `08-dagon-yith-apokryphon.md` (5.5–5.7), `09-cult-of-mormo.md` (5.8), `10-historical-magi.md` (§6) and `11-locations-timeline-running-glossary.md` (§7–9, §11).
+- Text moved unchanged. Only link targets changed: 72 cross-references now name the part file (`05-concordat-and-seven-seals.md#51-the-concord-of-the-seven-seals`). Ten anchors that were already broken are left as they were.
+- The old path is now a stub that links to the new folder. `setting-book/README.md` points its Canon line to the new folder.
+- Closes #83.
+
+### Changed — CONTRIBUTING brought up to date (2026-12-11)
+
+- Submitting a Change: contributors check layout locally but no longer commit PDFs. A new What CI does section lists the five workflows, the `[skip ci]` PDF commits on `main` and the web edition PR to SkroxiousDM/SkroxiousDM.
+- Where Things Live now covers the split chapter files, both character sheets (fixing the old character-sheet path), Aetas Obscura, Acheron, `docs/OneShots/`, `docs/playtest/`, `docs/Playtest tools.md`, the drafts folder and `web/`. `pdf/` is marked as CI-only.
+- Commit scopes added: `acheron`, `oneshot`, `playtest`, `web` and `ci`. Modules use `core`.
+- A new Optional Modules section covers file naming, the next free letter, the Optional Modules chapter updates, PLAYTEST marking, design notes, feature branches and the CHANGELOG entry format.
+- A new AI editors section: agree the scope, get approval before changing the repository, decide design flags one at a time, and make one commit per changed file in multi-file passes. The one-commit-per-file rule also applies to everyone in step 5.
+- When a change ripples: the search now includes both character sheets, the modules, the one-shots and the setting Markdown files.
+- File size and splitting large files: a new 12-step procedure for splitting a file over 28,000 bytes. It covers finding large files, choosing split points and names, moving text unchanged, `#include` and Markdown index files, comparing before and after builds with `pdftotext`, one commit per file in a build-safe order, and the CHANGELOG entry and PR.
+
+### Added — Module H: True Names (2026-12-11)
+
+- New optional module, Core Rules Module H, for use with Module G (Spellcraft). A True Name is a one-sentence statement of a creature's central truth, usually beginning "I always" and running 1d6+2 words. It is recorded like a Truth about its owner but adds nothing to rolls, and it is never a core clue.
+- Words are learned through Module F Insight (a Probe or Buy can give a Word), through a Name-Divining spell, or placed by the GM in sources, bargains and dangerous places.
+- Guessing and commanding are Name spells under Module G casting. A guess is Standard 15 with 1 word missing, Hard 18 with 2, and Formidable 21 with 3 or more. A command needs a fully known name, which acts as a Taglock that isn't used up; a command related to the sentence is one step easier (−3 to the Difficulty).
+- Exposure is defined only in H.4, not added to the Module G danger table. The GM names it in addition to the listed dangers. It is an ordinary complication: minor (the owner senses it is being named), moderate (the owner learns 1 word of the caster's name) or major (2 words). It counts as backlash under Module G's optional Corruption cost.
+- Sharpening: when the owner obeys a command unrelated to its sentence, the GM adds a limitation of 1d6 words. The caster must relearn the name before commanding again, and Weal and Woe can't buy it.
+- Optional Modules chapter: blurb, Combining Modules, Sources and includes updated. Adapted from "True Names in Elf Games" by W. F. Smith.
+- Marked PLAYTEST (guess Difficulties, the related-command step and the Exposure severities). Not built or rendered; CI rebuilds the PDFs on `main`.
+- Review notes: `docs/design/Rules Audit/simplicity-flow/true-names-pass1-notes.md`.
+
 ### Added — Module G: Spellcraft (2026-12-10)
 
 - New optional module, Core Rules Module G. Spells combine an Element, an Art and a Conduit, adapted from *Witchery* (2022). Arts limit which existing Effects a spell can buy; no new Effects are added.

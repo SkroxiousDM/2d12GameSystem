@@ -32,7 +32,18 @@ Acheron is a gritty, low-fantasy sword-and-sorcery setting: thieves in rotting c
 ### Editorial query: Focus format and balance
 - Type: ambiguity
 - Problem: The six Focuses now use the full generic Focus format (approved), but their costs and limits haven't been checked against the generic Focuses in play.
-- Decision needed: Assign each Focus to a Focus chapter, and playtest the balance.
+- Proposed chapter assignments, following each Focus's category:
+
+  | Focus | Generic Focuses chapter |
+  |---|---|
+  | Shieldwall | §3 Combat Focuses |
+  | Alley Knife | §4 Stealth & Precision Focuses |
+  | Old Hand Reader | §5 Knowledge Focuses |
+  | Silver Tongue | §6 Social Focuses |
+  | Horse-Clan Rider | §7 Wilderness & Travel Focuses |
+  | River-Marked ◈ | §8 Weird Focuses |
+
+- Decision needed: Confirm these assignments, or approve a new setting chapter instead. Playtest the balance.
 
 ### Editorial query: Kind packages
 - Type: ambiguity

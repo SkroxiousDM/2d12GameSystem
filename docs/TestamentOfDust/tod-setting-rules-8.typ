@@ -14,7 +14,7 @@ A #strong[killing method] establishes how a vampire can be destroyed (§5.2). It
     [#strong[Beheading]], [Killing method], [The blade must be able to cut through (#emph[heavy], #emph[fine], or sufficient strength).],
     [#strong[Fire]], [Killing method against a vampire at physical status tier 6; destroys a husk at once], [A burning house, a funeral pyre.],
     [#strong[Sunlight]], [Killing method after a full day of direct sun (§7.1)], [A vampire left in the open.],
-    [#strong[Stake through the heart]], [Not a killing method. Gives the vampire the Truth #emph[staked]: it can't act or recover while the stake remains], [Create the Truth with a Maneuver (Core Rules §10.6). Finish it with beheading or fire, or bargain while it's helpless.],
+    [#strong[Stake through the heart]], [Not a killing method. Gives the vampire the Truth #emph[staked]: it can't act or recover while the stake remains], [Create the Truth with a Maneuver for 3 Power: 2 for the Truth and +1 so it outlasts the scene (Core Rules §10.6 and §5). Finish it with beheading or fire, or bargain while it's helpless.],
     [#strong[Silver]], [Not a killing method. Wounds from #emph[silvered] weapons can't be recovered until the next full day], [An old custom. No one remembers why it works.],
     [#strong[Crosses, garlic, running water, invitations]], [No physical effect], [Folk practice. Some vampires believe in them anyway (below).],
   )]
@@ -223,12 +223,12 @@ Use with Core Rules §9.2.
 
 #figure(
   [#table(
-    columns: (15%, 8%, 77%),
+    columns: (15%, 14%, 71%),
     align: (auto,auto,auto,),
     table.header([GM spend], [Cost], [Effect],),
     table.hline(),
     [#strong[Presence]], [1], [A PC facing the vampire takes #emph[shaken −2] (Resist with Pneuma). Start a Duel of Wills if it matters],
-    [#strong[Summon the Household]], [1], [A retainer, donor or dependant arrives and obeys: out of loyalty, debt, love or fear],
+    [#strong[Summon the Household]], [1 per minion, 3 for a significant NPC], [A retainer, donor or dependant arrives and obeys: out of loyalty, debt, love or fear],
     [#strong[Uncanny Speed]], [1], [The vampire acts first or changes its scripted action for 1 Woe (instead of 3). Not at Blood Debt 4 or higher],
     [#strong[Blood Reserve]], [3], [Once per session, if blood is at hand, a vampire at physical status tier 6 feeds and recovers 2 tiers. It leaves evidence],
   )]

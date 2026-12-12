@@ -111,19 +111,21 @@ Heavy cloud lessens the harm (§7.1). Sunlight through a window does vampires li
 When the party must survive until morning, the GM sets a #strong[Dawn clock] of 6 or 8 segments, as a core progress clock. When it fills, the scene becomes #strong[Dawn]. Dawn doesn't destroy a vampire; it forces a choice: withdraw, or fight on while the sun takes its toll.
 
 == 5. Vampires
-Build a vampire as a core adversary. Rank says how dangerous it is #strong[now], not how old it is.
+Build a vampire as a core adversary with the Vampire Kind below. Rank says how dangerous it is #strong[now], not how old it is.
 
-=== 5.1 Rank
+=== 5.1 Rank and Vampire Kind
+Rank sets Grit, ratings and Guard as for any adversary (Core Rules, Adversaries). A vampire adds the two setting values below. The starting Disposition bonus is added to its side's starting shared Disposition on top of Grit. Introduction Woe is added to the GM's Woe when the vampire is first introduced.
+
 #figure(
   [#table(
-    columns: (16%, 84%),
-    align: (auto,auto,),
-    table.header([Rank], [Examples],),
+    columns: (16%, 46%, 18%, 20%),
+    align: (auto,auto,auto,auto,),
+    table.header([Rank], [Examples], [Starting Disposition bonus], [Introduction Woe],),
     table.hline(),
-    [#strong[Minor]], [A starving fugitive, a household's newest vampire, a vampire kept as a prisoner],
-    [#strong[Established]], [Head of a small household, a physician with a private clinic],
-    [#strong[Great]], [Head of a great house, a vampire whose bloodline opens a town's treatment works],
-    [#strong[Paramount]], [A founder whose bloodline controls a region (add a danger clock that can end the campaign)],
+    [#strong[Minor]], [A starving fugitive, a household's newest vampire, a vampire kept as a prisoner], [+0], [1],
+    [#strong[Established]], [Head of a small household, a physician with a private clinic], [+2], [3],
+    [#strong[Great]], [Head of a great house, a vampire whose bloodline opens a town's treatment works], [+4], [5],
+    [#strong[Paramount]], [A founder whose bloodline controls a region (add a danger clock that can end the campaign)], [+6], [8],
   )]
   , kind: table
   )
@@ -134,7 +136,7 @@ Vampires survive wounds that would kill anyone else.
 - Wounds don't destroy a vampire. Its physical statuses follow Core Rules §6.3 and §6.4: at tier 6 it is Taken Out and records a Scar if it has them, but it isn't dead.
 - #strong[Recovery needs blood.] A wounded vampire that rests a full day #strong[and] takes at least half a litre of blood recovers all physical statuses. Without blood, it recovers 1 tier per day.
 - #strong[Wounds make it hungry.] Each time a vampire reaches tier 6 in a physical status, tick its Blood Debt clock (§5.4) by 1.
-- #strong[Destroying a vampire.] A vampire is destroyed only when destruction is an established lethal stake and someone uses a killing method (§8.1). The attempt is a normal roll. The GM sets the Difficulty from the vampire's rank and its worst physical status. On a failure, the GM states a complication that fits the stakes, and the players can buy it off with Woe as usual.
+- #strong[Destroying a vampire.] Destruction is a finishing procedure (Core Rules §10.12). It needs established lethal stakes, announced before the roll, and a killing method (§8.1). After the conflict's final outcome and before compromise, the attacker makes one roll with a fitting skill against #strong[Standard 15 + the vampire's Guard]. On a success, the vampire is destroyed. On a failure, the GM states a complication that fits the stakes, and the players can buy it off with Woe as usual.
 
 === 5.3 Vampire Traits
 Each vampire has #strong[3--5 power tags] and #strong[at least 1 weakness tag], for example: #emph[the old hospital opens for me], #emph[a hundred donors], #emph[remembers the founding], #emph[faster than you can see]; and #emph[starving], #emph[the doors don't know me], #emph[obsessed with the past], #emph[proud beyond reason], #emph[believes the old stories]. Players can learn them with #strong[Discover]. Weakness tags can be compelled like any tag.
@@ -158,7 +160,7 @@ When a vampire feeds on someone, or anyone loses a great deal of blood, the vict
 - A donation's worth is #emph[Bled −1]: pale and tired. A measured feeding inflicts #emph[Bled −1]. A hard feeding is an Attack. An ordinary Attack doesn't inflict Bled because its narration includes a bite; an effect must grant the status.
 - Bled hinders physical activity using Sōma or Mētis, as for any harmful status. At tier 6 follow Core Rules §6.3 and §6.4. Bled alone doesn't start a Dying clock unless lethal stakes are established.
 - #strong[Recovery.] Treat Bled as an injury (Core Rules §6, Recovery). Restoring pools doesn't remove it.
-- #strong[Transfusion.] // PLAYTEST: with a willing donor and a transfusion kit, a Medicine roll against Standard 15 lowers Bled by 1 tier per Power. The donor gains #emph[Bled −1] as an accepted payment.
+- #strong[Transfusion.] With a willing donor and a transfusion kit, a transfusion counts as definitive care for Bled at tier 6 (Core Rules §6, Recovery). Lower tiers use ordinary treatment.
 - #strong[Frontier law.] Where optional Truth 8 is in play, anyone known to be bled is examined, confined or exiled. Hiding the marks is a common compel.
 
 == 7. Afflicted Blood: Sunlight Syndrome and the Thirst

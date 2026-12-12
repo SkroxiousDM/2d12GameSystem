@@ -6,6 +6,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — CONTRIBUTING Acheron row (2026-12-11)
+
+- Where Things Live: the Acheron row no longer says it is drafted on `feat/acheron-setting-draft`, because the setting draft is on `main` (#81).
+
 ### Added — Acheron setting draft (2026-12-11)
 
 - New draft setting folder docs/Acheron/: a gritty, low-fantasy sword-and-sorcery setting with a world overview, eight setting Descriptors, six draft Focuses, a configuration of Modules G and H, equipment and treasure, and a seven-card bestiary. It uses the six generic Playbooks and adds no core rule.

@@ -22,7 +22,7 @@ Each book is split into chapter and section files. The top-level `.typ` file of 
 | Frontier rules, Descriptors, Playbooks or Focuses, the Frontier Quick Reference | `docs/TestamentOfDust/tod-*.typ` (entry point `testament-of-dust-v2-setting-book.typ`) |
 | The Testament of Dust character sheet | `docs/TestamentOfDust/2d12-character-sheet-v2.typ` and `tod-character-sheet-page.typ` |
 | Aetas Obscura | Markdown files in `docs/AetasObscura/` (setting book drafts in `docs/AetasObscura/setting-book/`) |
-| Acheron | Markdown files in `docs/Acheron/`, starting from its `README.md` (drafted on `feat/acheron-setting-draft`) |
+| Acheron | Markdown files in `docs/Acheron/`, starting from its `README.md` |
 | One-shot adventures | One folder per adventure in `docs/OneShots/`, such as `docs/OneShots/saltwell-levy/` |
 | Playtest reports, calibration cards, session templates | `docs/playtest/` |
 | The combat simulation engine | `docs/playtest/engine_v2/` (the older `engine/` is kept for comparison) |

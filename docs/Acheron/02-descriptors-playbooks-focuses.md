@@ -107,7 +107,7 @@ Focuses refine a Playbook. Each Acheron Focus follows Generic Focuses §1.1: two
 
 Each heading gives the working name and a sentence form that completes "...who [Focus]".
 
-> **Editorial query:** proposed chapters follow each Focus's category: Shieldwall in Combat (Generic Focuses §3), Alley Knife in Stealth & Precision (§4), Old Hand Reader in Knowledge (§5), Silver Tongue in Social (§6), Horse-Clan Rider in Wilderness & Travel (§7) and River-Marked in Weird (§8). Confirm them, or approve a new setting chapter. River-Marked is a Weird Focus and the usual path for a non-Adept caster (Module G.1).
+Each Focus belongs to the Generic Focuses chapter for its category: Shieldwall in Combat (Generic Focuses §3), Alley Knife in Stealth & Precision (§4), Old Hand Reader in Knowledge (§5), Silver Tongue in Social (§6), Horse-Clan Rider in Wilderness & Travel (§7) and River-Marked in Weird (§8). It is the usual path for a non-Adept caster (Module G.1).
 
 ### Shieldwall (Combat)
 Sentence form: **Stands in the Shieldwall**. Suits: Bellator, Explorator.

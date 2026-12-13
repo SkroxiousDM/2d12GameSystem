@@ -80,7 +80,7 @@ Old-world machines and relics use #strong[Module A --- Cyphers & Artifacts].
     [2], [Blood ampoule], [3], [Restore 3 Sōma; a dhampir also loses 2 Thirst],
     [3], [Mist grenade], [4], [Create #emph[thick mist 2] for a scene],
     [4], [Gravity disc], [4], [Create #emph[Weightless] in a small area, or carry a heavy load as light],
-    [5], [Mind-seal patch], [3], [Restore (fear); +1 to Resist intimidation and #emph[Presence] (§14)],
+    [5], [Mind-seal patch], [3], [Restore (fear); +1 Pneuma Edge to Resist intimidation and #emph[Presence] (§14)],
     [6], [Bloodline vial], [2], [Opens one door of a vampire's bloodline, or quiets one of its guardians for a scene],
     [7], [Holo-ghost], [3], [Create #emph[Decoy] for a scene],
     [8], [Electro-whip charge], [4], [Attack (#emph[stunned]), or +1 Attack in a conflict for one exchange],

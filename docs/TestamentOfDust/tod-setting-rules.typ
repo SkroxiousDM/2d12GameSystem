@@ -136,7 +136,7 @@ Vampires survive wounds that would kill anyone else.
 - Wounds don't destroy a vampire. Its physical statuses follow Core Rules §6.3 and §6.4: at tier 6 it is Taken Out and records a Scar if it has them, but it isn't dead.
 - #strong[Recovery needs blood.] A wounded vampire that rests a full day #strong[and] takes at least half a litre of blood recovers all physical statuses. Without blood, it recovers 1 tier per day.
 - #strong[Wounds make it hungry.] Each time a vampire reaches tier 6 in a physical status, tick its Blood Debt clock (§5.4) by 1.
-- #strong[Destroying a vampire.] Destruction is a finishing procedure (Core Rules §10.12). It needs established lethal stakes, announced before the roll, and a killing method (§8.1). After the conflict's final outcome and before compromise, the attacker makes one roll with a fitting skill against #strong[Standard 15 + the vampire's Guard]. On a success, the vampire is destroyed. On a failure, the GM states a complication that fits the stakes, and the players can buy it off with Woe as usual.
+- #strong[Destroying a vampire.] Destruction is a finishing procedure (Core Rules §10.12): the winning side of a conflict earns the chance to attempt it. It needs established lethal stakes, announced before the roll, and a killing method (§8.1). Resistance, escape or interruption stay available where their rules permit (Core Rules §6.7). After the deciding volley and before compromise, the attacker makes one roll with a fitting skill against #strong[Standard 15 + the vampire's Guard]. On a success, the vampire is destroyed. On a failure, the GM states a complication that fits the stakes, and the players can buy it off with Woe as usual.
 
 === 5.3 Vampire Traits
 Each vampire has #strong[3--5 power tags] and #strong[at least 1 weakness tag], for example: #emph[the old hospital opens for me], #emph[a hundred donors], #emph[remembers the founding], #emph[faster than you can see]; and #emph[starving], #emph[the doors don't know me], #emph[obsessed with the past], #emph[proud beyond reason], #emph[believes the old stories]. Players can learn them with #strong[Discover]. Weakness tags can be compelled like any tag.
@@ -159,8 +159,8 @@ When a vampire feeds on someone, or anyone loses a great deal of blood, the vict
 
 - A donation's worth is #emph[Bled −1]: pale and tired. A measured feeding inflicts #emph[Bled −1]. A hard feeding is an Attack. An ordinary Attack doesn't inflict Bled because its narration includes a bite; an effect must grant the status.
 - Bled hinders physical activity using Sōma or Mētis, as for any harmful status. At tier 6 follow Core Rules §6.3 and §6.4. Bled alone doesn't start a Dying clock unless lethal stakes are established.
-- #strong[Recovery.] Treat Bled as an injury (Core Rules §6, Recovery). Restoring pools doesn't remove it.
-- #strong[Transfusion.] With a willing donor and a transfusion kit, a transfusion counts as definitive care for Bled at tier 6 (Core Rules §6, Recovery). Lower tiers use ordinary treatment.
+- #strong[Recovery.] Bled follows the core treatment rules (Core Rules §6.6), except that these intervals replace the core healing intervals. Once further blood loss has stopped, Bled −1 clears after a full night's safe rest with food and water. At tiers 2 to 5, appropriate care and a full day of safe rest with food and water remove one tier. At tier 6, definitive care comes first (Core Rules §6.7). Restoring pools doesn't remove Bled.
+- #strong[Transfusion.] With a willing donor and a transfusion kit, a transfusion counts as definitive care for life-threatening Bled at tier 6 (Core Rules §6.7). Lower tiers use ordinary treatment (Core Rules §6.6) and the intervals above.
 - #strong[Frontier law.] Where optional Truth 8 is in play, anyone known to be bled is examined, confined or exiled. Hiding the marks is a common compel.
 
 == 7. Afflicted Blood: Sunlight Syndrome and the Thirst

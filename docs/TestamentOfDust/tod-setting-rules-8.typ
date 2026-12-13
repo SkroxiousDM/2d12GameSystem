@@ -100,7 +100,7 @@ Old-world artifacts carry the standard quirk #strong[#emph[its owners will want 
 #quote(block: true)[
 #strong[★ Cybernetic Eye] --- #emph[Tags:] sees in the dark, sees heat. #emph[Ability:] once per scene, free Discover about anything in your line of sight. #emph[Depletion:] 1 in d12 (blind in that eye for a scene). #emph[Quirk:] its owners will want it back.
 
-#strong[★ Order Sidearm] --- #emph[Tags:] old-world revolver, +1 Attack (range), recognised on sight, Escalation. #emph[Ability:] ignores #emph[Armour] on vampires. Worn openly, it claims to speak for the Order: a free bonus die on Persuade and Intimidate with people who remember it. #emph[Locked:] many fire only for someone registered in the Order's armoury log. #emph[Depletion:] 1 in d12. #emph[Quirk:] its owners will want it back, and so will every claimant.
+#strong[★ Order Sidearm] --- #emph[Tags:] old-world revolver, +1 Attack (range). #emph[Ability:] ignores #emph[Armour] on vampires. Worn openly, it is recognised on sight as the Order's and claims to speak for it: a free bonus die on Persuade and Intimidate with people who remember it. Carried openly, it also counts for Escalation (§8.3). Many fire only for someone registered in the Order's armoury log. #emph[Depletion:] 1 in d12. #emph[Quirk:] its owners will want it back, and so will every claimant.
 
 #strong[Blood Locket] --- #emph[Tags:] holds a vampire's blood. #emph[Ability:] that bloodline's doors and guardians half-recognise you (+1 die). #emph[Depletion:] 1 in d12 (the blood spoils). #emph[Quirk:] the bloodline's records note every door you open.
 ]

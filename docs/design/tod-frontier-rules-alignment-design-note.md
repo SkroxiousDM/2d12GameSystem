@@ -30,6 +30,9 @@ Scope: `docs/TestamentOfDust/tod-setting-rules.typ` and `tod-setting-rules-8.typ
 | *Staked* | A Truth created with a Maneuver for 3 Power: 2 for the Truth and +1 so it outlasts the scene. | Core Create price (Core Rules §5, §10.6). |
 | Summon the Household | 1 Woe per minion, 3 Woe for a significant NPC. | Core reinforcement pricing (Core Rules §9.2). |
 | Scene Truths | Numeric effects become Situational Conditions at rating 2 (Core Rules §5.2), except *false dawn* at 1. The *Mist grenade* creates *thick mist 2*. | Core Truths carry no modifier. Author ruling on ratings. |
+| Mist grenade (§9.1) | Raised from Tier 3 to Tier 4 so it can pay for *thick mist 2*. | Module A.1: a cypher generates Power equal to its tier, and a rating-2 Condition costs 4 Power. Author ruling (option a). |
+| Sound blaster (§9.1) | Raised from Tier 3 to Tier 4 so it can pay for Attack (*deafened*) and Disrupt. | Disrupt costs 3 Power (Core Rules §5) and a tier-1 status costs 1. Author ruling (option a). |
+| Order Sidearm (§9.2) | Trimmed to two tags (*old-world revolver*, *+1 Attack (range)*). *Recognised on sight* and the armoury-log restriction moved into the Ability text. Escalation follows the §8.3 rule. | Module A.2 allows 1 to 2 tags per artifact. Author ruling (option a). |
 
 ### Removed as duplicates of core
 
@@ -69,8 +72,11 @@ Checked 2026-12-12 and 2026-12-13.
 | Core Rules §10.1, §10.4 (conflict types) | §10.1, §11 | Verified. Settings may add types; each needs a Disposition skill and a skill for every action. |
 | Core Rules §10.12 (Defeat and Finishing Procedures) | §5.2 | Verified. Victory earns the chance to attempt a finishing procedure, resolved after the deciding volley and before compromise. |
 | Core Rules §10.11 (Accepting Injury) | §5.2 | Verified. An accepted injury can't cancel a finishing procedure. |
-| Core Rules §5, §10.6 (Create a Truth price) | §8.1 | Verified through the scenery-Maneuver playtest note, which cites §5 for the 2-Power Truth cost. |
-| Module A, Module B, Module C.3, Module E.10 and Module C.5 | §9, §10.1, §12 | Verified by chapter files and the Optional Modules chapter. The earlier wording named only Module E; it now names Module C.5 as the fallback. |
+| Core Rules §5 (Effects table) | §8.1, §9.1, §13 | Verified. Create is 2 Power for a Truth or 2 per rating for a Condition, +1 to ignore the end of the scene. Disrupt is 3 Power. |
+| Module A (A.1 cyphers, A.2 artifacts) | §9 | Read. A cypher generates Power equal to its tier, in one budget. Artifacts have 1 to 2 tags. Three entries were corrected (see Decisions). |
+| Module B (B.2 Grind clock, B.5 Travel) | §12 | Read. Grind clock sizes 4, 6 and 8 and the Guide's skills agree with §12 through the §3 renames. |
+| Module E.10 (World Turns) | §10.1 | Read. E.10 replaces Module C.5 while Module E is on, which matches the §10.1 wording. |
+| Module C.3 and Module C.5 | §10.1, §12.1 | Verified by chapter files and the Optional Modules chapter. |
 
 ### What to watch in playtest
 
@@ -99,11 +105,29 @@ Checked 2026-12-12 and 2026-12-13.
 - Problem: "Generic Playbooks §2" was confirmed at chapter level, not by sub-section.
 - Decision needed: none. Check in the Playbooks pass.
 
-#### Editorial query: Cypher pricing and other chapters
-- Location: §9.1 cypher 3 and other chapters.
+#### Editorial query: Old Truth names in other chapters
+- Location: other Testament of Dust chapters.
 - Type: reference
-- Problem: cypher tiers aren't priced by core Create costs, so *thick mist 2* doesn't need a 4-Power price. Other chapters may cite the old Truth names.
+- Problem: other chapters may still cite the old Truth names and effects, such as a Mist grenade at Tier 3 or the old Sidearm tags.
 - Decision needed: none now. Handle in later passes.
+
+#### Editorial query: Mind-seal patch wording
+- Location: §9.1 cypher 5.
+- Type: ambiguity
+- Problem: "+1 to Resist intimidation and *Presence*" doesn't name a core term. Module A treats fixed benefits as written, but the +1 could mean Edge or a bonus die.
+- Decision needed: choose the core term.
+
+#### Editorial query: Skill names in Modules A and B
+- Location: §3 and §12.
+- Type: terminology
+- Problem: Module B names Survival and Drive/Pilot (Guide, Quartermaster, Hungry & Thirsty), which §3 renames to Frontier and Ride. §3 shows the renames but doesn't say they apply inside the modules.
+- Decision needed: add one sentence to §3, or leave it implied.
+
+#### Editorial query: Grind hardships
+- Location: other Testament of Dust chapters.
+- Type: terminology
+- Problem: Module B renamed Grind "conditions" to "hardships" and notes Testament of Dust isn't updated. Frontier Rules §12 uses only "Grind clocks", but other chapters may say "conditions".
+- Decision needed: none. Check in later passes.
 
 #### Editorial query: Renumbered sections
 - Location: Frontier Rules §10 and other chapters.
@@ -119,7 +143,7 @@ Checked 2026-12-12 and 2026-12-13.
 
 ### Checks
 
-Done: read the current source of both files, Core Rules §4 to §6, §8 to §10 and the Optional Modules chapter. Not done: Typst build and layout check, byte-size check, full cross-reference check, Module A, B and E bodies for Frontier references.
+Done: read the current source of both files, Core Rules §4 to §6, §8 to §10, the Effects table and the Optional Modules chapter, plus Modules A, B and E (E.1 to E.14 and the favours file). Not done: Typst build and layout check, byte-size check, full cross-reference check, Module E.1a (starting cluster) and the Module C bodies beyond C.3 and C.5.
 
 ## Later passes
 

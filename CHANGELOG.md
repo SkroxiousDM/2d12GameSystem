@@ -6,6 +6,19 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Testament of Dust: Frontier Rules aligned with the core rulebook (2026-12-13)
+
+- Testament of Dust, Frontier Rules (`docs/TestamentOfDust/tod-setting-rules.typ`, `tod-setting-rules-8.typ`): rewritten to use core tools in place of bespoke procedures, with Acheron as the benchmark for minimal setting rules. The skill renames (Ride, Old Lore, Science, Frontier, Occult) and Ill Omens are kept. The Design Notes part (`tod-setting-rules-15-design-notes.typ`) is untouched.
+- Vampires (§5): built as core adversaries with a small Vampire Kind package: starting Disposition bonus +0, +2, +4, +6 and introduction Woe 1, 3, 5, 8 for Minor, Established, Great and Paramount. Destruction is a core finishing procedure (Core Rules §10.12): lethal stakes announced beforehand, a killing method, and one roll against Standard 15 + the vampire's Guard. A failed roll gives a setting-defined complication that Woe can buy off.
+- The Bled (§6): uses core treatment (Core Rules §6.6). Bled keeps its own faster recovery intervals as a setting exception: tier 1 one night, tiers 2 to 5 one tier per day with care, tier 6 definitive care first. A transfusion with a willing donor and a kit is definitive care for life-threatening tier-6 Bled (Core Rules §6.7). The old transfusion tier-lowering effect is removed.
+- Killing methods (§8.1): the bespoke killing, staking and Bled procedures are replaced by core tools. *Staked* is a Truth created with a Maneuver for 3 Power (2 for the Truth, +1 so it outlasts the scene).
+- Scene Truths (§13) and cyphers (§9.1): numeric Truth effects become Situational Conditions at rating 2, except *false dawn* at 1. The Mist grenade creates *thick mist 2*. Ratings of 2 are one point weaker than the old +1-step effects.
+- Woe spends (§14): reduced to Presence, Summon the Household, Uncanny Speed and Blood Reserve. Summon the Household uses core reinforcement pricing: 1 Woe per minion, 3 for a significant NPC. The automatic dusk and night Woe gains are deleted.
+- Citations: Core Rules references checked against `main`. Escalation now follows Core Rules §9.3, the World Turn reference names Module E.10 or Module C.5, and the treatment references point to §6.6 and §6.7.
+- Marked for playtest: Bled recovery intervals, Condition ratings, the failed-finishing-roll complication, and the lower finishing Difficulty (Standard 15 + Guard, was Hard 18 to Divine 30).
+- Not changed: Descriptors, Playbooks, Focuses, the Quick Reference and the character sheet (later passes). Not built or rendered; CI rebuilds the PDF on `main`.
+- Design note: `docs/design/tod-frontier-rules-alignment-design-note.md`. Issue: #88.
+
 ### Added — Core Rulebook Appendix C, Blank Adversary Cards (2026-12-11)
 
 - New Appendix C in the core rulebook, after Appendix B (Glossary): a divider page and one A4 landscape page with four blank adversary cards (`docs/2d12System/chapter-9-appendix-c-blank-adversary-cards.typ`, section *Four Cards*, label `<app-blank-adversary-cards>`).

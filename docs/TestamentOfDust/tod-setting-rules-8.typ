@@ -86,7 +86,7 @@ Old-world machines and relics use #strong[Module A --- Cyphers & Artifacts].
     [8], [Electro-whip charge], [4], [Attack (#emph[stunned]), or +1 Attack in a conflict for one exchange],
     [9], [Healing gel], [3], [Restore (wounds) 3 tiers, divided as you like],
     [10], [Weather pill], [4], [Create a weather Truth for one scene],
-    [11], [Sound blaster], [3], [Attack (#emph[deafened]), Disrupt one Occult effect],
+    [11], [Sound blaster], [4], [Attack (#emph[deafened]), Disrupt one Occult effect],
     [12], [Unknown relic], [d6], [The player names a reasonable Effect; the GM sets the form and adds a quirk],
   )]
   , kind: table

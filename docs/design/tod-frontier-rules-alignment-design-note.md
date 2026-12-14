@@ -1,6 +1,6 @@
 # Testament of Dust: alignment with the core rulebook
 
-Status: draft for review, 2026-12-13. Branch: `refactor/tod-frontier-rules-pass`. Issue: #88. Not built.
+Status: draft for review, 2026-12-14. Branch: `refactor/tod-frontier-rules-pass`. Issue: #88. Not built.
 
 This note is open. The Frontier Rules pass is recorded below. Later passes (Descriptors, Playbooks, Focuses, Quick Reference) add their own sections.
 
@@ -24,9 +24,10 @@ Scope: `docs/TestamentOfDust/tod-setting-rules.typ` and `tod-setting-rules-8.typ
 | Ill Omens | Kept. | Author ruling. |
 | Vampire Woe spends | Reduced to Presence, Summon the Household, Uncanny Speed and Blood Reserve. | Author ruling; Acheron scale. |
 | Vampire rank | Vampire Kind package: starting Disposition bonus +0, +2, +4, +6 and introduction Woe 1, 3, 5, 8 for Minor, Established, Great and Paramount. Grit, Guard and ratings come from the core adversary rules. | Core lets a setting supply Kind-specific values. |
-| Destroying a vampire | A core finishing procedure (Core Rules §10.12). Lethal stakes are announced first, a killing method is needed, and one roll is made against Standard 15 + the vampire's Guard. Failure gives a setting-defined complication that Woe can buy off. | Core leaves the entry and the failure outcome to the setting. |
+| Destroying a vampire | A core finishing procedure (Core Rules §10.12). Lethal stakes are announced first, a killing method is needed, and one roll is made against Standard 15 + the vampire's Guard. On a failure the vampire survives, the victory and compromise stand, and the attempt can't be repeated without changed circumstances. Any complication comes from the roll's own outcome, with core Woe buyoff (Core Rules §10.7). | Core leaves the entry to the setting. The failure outcome uses core outcomes only. Author ruling (option a). |
 | Bled recovery | Setting intervals replace the core healing intervals for Bled only: tier 1 one night, tiers 2 to 5 one tier per day with care, tier 6 definitive care first (Core Rules §6.6, §6.7). | Author ruling (option b). |
 | Transfusion | Definitive care for life-threatening tier-6 Bled, with a willing donor and a kit (Core Rules §6.7). The tier-lowering effect and the PLAYTEST sentence are cut. | Core definitive care. |
+| Blood Crisis (§7.2) | Thirst 6 replaces the Taken Out and Scar results at tier 6 (Core Rules §6.3, §6.4). Either Scar from the Thirst follows the core limit of one Scar per scene. A refused Blood Crisis starts no Dying clock unless lethal stakes are established (Core Rules §6.7). | Core Scar limit and Dying rules. Author ruling (option a, and yes on the Dying clock). |
 | *Staked* | A Truth created with a Maneuver for 3 Power: 2 for the Truth and +1 so it outlasts the scene. | Core Create price (Core Rules §5, §10.6). |
 | Summon the Household | 1 Woe per minion, 3 Woe for a significant NPC. | Core reinforcement pricing (Core Rules §9.2). |
 | Scene Truths | Numeric effects become Situational Conditions at rating 2 (Core Rules §5.2), except *false dawn* at 1. The *Mist grenade* creates *thick mist 2*. | Core Truths carry no modifier. Author ruling on ratings. |
@@ -61,18 +62,19 @@ Left as Truths because they change no roll: Custom of Invitation, Their Own Hous
 
 ### Citations verified against `main`
 
-Checked 2026-12-12 and 2026-12-13.
+Checked 2026-12-12, 2026-12-13 and 2026-12-14.
 
 | Citation | Where used | Result |
 |---|---|---|
 | Core Rules §4.1 (Refresh, Tychē ceiling Refresh + 3) | Ill Omens §10.3 | Verified. |
-| Core Rules §6.3 (tier 6 and Scars), §6.4 (Taken Out) | §5.2, §6, §7 | Verified. |
+| Core Rules §6.3 (tier 6 and Scars), §6.4 (Taken Out) | §5.2, §6, §7 | Verified. One Scar per scene is a core PLAYTEST rule; a status that stays at tier 6 gives no further Scar. |
 | Core Rules §6.6 (Treatment and Healing) | §6 | Verified. The earlier "§6, Recovery" was corrected. |
-| Core Rules §6.7 (Dying, definitive care, immediate death) | §5.2, §6 | Verified. Definitive care applies to life-threatening tier-6 harm. Immediate death needs a danger announced before the roll. |
+| Core Rules §6.7 (Dying, definitive care, immediate death) | §5.2, §6, §7.2 | Verified. Definitive care applies to life-threatening tier-6 harm. Immediate death needs a danger announced before the roll. A Dying clock needs lethal stakes. |
 | Core Rules §9.2 (Woe spends) | §14 | Verified. Uncanny Speed's "1 Woe instead of 3" matches the core cost to change an unrevealed action. |
 | Core Rules §9.3 (Escalation) | §8.3 | Corrected. Core gives +1 Woe once per item per scene for items carried openly, and +1 Woe before the roll for an Escalation action. |
 | Core Rules §10.1, §10.4 (conflict types) | §10.1, §11 | Verified. Settings may add types; each needs a Disposition skill and a skill for every action. |
-| Core Rules §10.12 (Defeat and Finishing Procedures) | §5.2 | Verified. Victory earns the chance to attempt a finishing procedure, resolved after the deciding volley and before compromise. |
+| Core Rules §10.7 (Costs, Failures and Complications) | §5.2 | Verified. Failure alone generates no Woe and no unrelated GM move. Complications come from outcomes, Risk dice or Woe, with Woe buyoff. Compromise grades don't use Woe buyoff. |
+| Core Rules §10.12 (Defeat and Finishing Procedures) | §5.2 | Verified. Victory earns the chance to attempt a finishing procedure, resolved as its entry describes, after the deciding volley and before compromise. The same contest isn't rerun without a materially different objective or changed circumstances. |
 | Core Rules §10.11 (Accepting Injury) | §5.2 | Verified. An accepted injury can't cancel a finishing procedure. |
 | Core Rules §5 (Effects table) | §8.1, §9.1, §13 | Verified. Create is 2 Power for a Truth or 2 per rating for a Condition, +1 to ignore the end of the scene. Disrupt is 3 Power. |
 | Module A (A.1 cyphers, A.2 artifacts) | §9 | Read. A cypher generates Power equal to its tier, in one budget. Artifacts have 1 to 2 tags. Three entries were corrected (see Decisions). |
@@ -83,23 +85,12 @@ Checked 2026-12-12 and 2026-12-13.
 ### What to watch in playtest
 
 - Finishing difficulty: Standard 15 + Guard (15 to 18) is easier than the old Hard 18 to Divine 30 with reductions. Check that a vampire's death is still a campaign event.
+- A failed finishing roll leaves the vampire alive with no retry. Check that this keeps pursuit tense without stalling the table.
 - Condition ratings of 2 are one point weaker than the old effects. Check that Moonlit, Dust Storm, Thick Mist and similar scenes still matter.
 - Bled recovers faster than core injuries at tiers 3 to 5.
 - Reduced Woe spends and deleted dusk and night gains: check that night scenes still feel dangerous.
 
 ### Open queries
-
-#### Editorial query: Failed finishing roll
-- Location: §5.2.
-- Type: ambiguity
-- Problem: core leaves failure to the entry, so the complication and Woe buy-off are a setting rule.
-- Decision needed: none unless you want a different failure outcome.
-
-#### Editorial query: Blood Crisis and Scar
-- Location: §7.2.
-- Type: ambiguity
-- Problem: Thirst 6 replaces the generic Scar trigger. Core §6.3 now allows one Scar per scene (PLAYTEST).
-- Decision needed: confirm wording.
 
 #### Editorial query: Equipment citation
 - Location: §8.3.
@@ -133,7 +124,7 @@ Checked 2026-12-12 and 2026-12-13.
 
 ### Checks
 
-Done: read the current source of both files, Core Rules §4 to §6, §8 to §10, the Effects table and the Optional Modules chapter, plus Modules A, B and E (E.1 to E.14 and the favours file). Not done: Typst build and layout check, byte-size check, full cross-reference check, Module E.1a (starting cluster) and the Module C bodies beyond C.3 and C.5.
+Done: read the current source of both files, Core Rules §4 to §6, §8 to §10 (including §10.7, §10.12 and §10.13), the Effects table and the Optional Modules chapter, plus Modules A, B and E (E.1 to E.14 and the favours file). Not done: Typst build and layout check, byte-size check, full cross-reference check, Module E.1a (starting cluster) and the Module C bodies beyond C.3 and C.5.
 
 ## Later passes
 

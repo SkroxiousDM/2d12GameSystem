@@ -2,7 +2,7 @@
 
 Status: draft for review, 2026-12-14. Branch: `refactor/tod-frontier-rules-pass`. Issue: #88. Not built.
 
-This note is open. The Frontier Rules pass is recorded below. Later passes (Descriptors, Playbooks, Focuses, Quick Reference) add their own sections.
+This note is open. The Frontier Rules and Descriptors passes are recorded below. Later passes (Playbooks, Focuses, Quick Reference) add their own sections.
 
 It merges these notes, which are removed in the same pass: `tod-frontier-rules-pass-notes.md`, `tod-frontier-rules-citation-check.md`, `tod-frontier-rules-condition-conversion.md`, `tod-frontier-rules-queries-resolved.md` and `tod-frontier-rules-finishing-treatment-check.md` (all in `docs/design/Rules Audit/simplicity-flow/`).
 
@@ -114,7 +114,7 @@ Checked 2026-12-12, 2026-12-13 and 2026-12-14.
 - Location: Frontier Rules §10 and other chapters.
 - Type: reference
 - Problem: §10 is now 10.1 Contract Sheet, 10.2 Charter-Speech and 10.3 Ill Omens. Other chapters, the skill table and the Quick Reference cite §10.5 and old §5.2, §7.1, §8.1 and §14 content.
-- Decision needed: fix in the Descriptor, Playbook, Focus and Quick Reference passes.
+- Decision needed: fix in the Playbook, Focus and Quick Reference passes.
 
 #### Editorial query: Status notation
 - Location: whole book.
@@ -126,6 +126,61 @@ Checked 2026-12-12, 2026-12-13 and 2026-12-14.
 
 Done: read the current source of both files, Core Rules §4 to §6, §8 to §10 (including §10.7, §10.12 and §10.13), the Effects table and the Optional Modules chapter, plus Modules A, B and E (E.1 to E.14 and the favours file). Not done: Typst build and layout check, byte-size check, full cross-reference check, Module E.1a (starting cluster) and the Module C bodies beyond C.3 and C.5.
 
+## Descriptors pass
+
+Scope: `docs/TestamentOfDust/tod-descriptors.typ`. The character sheet is out of scope.
+
+### Decisions
+
+| Area | Decision | Basis |
+|---|---|---|
+| Descriptor count | Cut from 20 to 8, two per pool. Kept: Bitten and Coveted (Pneuma); City-Born and Hollow-Eyed (Psychē); Frontier-Hard and Mutated (Sōma); Feral and Silent (Mētis). | Acheron scale (8 setting Descriptors). Author ruling. |
+| Entry format | Power and weakness tag pairs become two double-sided tags with Power and Compel text, plus an Identity line. "Frontier hook" becomes "Hook". Entries run in alphabetical order, as in core. | Generic Descriptors §1. Author ruling. |
+| Rules text | §1 is one paragraph pointing to Generic Descriptors §1. Players choose from this chapter or the generic list. | Acheron §2.2 format. |
+| Hidden Truths | Removed (the +1 Refresh, Tychē Point reveal and 2 Woe forced reveal). | Custom subsystem outside the Acheron benchmark. Author ruling. |
+| "Descriptions are not extra mechanics" | Removed. | Author ruling. |
+| Sample sentences | Rewritten to use only the eight Descriptors. Playbook and Focus names are unchanged. | Cut Descriptors can't appear. |
+
+The cut Descriptors have generic equivalents. This is guidance, not a rule.
+
+| Cut | Nearest generic |
+|---|---|
+| Bitter, Superstitious | Suspicious |
+| Charming | Charismatic |
+| Cold | Serene |
+| Scheming | Cunning |
+| Devout | Resolute |
+| Doomed | Haunted |
+| Gentle | Compassionate |
+| Greedy | Light-Fingered or Sly |
+| Headlong | Reckless |
+| Scarred | Weathered |
+| Vengeful | Relentless |
+
+### Citations verified against `main`
+
+| Citation | Where used | Result |
+|---|---|---|
+| Generic Descriptors §1 (Descriptor Rules) | §1 | Verified. A Descriptor gives +2 to one pool, two double-sided tags, a suggested Instinct and an Identity line, and each entry has a Hook. |
+| Acheron §2.2 and §2.3 | Whole chapter | Read. Acheron's entry format matches the one used here. |
+
+### What to watch in playtest
+
+- Eight Descriptors may feel thin. Check whether players reach for the generic list.
+- Power and Compel text for all eight entries and their Identity lines and Instincts are new drafts.
+
+### Open queries
+
+#### Editorial query: Cross-references to cut content
+- Location: Focuses, Playbooks, Quick Reference and other chapters.
+- Type: reference
+- Problem: the old Hidden Truths section named *Carries Her Mother's Blood*, *Was Kept and Got Out* and *Once Served a Household* as candidates. Other chapters may also cite Hidden Truths, the cut Descriptors or the old power and weakness wording. The code search index returned only the old Descriptors file, so these weren't confirmed.
+- Decision needed: none now. Check in the Playbooks, Focuses and Quick Reference passes.
+
+### Checks
+
+Done: read the old and new Descriptors chapter, the Generic Descriptors chapter and Acheron §2.2 and §2.3. Not done: Typst build and layout check, and a cross-reference search of the other chapters.
+
 ## Later passes
 
-Add a section here for each pass: Descriptors, Playbooks, Focuses, Quick Reference.
+Add a section here for each pass: Playbooks, Focuses, Quick Reference.

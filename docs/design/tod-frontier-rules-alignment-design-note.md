@@ -33,6 +33,8 @@ Scope: `docs/TestamentOfDust/tod-setting-rules.typ` and `tod-setting-rules-8.typ
 | Mist grenade (§9.1) | Raised from Tier 3 to Tier 4 so it can pay for *thick mist 2*. | Module A.1: a cypher generates Power equal to its tier, and a rating-2 Condition costs 4 Power. Author ruling (option a). |
 | Sound blaster (§9.1) | Raised from Tier 3 to Tier 4 so it can pay for Attack (*deafened*) and Disrupt. | Disrupt costs 3 Power (Core Rules §5) and a tier-1 status costs 1. Author ruling (option a). |
 | Order Sidearm (§9.2) | Trimmed to two tags (*old-world revolver*, *+1 Attack (range)*). *Recognised on sight* and the armoury-log restriction moved into the Ability text. Escalation follows the §8.3 rule. | Module A.2 allows 1 to 2 tags per artifact. Author ruling (option a). |
+| Mind-seal patch (§9.1) | The bonus is worded as "+1 Pneuma Edge to Resist intimidation and *Presence*". *Presence* is the §14 vampire Woe spend. | Matches the §8.3 charms and the Pneuma Resist in §14. Author ruling (option a). |
+| Skill renames in Modules A and B | The §3 renames apply inside the modules by implication. No sentence is added to §3. | Author ruling. |
 
 ### Removed as duplicates of core
 
@@ -110,18 +112,6 @@ Checked 2026-12-12 and 2026-12-13.
 - Type: reference
 - Problem: other chapters may still cite the old Truth names and effects, such as a Mist grenade at Tier 3 or the old Sidearm tags.
 - Decision needed: none now. Handle in later passes.
-
-#### Editorial query: Mind-seal patch wording
-- Location: §9.1 cypher 5.
-- Type: ambiguity
-- Problem: "+1 to Resist intimidation and *Presence*" doesn't name a core term. Module A treats fixed benefits as written, but the +1 could mean Edge or a bonus die.
-- Decision needed: choose the core term.
-
-#### Editorial query: Skill names in Modules A and B
-- Location: §3 and §12.
-- Type: terminology
-- Problem: Module B names Survival and Drive/Pilot (Guide, Quartermaster, Hungry & Thirsty), which §3 renames to Frontier and Ride. §3 shows the renames but doesn't say they apply inside the modules.
-- Decision needed: add one sentence to §3, or leave it implied.
 
 #### Editorial query: Grind hardships
 - Location: other Testament of Dust chapters.

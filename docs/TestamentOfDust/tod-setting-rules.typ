@@ -220,12 +220,12 @@ Dhampirs have a #strong[Thirst] status, tier 0--6. It doesn't penalise rolls unt
     [#strong[0--2]], [No effect.],
     [#strong[3--4]], [−1 on Pneuma rolls when blood is visible. Others notice you're hungry.],
     [#strong[5]], [In every scene with a bleeding human, Resist with Pneuma or move towards them.],
-    [#strong[6]], [#strong[Blood Crisis]: choose to feed from the nearest source this scene, #strong[or] refuse, collapse (Taken Out) and gain a Pneuma Scar. Either way, Thirst drops to 3 afterwards.],
+    [#strong[6]], [#strong[Blood Crisis]: choose to feed from the nearest source this scene, #strong[or] refuse, collapse (Taken Out) and gain a Pneuma Scar. A refused Blood Crisis starts no Dying clock unless lethal stakes are established (Core Rules §6.7). Either way, Thirst drops to 3 afterwards.],
   )]
   , kind: table
   )
 
-Blood Crisis replaces the generic tier-6 Scar trigger (Core Rules §6.3). Never feeding is a Belief, not a rule; the cost of refusing stays with the player.
+Blood Crisis replaces the Taken Out and Scar results at tier 6 (Core Rules §6.3 and §6.4). Either Scar from the Thirst follows the core limit of one Scar per scene. Never feeding is a Belief, not a rule; the cost of refusing stays with the player.
 
 #include "tod-setting-rules-8.typ"
 #pagebreak()

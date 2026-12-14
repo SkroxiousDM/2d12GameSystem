@@ -18,28 +18,58 @@ Born in the saddle and raised on the open Frontier. You find the tracks, read th
   , kind: table
   )
 
-#strong[Playbook tags (choose 2):] #emph[never lost] · #emph[reads tracks like a book] · #emph[one with my horse] · #emph[dead-eye] · #emph[knows the weather] · #emph[desert-tough]
+#strong[Playbook tags (choose 2 of 6):]
+
+#emph[Never Lost]
+
+#pad(left: 20pt)[Power: Find the way, keep your bearings or choose the route. \
+    Compel: You trust your sense of direction over a guide, or won't turn back.]
+
+#emph[I Read Tracks Like a Book]
+
+#pad(left: 20pt)[Power: Follow a trail, age a track or read what passed. \
+    Compel: You follow a trail that was laid for you.]
+
+#emph[One With My Horse]
+
+#pad(left: 20pt)[Power: Ride hard, calm a frightened animal or leave the saddle at a gallop. \
+    Compel: Your mount's needs come before the party's.]
+
+#emph[Dead-Eye]
+
+#pad(left: 20pt)[Power: Make a long shot, steady a rifle or pick the one target. \
+    Compel: You hold your fire too long, or can't stop at one shot.]
+
+#emph[I Know the Weather]
+
+#pad(left: 20pt)[Power: Read the sky, wind and dust for what's coming. \
+    Compel: You commit to a forecast the sky then breaks.]
+
+#emph[Desert-Tough]
+
+#pad(left: 20pt)[Power: Go without water, endure heat or cold and keep moving. \
+    Compel: You won't admit you're finished.]
 ]
 
 === 5.1 Special Abilities
+Use the Explorator's special abilities (Generic Playbooks §7.1): Pathfinder, Forager, Tracker, Hunter's Eye, Ambusher, At the Helm, ★ Animal Companion and the ◆ One With the Wild capstone. #strong[★ Outrun the Night] replaces ★ Weather Sense. Your mount counts as your own vehicle for At the Helm. Veteran abilities, ★ costs and the ability limits in Generic Playbooks §1.2 apply as normal.
+
 #figure(
   [#table(
     columns: (5%, 20%, 75%),
     align: (auto,auto,auto,),
     table.header([\#], [Ability], [Effect],),
     table.hline(),
-    [1], [#strong[Tracker];], [Once per scene, free Discover from tracks, spoor, or blood. In a #strong[Hunt] conflict, your side\'s starting Disposition is #strong[+2];. Discover may support applicable Superiority at setup, but does not automatically qualify for every category or recalculate it mid-conflict.],
-    [2], [#strong[Desert-Born];], [When you\'re the Guide, a successful roll Advances the Journey clock #strong[+1] extra. You ignore the #emph[Exposed] Grind condition from heat or cold.],
-    [3], [#strong[Horse-Bond];], [Your mount comes when you whistle. Once per scene, get a #strong[free bonus die] on a Ride roll. At Chase setup, your mount counts as one helper (+1 Disposition), not an additional helper bonus on top of counting the same mount normally. This does not grant it an independent scripted turn.],
-    [4], [#strong[Long Shot];], [When you Shoot at long range, ignore one Truth that raises the Difficulty (#emph[Dust Storm];, #emph[Moonless];). From hiding, gain #strong[+1 Power] on a success.],
-    [5], [#strong[Weather Eye];], [You always know what weather is coming in the next day. When you Resist cold, heat, or storms with Sōma, your Edge counts as 1 higher.],
-    [6], [#strong[Ride-By];], [Once per exchange while mounted, a successful Maneuver also removes #strong[1 Disposition] from the opposing side. This explicit exception inflicts no status, grants no additional Power and does not permit an injury trade against that loss.],
-    [7], [#strong[★ Beast Companion];], [A mutant hawk, a wolfhound, or a desert lizard rides with you. It has 1 power tag and 1 weakness, gives free Help once per scene, and can scout (one free Discover per scene where it can reach). Free Help waives the pool-point cost, not relevance, bonus-dice limits or participation risks. These benefits grant no independent combat turn or personal Disposition track.],
-    [8], [#strong[★ Outrun the Night];], [You can travel by night without halving the Grind clock. In a Chase against vampires or their servants, your side\'s starting Disposition is #strong[+3];. Changing from another conflict type to a Chase within the same unresolved struggle does not refresh Disposition or reapply setup bonuses.],
-    [◆], [#strong[Rider of the Frontier];], [Your legend is a #strong[Campaign Truth] (#emph[\"No one knows the Frontier like \[name\]\"];). Every Advance on a Journey clock you make counts double. Once per session, you arrive anywhere you could reach in two days, by sundown today.],
+    [8], [#strong[★ Outrun the Night];], [#ability(
+      trigger: [A Chase begins against a vampire, its servants or another creature of the night.],
+      cost: [No additional cost.],
+      benefit: [Your side starts with #strong[+3 Disposition].],
+      limit: [The bonus is a flat modifier (Generic Playbooks §1.2). It doesn't stack with At the Helm: use the larger bonus.],
+    )],
   )]
   , kind: table
   )
+
 #pagebreak()
 === 5.2 Starting Equipment
 #strong[Signature item (choose 1)]
@@ -77,9 +107,8 @@ Born in the saddle and raised on the open Frontier. You find the tracks, read th
 #strong[Always carried (0):] knife, flint striker, compass.
 
 === 5.3 BIG Examples
-- #strong[Belief:] \"The land tells the truth, even when people don\'t.\" / \"A horse is worth more than most men.\"
-- #strong[Goal:] \"Track the retainers to their camp before nightfall.\" / \"Get the party across the Sand Sea in three days.\"
-- #strong[Instinct:] \"Always water the horse first.\" / \"Never ride the same trail twice.\"
+- #strong[Belief:] "The land tells the truth, even when people don't." / "A horse is worth more than most men."
+- #strong[Goal:] "Track the retainers to their camp before nightfall." / "Get the party across the Sand Sea in three days."
+- #strong[Instinct:] "Always water the horse first." / "Never ride the same trail twice."
 
 #strong[Relationships:] Ally --- a horse-breeder, a desert nomad, a hermit who shares water. Rival --- a bandit chief on a cyborg horse, a rival tracker, a sand creature that took your old mount.
-

@@ -60,10 +60,12 @@ Use the Bellator's special abilities (Generic Playbooks §3.1): Brutal, Bodyguar
     align: (auto,auto,auto,),
     table.header([\#], [Ability], [Effect],),
     table.hline(),
-    [3], [#strong[Stake Driver];], [#strong[Trigger:] You create #emph[staked] on a vampire with a Maneuver (Frontier Rules §8.1). \
-      #strong[Cost:] No additional cost. \
-      #strong[Benefit:] The Create costs 1 Power less. \
-      #strong[Limit:] Once per scene.],
+    [3], [#strong[Stake Driver];], [#ability(
+      trigger: [You create #emph[staked] on a vampire with a Maneuver (Frontier Rules §8.1).],
+      cost: [No additional cost.],
+      benefit: [The Create costs 1 Power less.],
+      limit: [Once per scene.],
+    )],
   )]
   , kind: table
   )

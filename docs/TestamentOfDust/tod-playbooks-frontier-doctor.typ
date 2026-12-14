@@ -60,18 +60,24 @@ Use the Savant's special abilities (Generic Playbooks §5.1): Encyclopedic, Anal
     align: (auto,auto,auto,),
     table.header([\#], [Ability], [Effect],),
     table.hline(),
-    [5], [#strong[Treat the Bled];], [#strong[Trigger:] You make a Medicine roll to stabilise a character Dying from #emph[Bled], or you give a transfusion (Frontier Rules §6). \
-      #strong[Cost:] No additional cost. \
-      #strong[Benefit:] The stabilising roll is against Standard 15 instead of Hard 18. You can give a transfusion without a kit. \
-      #strong[Limit:] #emph[Bled] only. A willing donor is still needed, and other treatment limits apply (Core Rules §6.6, §6.7).],
-    [7], [#strong[★ Serum];], [#strong[Trigger:] In downtime, you work from a sample of a specific vampire's blood to upgrade one of its weakness tags (Frontier Rules §8.1). \
-      #strong[Cost:] The 8-segment downtime clock. \
-      #strong[Benefit:] Each successful roll on that clock advances it 1 extra segment. When it fills, the weakness tag becomes a killing method. \
-      #strong[Limit:] Once per vampire. It doesn't replace the finishing roll or the lethal-stakes announcement.],
-    [◆], [#strong[The Blood Bank];], [#strong[Trigger:] You oversee a transfusion for a patient (Frontier Rules §6). \
-      #strong[Cost:] No additional cost. \
-      #strong[Benefit:] Once per patient per scene, the transfusion needs no roll and removes up to #strong[3 #emph[Bled] tiers]. It's a fixed result: it generates no Power and can't buy Effects. Once per session, you can supply half a litre of blood to anyone who needs it. The first time you do, record the Region Truth #emph[“The doctor keeps blood”]; vampire households will send for you, or send against you. \
-      #strong[Limit:] A willing donor still takes #emph[Bled] 1. A suitable transfusion is definitive care at #emph[Bled] 6 (Core Rules §6.7): clear the Dying clock when #emph[Bled] falls below 6 and its immediate lethal cause has ended. It doesn't restore pools, remove Scars or return a Taken Out patient to a conflict.],
+    [5], [#strong[Treat the Bled];], [#ability(
+      trigger: [You make a Medicine roll to stabilise a character Dying from #emph[Bled], or you give a transfusion (Frontier Rules §6).],
+      cost: [No additional cost.],
+      benefit: [The stabilising roll is against Standard 15 instead of Hard 18. You can give a transfusion without a kit.],
+      limit: [#emph[Bled] only. A willing donor is still needed, and other treatment limits apply (Core Rules §6.6, §6.7).],
+    )],
+    [7], [#strong[★ Serum];], [#ability(
+      trigger: [In downtime, you work from a sample of a specific vampire's blood to upgrade one of its weakness tags (Frontier Rules §8.1).],
+      cost: [The 8-segment downtime clock.],
+      benefit: [Each successful roll on that clock advances it 1 extra segment. When it fills, the weakness tag becomes a killing method.],
+      limit: [Once per vampire. It doesn't replace the finishing roll or the lethal-stakes announcement.],
+    )],
+    [◆], [#strong[The Blood Bank];], [#ability(
+      trigger: [You oversee a transfusion for a patient (Frontier Rules §6).],
+      cost: [No additional cost.],
+      benefit: [Once per patient per scene, the transfusion needs no roll and removes up to #strong[3 #emph[Bled] tiers]. It's a fixed result: it generates no Power and can't buy Effects. Once per session, you can supply half a litre of blood to anyone who needs it. The first time you do, record the Region Truth #emph[“The doctor keeps blood”]; vampire households will send for you, or send against you.],
+      limit: [A willing donor still takes #emph[Bled] 1. A suitable transfusion is definitive care at #emph[Bled] 6 (Core Rules §6.7): clear the Dying clock when #emph[Bled] falls below 6 and its immediate lethal cause has ended. It doesn't restore pools, remove Scars or return a Taken Out patient to a conflict.],
+    )],
   )]
   , kind: table
   )

@@ -60,10 +60,12 @@ Use the Furcifer's special abilities (Generic Playbooks §4.1): Ghost, Light Fin
     align: (auto,auto,auto,),
     table.header([\#], [Ability], [Effect],),
     table.hline(),
-    [2], [#strong[Coffin Finder];], [#strong[Trigger:] You search an estate, ruin or lair for a vampire's resting place or weak point. \
-      #strong[Cost:] No additional cost. \
-      #strong[Benefit:] Ask one Discover question about where it sleeps or where the place is weakest, without rolling or spending Power. \
-      #strong[Limit:] Once per location per session.],
+    [2], [#strong[Coffin Finder];], [#ability(
+      trigger: [You search an estate, ruin or lair for a vampire's resting place or weak point.],
+      cost: [No additional cost.],
+      benefit: [Ask one Discover question about where it sleeps or where the place is weakest, without rolling or spending Power.],
+      limit: [Once per location per session.],
+    )],
   )]
   , kind: table
   )

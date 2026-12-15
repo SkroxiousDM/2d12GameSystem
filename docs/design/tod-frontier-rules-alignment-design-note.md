@@ -2,7 +2,7 @@
 
 Status: draft for review, 2026-12-14. Branch: `refactor/tod-frontier-rules-pass`. Issue: #88. Not built.
 
-This note is open. The Frontier Rules and Descriptors passes are recorded below. Later passes (Playbooks, Focuses, Quick Reference) add their own sections.
+This note is open. The Frontier Rules, Descriptors and Playbooks passes are recorded below. Later passes (Focuses, Quick Reference) add their own sections.
 
 It merges these notes, which are removed in the same pass: `tod-frontier-rules-pass-notes.md`, `tod-frontier-rules-citation-check.md`, `tod-frontier-rules-condition-conversion.md`, `tod-frontier-rules-queries-resolved.md` and `tod-frontier-rules-finishing-treatment-check.md` (all in `docs/design/Rules Audit/simplicity-flow/`).
 
@@ -181,6 +181,80 @@ The cut Descriptors have generic equivalents. This is guidance, not a rule.
 
 Done: read the old and new Descriptors chapter, the Generic Descriptors chapter and Acheron §2.2 and §2.3. Not done: Typst build and layout check, and a cross-reference search of the other chapters.
 
+## Playbooks pass
+
+Scope: `docs/TestamentOfDust/tod-playbooks.typ`, the eight playbook files `tod-playbooks-*.typ`, and the shared `ability` helper in `tod-common.typ`. The character sheet is out of scope.
+
+### Decisions
+
+| Area | Decision | Basis |
+|---|---|---|
+| Playbook model | Hybrid reskins. The six Frontier names stay (Sellsword, Stalker, Frontier Doctor, Broker, Rider, Occultist). Each entry names the generic playbook's special abilities it uses (Generic Playbooks §3 to §8) and writes out only the setting abilities that replace a generic one. | Acheron scale; Generic Playbooks §1.2 for ability limits. Author ruling. |
+| Setting abilities | Guideline: at most one per reskin. Rider's mount counts as its own vehicle for *At the Helm*. Broker, Occultist and the others each replace one generic ability. The Frontier Doctor replaces three (see Open queries). | Author ruling for the guideline. |
+| Format | Tags and abilities use the core format. A shared `ability` helper in `tod-common.typ` lays out Trigger, Cost, Benefit and Limit. | Core four-field ability format. Author ruling. |
+| Mutant and Cyborg Hunter | Kept and converted to core format, with every ability written out. Approved exceptions: *Living Weapon* raises one tag to +3, and a new Cyborg capstone, *More Machine Than Man*, replaces the old tier-5 cap. | Author ruling. |
+| Warden | Cut. The file `tod-playbooks-warden.typ` is deleted. The playbooks count falls from nine to eight. | Author ruling. |
+| Hex (Occultist) | A moderate complication that the GM can cancel for 2 Woe. | Core Rules §10.7 (complications and Woe buyoff). Author ruling. |
+| Flash grenades | Create *false dawn 1* for one exchange (2 Power). | Frontier Rules §13. Author ruling. |
+| Design Notes (§10) | The Balance Targets table is cut. §10.1 is a short list of playtest flags. | Author ruling. |
+| Index wording | Says that Frontier playbooks replace the generic ones, and that reskins use the generic abilities. | Matches the hybrid model. |
+| Descriptors and contents | Sample Descriptor sentence now uses *Silent Sellsword*. The setting book's contents table says 8 Descriptors and drops Warden. | Follows from the Warden cut and the Descriptors pass. |
+
+### Commits
+
+`3621605` (batch 1: Sellsword, Stalker, Frontier Doctor), `137641d` and `7b14a58` (shared helper and batch-1 conversion), `93c210b` (batch 2: Broker, Rider, Occultist), `43bfb82` (Mutant and Cyborg Hunter), `61eb121` (Warden file deleted), `8bcd1bb` (contents table), `f65abf5` (index wording and Design Notes).
+
+### What to watch in playtest
+
+- Mutant and Cyborg Hunter each take two free tagged features. Check that they don't outshine the reskins.
+- *More Machine Than Man* gives 2 extra armour tiers without the Mētis Effort penalty. Check it against *Armour plating* and that Science and EMPs still threaten a cyborg.
+- *Living Weapon* (+3 tag, +1 Power) and *Full Transformation* are exceptions to the core Power ceiling. Check that neither crowds out others.
+- *Outrun the Night* gives +3 Disposition and doesn't stack with *At the Helm* (+2). Check Rider chases against the Kept.
+- *Hex* costs a Tychē Point and can be bought off for 2 Woe. Check that it doesn't land on every boss roll.
+- The Frontier Doctor's three setting abilities may outweigh the other reskins.
+
+### Open queries
+
+#### Editorial query: Frontier Doctor setting abilities
+- Location: `tod-playbooks-frontier-doctor.typ`, §3.1.
+- Type: design
+- Problem: the Doctor replaces three generic abilities (*Treat the Bled* for Decipher, *★ Serum* for *★ Connect the Dots*, *The Blood Bank* for the Master of the Field capstone). This exceeds the one-per-reskin guideline.
+- Decision needed: keep all three, or cut to one.
+
+#### Editorial query: Reconstructed helper lines
+- Location: `tod-common.typ`, `ability` helper.
+- Type: format
+- Problem: the helper's Benefit and Limit lines were reconstructed when the helper was added.
+- Decision needed: none. Check against the build and Generic Playbooks §1.2.
+
+#### Editorial query: References to cut ability text
+- Location: Focuses, Quick Reference and other chapters.
+- Type: reference
+- Problem: other chapters may cite cut abilities, "Momentum" (house name Fortune), or killing-strike wording.
+- Decision needed: none now. Check in the Focuses and Quick Reference passes.
+
+#### Editorial query: Warden still named in other files
+- Location: `tod-focuses.typ` (three Focus suggestions: *Keeps the Old Faith*, *Holds the Line Until Dawn*, *Forges Weapons Against the Night*), and the character-sheet page's playbook grid.
+- Type: reference
+- Problem: these still name Warden.
+- Decision needed: Focuses pass for the Focus rows. The character sheet is out of scope.
+
+#### Editorial query: Stale Quick Reference
+- Location: setting book appendix.
+- Type: reference
+- Problem: the appendix still carries killing-strike, staking-equivalence, Dusk Woe and the old Woe-spend list.
+- Decision needed: none. Fix in the Quick Reference pass.
+
+#### Editorial query: Contents commit message
+- Location: commit `b70ee40`.
+- Type: record
+- Problem: its message says it updated the contents. It didn't; `8bcd1bb` did.
+- Decision needed: none. Recorded here.
+
+### Checks
+
+Done: read the old and new playbook files, the generic playbooks and the Frontier Doctor file as pushed. Not done: Typst build and layout check, and a full cross-reference check of the other chapters.
+
 ## Later passes
 
-Add a section here for each pass: Playbooks, Focuses, Quick Reference.
+Add a section here for each pass: Focuses, Quick Reference.

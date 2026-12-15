@@ -94,7 +94,9 @@
 // ---------------------------------------------------------------- page frame
 #let running-header = context {
   let chs = query(heading.where(level: 1).before(here()))
-  if chs.len() > 0 {
+  // a level-1 heading set on an ordinary page (the Author's note) carries its own title: no running header
+  let opens-here = query(heading.where(level: 1)).any(h => h.location().page() == here().page())
+  if chs.len() > 0 and not opens-here {
     let ch = chs.last()
     set text(font: display-font, size: 7.5pt, fill: dust, tracking: 0.12em)
     grid(columns: (1fr, auto), align: (left + bottom, right + bottom),
@@ -136,7 +138,7 @@
   let nxt = query(heading.where(level: 1).after(here()))
   let sel = heading.where(level: 2).after(here())
   if nxt.len() > 0 { sel = sel.before(nxt.first().location(), inclusive: false) }
-  let hs = query(sel)
+  let hs = query(sel).filter(h => h.outlined)
   if hs.len() > 0 {
     set text(font: display-font, size: 8.6pt, fill: on-dark.darken(10%), tracking: 0.02em)
     set par(justify: false, leading: 0.55em)

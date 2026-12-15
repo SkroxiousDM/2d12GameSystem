@@ -135,8 +135,8 @@ This setting book holds everything specific to #emph[Testament of Dust]: the Fro
   table.header([Ch.], [Chapter], [Contents]),
   [I], [Introduction], [What you need, terminology, renamed stats, notation],
   [II], [Frontier Rules], [The Frontier setting: Campaign Truths, skills, day and night, vampires, the Bled, afflicted blood, killing methods, old-world works, contracts, conflicts, travel, Woe spends],
-  [III], [Frontier Descriptors], [20 Descriptors with Frontier hooks],
-  [IV], [Frontier Playbooks], [Sellsword, Stalker, Frontier Doctor, Broker, Rider, Occultist, Mutant, Cyborg Hunter, Warden],
+  [III], [Frontier Descriptors], [8 Descriptors with Frontier hooks],
+  [IV], [Frontier Playbooks], [Sellsword, Stalker, Frontier Doctor, Broker, Rider, Occultist, Mutant, Cyborg Hunter],
   [V], [Frontier Focuses], [20 setting Focuses, including the dhampir Focus],
   [App.], [Frontier Quick Reference], [Day and night, Frontier skills and vampire Woe spends at a glance],
 ))

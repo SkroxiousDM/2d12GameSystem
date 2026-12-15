@@ -12,12 +12,13 @@
 
 // ---------------------------------------------------------------- print mode
 // Print edition: compile with  --input print=true  (see scripts/build-print-pdf.sh)
-//   --input paper=us-letter|a4   page size (default us-letter)
+//   --input paper=a4             page size (A4 only, the default)
 // Print mode uses a greyscale palette on white paper, drops the dark
 // full-page fills, widens the inside (binding) margin for duplex printing,
 // starts each chapter on a right-hand page and omits art placeholders.
 #let print-mode  = sys.inputs.at("print", default: "false") == "true"
-#let print-paper = sys.inputs.at("paper", default: "us-letter")
+#let print-paper = sys.inputs.at("paper", default: "a4")
+#assert(print-paper == "a4", message: "The print edition is A4 only (paper=a4).")
 
 // ---------------------------------------------------------------- palette
 #let ink      = if print-mode { rgb("#111111") } else { rgb("#1c1f24") }   // charcoal

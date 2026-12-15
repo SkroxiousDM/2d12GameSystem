@@ -1,7 +1,7 @@
 // =====================================================================
 //  generic-character-sheet-pages.typ — the two pages of the generic
 //  character sheet, as a function.
-//      generic-character-sheet()               standalone sheet (US Letter, its own palette)
+//      generic-character-sheet()               standalone sheet (A4, its own palette)
 //      generic-character-sheet(embedded: true) Appendix C of the core rulebook
 //  Edit the sheet here. generic-character-sheet.typ is the standalone entry point.
 // =====================================================================
@@ -10,7 +10,7 @@
 
 #let generic-character-sheet(embedded: false) = [
 // ---------------------------------------------------------------- palette
-// Standalone: the sheet's own palette, Cinzel, US Letter.
+// Standalone: the sheet's own palette, Cinzel, A4.
 // Embedded in the core rulebook (Appendix C): the book's palette and fonts, and
 // in the print edition greyscale on the print paper size.
 #let ink      = if embedded { cm.ink } else { rgb("#16130f") }
@@ -43,7 +43,7 @@
   it
 }
 
-#set page(paper: if embedded { (if cm.print-mode { cm.print-paper } else { "a4" }) } else { "us-letter" }, fill: paper, header: none,
+#set page(paper: if embedded { (if cm.print-mode { cm.print-paper } else { "a4" }) } else { "a4" }, fill: paper, header: none,
   margin: if embedded { (x: 1.25cm, top: 0.9cm, bottom: 1.05cm) } else { (x: 1.25cm, top: 1.15cm, bottom: 1.2cm) },
   footer: context {
     set text(font: display-font, size: 6.5pt, fill: dust, tracking: 0.12em)

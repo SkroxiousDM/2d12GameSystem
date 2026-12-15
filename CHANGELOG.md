@@ -6,6 +6,13 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — Core Rulebook print edition (2026-12-15)
+
+- New print-friendly build of the core rulebook from the same Typst source, switched on with `--input print=true` (`print-mode` in `docs/2d12System/common.typ`). Greyscale palette on white paper; the cover, chapter dividers and sidebars drop their dark fills; table headers use a light grey fill with dark text; art placeholders are omitted; playbook art is lightened greyscale.
+- Duplex layout: inside margin 24 mm, outside 14 mm, and each chapter divider opens on a right-hand page. Paper is US Letter by default or A4 with `--input paper=a4`.
+- New `scripts/build-print-pdf.sh` makes the greyscale art copies in `build/print-art/` and compiles the PDF. New workflow `build-core-print.yml` writes `pdf/the-2d12-system-v2-core-rulebook-print.pdf` and `-print-a4.pdf` after a merge. New `.gitignore` for `build/`.
+- No rules change. The screen edition's text and layout are unchanged.
+
 ### Added — Core Rulebook Appendix C, Blank Adversary Cards (2026-12-11)
 
 - New Appendix C in the core rulebook, after Appendix B (Glossary): a divider page and one A4 landscape page with four blank adversary cards (`docs/2d12System/chapter-9-appendix-c-blank-adversary-cards.typ`, section *Four Cards*, label `<app-blank-adversary-cards>`).

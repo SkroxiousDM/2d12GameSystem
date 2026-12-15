@@ -191,21 +191,9 @@ Thank you for the examples, the challenges, and the moments that made me stop an
 #include "chapter-8-appendix-b-glossary.typ"
 
 // =====================================================================
-//  PRINT EDITION ONLY — PULL-OUT PLAYER QUICK REFERENCE SHEETS
-//  One page each, on a right-hand page then its back, so the pair prints
-//  as one sheet. The same sheets are published on their own in pdf/.
-// =====================================================================
-#if print-mode {
-  pagebreak(weak: true, to: "odd")
-  include "qr-sheet-core-resolution.typ"
-  pagebreak(weak: true)
-  include "qr-sheet-conflicts.typ"
-}
-
-// =====================================================================
 //  APPENDIX C — BLANK ADVERSARY CARDS
 // =====================================================================
-#include "chapter-9-appendix-c-blank-adversary-cards.typ"
+#include "chapter-9-appendix-c-printable-game-aids.typ"
 
 #include "authors-note.typ"
 

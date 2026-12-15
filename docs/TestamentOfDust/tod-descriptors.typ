@@ -211,6 +211,6 @@ You speak rarely. People fill the silence with the truth.
 - \"I am a #strong[City-Born] #strong[Broker] who #strong[Collects the Bounty];.\"
 - \"I am a #strong[Feral] #strong[Mutant] who #strong[Hunts the Beasts of the Frontier];.\"
 - \"I am a #strong[Hollow-Eyed] #strong[Cyborg Hunter] who #strong[Seeks Revenge on a Vampire];.\"
-- \"I am a #strong[Silent] #strong[Warden] who #strong[Holds the Line Until Dawn];.\"
+- \"I am a #strong[Silent] #strong[Sellsword] who #strong[Holds the Line Until Dawn];.\"
 - \"I am a #strong[Coveted] #strong[Occultist] who #strong[Loves What It Should Hate];.\"
 ]

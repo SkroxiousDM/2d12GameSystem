@@ -2,7 +2,7 @@
 // =====================================================================
 //  CHAPTER — FRONTIER PLAYBOOKS
 // =====================================================================
-#chapter("Frontier Playbooks", [Nine ways to earn a living hunting the things that hunt humanity. Six reskin the generic playbooks; the Mutant, the Cyborg Hunter and the Warden are new to the Frontier.], epigraph: [Sellsword · Stalker · Frontier Doctor · Broker · Rider · Occultist · Mutant · Cyborg Hunter · Warden])
+#chapter("Frontier Playbooks", [Eight ways to earn a living hunting the things that hunt humanity. Six reskin the generic playbooks; the Mutant and the Cyborg Hunter are new to the Frontier.], epigraph: [Sellsword · Stalker · Frontier Doctor · Broker · Rider · Occultist · Mutant · Cyborg Hunter])
 
 == Playbook Overview
 #figure(
@@ -19,12 +19,11 @@
     [6], [Occultist], [Adept], [Occult or Science], [7 / 8 / 9 / 12], [Psychic, curse-witch, old-world scavenger],
     [7], [Mutant], [New], [Athletics or Stealth], [11 / 11 / 6 / 8], [Monster-blooded fighter and infiltrator],
     [8], [Cyborg Hunter], [New], [Shoot or Fight], [12 / 9 / 9 / 6], [Rebuilt killer with implants],
-    [9], [Warden], [New], [Craft], [10 / 9 / 9 / 8], [Village defender, trap-maker, siege leader],
   )]
   , kind: table
   )
 
-#strong[Frontier playbooks replace the generic versions.] In Testament of Dust, use Sellsword instead of Bellator, Stalker instead of Furcifer, Frontier Doctor instead of Savant, Broker instead of Interlocutor, Rider instead of Explorator, and Occultist instead of Adept. These six Frontier playbooks replace their corresponding generic versions; the generic versions are not additional character options in this setting. Mutant, Cyborg Hunter and Warden are additional Frontier playbooks.
+#strong[Frontier playbooks replace the generic versions.] In Testament of Dust, use Sellsword instead of Bellator, Stalker instead of Furcifer, Frontier Doctor instead of Savant, Broker instead of Interlocutor, Rider instead of Explorator, and Occultist instead of Adept. These six Frontier playbooks replace their corresponding generic versions; the generic versions are not additional character options in this setting. Mutant and Cyborg Hunter are additional Frontier playbooks.
 
 References to generic playbooks explain the underlying system or identify a reskin's source; they do not grant access to the replaced generic ability lists.
 
@@ -48,8 +47,6 @@ References to generic playbooks explain the underlying system or identify a resk
 #include "tod-playbooks-mutant.typ"
 #pagebreak(weak: true)
 #include "tod-playbooks-cyborg-hunter.typ"
-#pagebreak(weak: true)
-#include "tod-playbooks-warden.typ"
 #pagebreak()
 == 10. Design Notes
 === 10.1 Balance Targets
@@ -67,7 +64,6 @@ References to generic playbooks explain the underlying system or identify a resk
     [Occultist], [Pneuma/Psychē], [Flexible (Domain), Duel of Wills], [Supernatural and old-world access], [Varies by Domain],
     [Mutant], [Sōma/Mētis], [Attack / Maneuver], [Climbing, hiding, wastelands], [Monsters and servants],
     [Cyborg Hunter], [Sōma], [Ranged Attack, heavy firepower], [Old-world machines, estates], [Intimidation],
-    [Warden], [Sōma/Psychē], [Siege of the Night, Defend], [Preparation, fortification], [Villagers, local law],
   )]
   , kind: table
   )
@@ -75,7 +71,6 @@ References to generic playbooks explain the underlying system or identify a resk
 === 10.2 Things to Watch in Playtest
 - #strong[Mutant and Cyborg core features] each grant two tagged abilities for free, more than other playbooks. They\'re balanced by #emph[Feared and Despised] (Mutant) and glitches and a low Pneuma pool (Cyborg). If they outshine others, drop to 1 free Mutation or Implant.
 - #strong[Hard to Kill vs. More Machine Than Man:] the Cyborg capstone is strong by design at 12 Advances. Watch that it doesn\'t end the threat of mundane harm entirely.
-- #strong[Warden] is strongest in sieges and weaker on estate raids. Make sure the campaign has both, or let the Warden\'s traps travel (Trapmaker works anywhere).
 - #strong[Free bonus dice] (Stake Driver, Horse-Bond, Targeting eye, Combat Mode, Full Transformation) still count toward the +2 bonus die maximum.
 - #strong[★ count:] each playbook has two Major abilities and a free capstone, as in #emph[Generic Playbooks];.
 - #strong[Hex] gives the Occultist a ninth ability. It costs a Tychē Point and the GM can buy it off for 2 Woe, so it trades one problem for another rather than winning a fight. Watch whether it lands on every boss roll.

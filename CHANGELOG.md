@@ -11,7 +11,9 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 - New print-friendly build of the core rulebook from the same Typst source, switched on with `--input print=true` (`print-mode` in `docs/2d12System/common.typ`). Greyscale palette on white paper; the cover, chapter dividers and sidebars drop their dark fills; table headers use a light grey fill with dark text; art placeholders are omitted; playbook art is lightened greyscale.
 - Duplex layout: inside margin 24 mm, outside 14 mm, and each chapter divider opens on a right-hand page. A blank inside-front-cover page follows the cover, so the credits open on a right-hand page, and blank pages at the end bring the page count to a multiple of 4 for booklet printing. Paper is US Letter by default or A4 with `--input paper=a4`.
 - New `scripts/build-print-pdf.sh` makes the greyscale art copies in `build/print-art/` and compiles the PDF. New workflow `build-core-print.yml` writes `pdf/the-2d12-system-v2-core-rulebook-print.pdf` and `-print-a4.pdf` after a merge. New `.gitignore` for `build/`.
-- No rules change. The screen edition's text and layout are unchanged.
+- The print edition adds the two one-page player quick reference sheets (The Core Resolution Roll, Scripted Conflicts) as a pull-out pair on a right-hand page and its back, before Appendix C. On US Letter they are scaled to 92% so each fits on one page. The standalone A4 sheets are unchanged.
+- Appendix C, Blank Adversary Cards, is now one portrait page with the four cards in a 2 × 2 grid, in both editions (`chapter-9-appendix-c-blank-adversary-cards.typ`). The standalone `blank-adversary-cards.typ` sheet stays A4 landscape.
+- No rules change. Apart from the Appendix C page, the screen edition's text and layout are unchanged.
 
 ### Added — Core Rulebook Appendix C, Blank Adversary Cards (2026-12-11)
 

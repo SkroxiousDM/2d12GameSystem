@@ -58,6 +58,9 @@
   })
 ]
 
+// Print edition: blank inside-front-cover page, so the credits open on a right-hand page
+#if print-mode { page(header: none, footer: none)[] }
+
 // =====================================================================
 //  CREDITS / COLOPHON
 // =====================================================================
@@ -199,7 +202,15 @@ Thank you for the examples, the challenges, and the moments that made me stop an
 #v(1.2em)
 #align(center, ornament-rule(width: 40%))
 #v(6pt)
-#align(center, text(font: display-font, size: 9pt, fill: dust, tracking: 0.2em)[END OF THE CORE RULEBOOK · #book-date.display()])
+#align(center, text(font: display-font, size: 9pt, fill: dust, tracking: 0.2em)[END OF THE CORE RULEBOOK · #book-date.display()]) <book-end>
+
+// Print edition: pad with blank pages so the page count is a multiple of 4 (booklet signatures)
+#if print-mode {
+  context {
+    let pad = calc.rem(4 - calc.rem(query(<book-end>).first().location().page(), 4), 4)
+    for _ in range(pad) { page(header: none, footer: none)[] }
+  }
+}
 
 
 

@@ -69,7 +69,7 @@ When a PR merges, GitHub Actions on `main` rebuilds the books with Typst 0.15.0 
 | Workflow | Output |
 |---|---|
 | Build core rulebook | `pdf/the-2d12-system-v2-core-rulebook.pdf` |
-| Build core rulebook print edition | `pdf/the-2d12-system-v2-core-rulebook-print.pdf` (US Letter) and `pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf` |
+| Build core rulebook print edition | `pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf` |
 | Build generic character sheet | `pdf/generic-character-sheet.pdf` |
 | Build Testament of Dust setting book | `pdf/testament-of-dust-v2-setting-book.pdf` |
 | Build Testament of Dust character sheet | `pdf/2d12-character-sheet-v2.pdf` |

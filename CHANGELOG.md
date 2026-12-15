@@ -6,12 +6,18 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Removed — US Letter paper size from the print edition and character sheet (2026-12-15)
+
+- The print edition is A4 only. Removed the US Letter build from `scripts/build-print-pdf.sh` (the paper argument now accepts only `a4` and defaults to it) and `build-core-print.yml`, and the Letter-only 92% scaling of the quick reference sheets in `qr-sheet-style.typ`. `print-paper` in `common.typ` is always `a4`.
+- CI now writes only `pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf` and deletes the old `pdf/the-2d12-system-v2-core-rulebook-print.pdf` on its next run.
+- The standalone generic character sheet (`generic-character-sheet.typ`) is now A4 instead of US Letter. It is still two pages and no content changed.
+
 ### Added — Core Rulebook print edition (2026-12-15)
 
 - New print-friendly build of the core rulebook from the same Typst source, switched on with `--input print=true` (`print-mode` in `docs/2d12System/common.typ`). Greyscale palette on white paper; the cover, chapter dividers and sidebars drop their dark fills; table headers use a light grey fill with dark text; art placeholders are omitted; playbook art is lightened greyscale.
-- Duplex layout: inside margin 24 mm, outside 14 mm, and each chapter divider opens on a right-hand page. A blank inside-front-cover page follows the cover, so the credits open on a right-hand page, and blank pages at the end bring the page count to a multiple of 4 for booklet printing. Paper is US Letter by default or A4 with `--input paper=a4`.
+- Duplex layout: inside margin 24 mm, outside 14 mm, and each chapter divider opens on a right-hand page. A blank inside-front-cover page follows the cover, so the credits open on a right-hand page, and blank pages at the end bring the page count to a multiple of 4 for booklet printing. Paper is A4.
 - New `scripts/build-print-pdf.sh` makes the greyscale art copies in `build/print-art/` and compiles the PDF. New workflow `build-core-print.yml` writes `pdf/the-2d12-system-v2-core-rulebook-print.pdf` and `-print-a4.pdf` after a merge. New `.gitignore` for `build/`.
-- Appendix C is renamed Printable Game Aids (`chapter-9-appendix-c-printable-game-aids.typ`, was `chapter-9-appendix-c-blank-adversary-cards.typ`) and now holds, in both editions: the generic character sheet (2 pages), the two one-page player quick reference sheets (The Core Resolution Roll, Scripted Conflicts) and the four blank adversary cards on one portrait page in a 2 × 2 grid. In the print edition each aid starts on a right-hand page, so the sheets print double-sided. On US Letter the quick reference sheets are scaled to 92% so each fits on one page.
+- Appendix C is renamed Printable Game Aids (`chapter-9-appendix-c-printable-game-aids.typ`, was `chapter-9-appendix-c-blank-adversary-cards.typ`) and now holds, in both editions: the generic character sheet (2 pages), the two one-page player quick reference sheets (The Core Resolution Roll, Scripted Conflicts) and the four blank adversary cards on one portrait page in a 2 × 2 grid. In the print edition each aid starts on a right-hand page, so the sheets print double-sided.
 - The character sheet's pages moved to `generic-character-sheet-pages.typ` as a function, so the book can embed them in its own palette and fonts. `generic-character-sheet.typ` still builds the standalone sheet. The quick reference sheets are functions in the same way. The standalone sheets render unchanged; the standalone `blank-adversary-cards.typ` sheet stays A4 landscape.
 - The Author's note no longer has a chapter divider page. It opens on an ordinary page under its own heading with no running header.
 - No rules change. Apart from Appendix C and the Author's note, the screen edition's text and layout are unchanged.

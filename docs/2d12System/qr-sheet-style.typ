@@ -75,11 +75,7 @@
       },
       text(font: body-font, size: 8.6pt, fill: bar-fg, style: "italic", subtitle)))
 
-  // The sheets are laid out for A4. On US Letter in the print edition the page
-  // is 18 mm shorter, so the body is scaled down to keep one sheet to one page.
-  if embedded and print-mode and print-paper == "us-letter" {
-    layout(size => scale(92%, reflow: true, block(width: size.width / 0.92, body)))
-  } else { body }
+  body
 }
 
 // a boxed callout for the single line players must remember

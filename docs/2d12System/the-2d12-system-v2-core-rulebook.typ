@@ -29,32 +29,37 @@
 // =====================================================================
 //  COVER
 // =====================================================================
-#page(fill: ink, header: none, footer: none, margin: 0cm)[
-  #set text(fill: moon)
-  #place(top + left, rect(width: 100%, height: 100%, fill: gradient.linear(ink, ash, angle: 90deg)))
-  #place(bottom + left, rect(width: 100%, height: 1.6cm, fill: blood))
+#page(fill: dark-bg, header: none, footer: none, margin: 0cm)[
+  #set text(fill: on-dark)
+  #if not print-mode {
+    place(top + left, rect(width: 100%, height: 100%, fill: gradient.linear(ink, ash, angle: 90deg)))
+    place(bottom + left, rect(width: 100%, height: 1.6cm, fill: blood))
+  }
   #place(top + center, dy: 1.6cm, text(font: display-font, size: 9pt, fill: brass, tracking: 0.5em, weight: 700, upper(book-tagline)))
   #place(top + center, dy: 4.2cm, grid(columns: 2, column-gutter: 0.9cm,
-    d12-face(r: 3cm, fill: blood, num: "12"), d12-face(r: 3cm, fill: rgb("#5183ad"), num: "12")))
+    d12-face(r: 3cm, fill: blood, num: "12"), d12-face(r: 3cm, fill: azure, num: "12")))
   #place(top + center, dy: 13.6cm, block(width: 92%, {
     set align(center)
-    text(font: display-font, size: 46pt, weight: 900, fill: moon, tracking: 0.02em, book-title)
+    text(font: display-font, size: 46pt, weight: 900, fill: on-dark, tracking: 0.02em, book-title)
     v(8pt)
     ornament-rule(width: 70%)
     v(10pt)
     text(font: display-font, size: 17pt, weight: 700, fill: brass, tracking: 0.12em, book-subtitle)
     v(6pt)
-    text(font: display-font, size: 13pt, fill: moon.darken(8%), tracking: 0.3em, upper(book-kind))
+    text(font: display-font, size: 13pt, fill: on-dark.darken(8%), tracking: 0.3em, upper(book-kind))
     v(16pt)
-    text(size: 11pt, style: "italic", fill: moon.darken(10%), book-motto)
+    text(size: 11pt, style: "italic", fill: on-dark.darken(10%), book-motto)
   }))
   #place(bottom + center, dy: -2.6cm, {
     set align(center)
-    text(font: display-font, size: 11pt, fill: moon, tracking: 0.2em, weight: 700, upper(book-author))
+    text(font: display-font, size: 11pt, fill: on-dark, tracking: 0.2em, weight: 700, upper(book-author))
     linebreak()
     
   })
 ]
+
+// Print edition: blank inside-front-cover page, so the credits open on a right-hand page
+#if print-mode { page(header: none, footer: none)[] }
 
 // =====================================================================
 //  CREDITS / COLOPHON
@@ -188,7 +193,7 @@ Thank you for the examples, the challenges, and the moments that made me stop an
 // =====================================================================
 //  APPENDIX C — BLANK ADVERSARY CARDS
 // =====================================================================
-#include "chapter-9-appendix-c-blank-adversary-cards.typ"
+#include "chapter-9-appendix-c-printable-game-aids.typ"
 
 #include "authors-note.typ"
 
@@ -197,7 +202,15 @@ Thank you for the examples, the challenges, and the moments that made me stop an
 #v(1.2em)
 #align(center, ornament-rule(width: 40%))
 #v(6pt)
-#align(center, text(font: display-font, size: 9pt, fill: dust, tracking: 0.2em)[END OF THE CORE RULEBOOK · #book-date.display()])
+#align(center, text(font: display-font, size: 9pt, fill: dust, tracking: 0.2em)[END OF THE CORE RULEBOOK · #book-date.display()]) <book-end>
+
+// Print edition: pad with blank pages so the page count is a multiple of 4 (booklet signatures)
+#if print-mode {
+  context {
+    let pad = calc.rem(4 - calc.rem(query(<book-end>).first().location().page(), 4), 4)
+    for _ in range(pad) { page(header: none, footer: none)[] }
+  }
+}
 
 
 

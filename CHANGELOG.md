@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Fixed — Core Rulebook Table First-Column Overflow (2026-12-15)
+
+- Widened the first columns of three tables in `chapter-5-playbooks.typ` so their text no longer runs into the next column: What a Playbook Gives You (§1.1, 17% to 23%), Rules References Used in Abilities (§1.3, 14% to 22%) and Load (§2.1, 9% to 14%).
+- Started Weal and Woe (§9) on a new page in `chapter-2.9-weal-and-woe.typ`. At the foot of a page, the last Weal row overlapped the row above and the footer. No rule text changed.
+
 ### Added — Core Rulebook Appendix C, Blank Adversary Cards (2026-12-11)
 
 - New Appendix C in the core rulebook, after Appendix B (Glossary): a divider page and one A4 landscape page with four blank adversary cards (`docs/2d12System/chapter-9-appendix-c-blank-adversary-cards.typ`, section *Four Cards*, label `<app-blank-adversary-cards>`).

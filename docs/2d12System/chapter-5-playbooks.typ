@@ -10,7 +10,7 @@
 === 1.1 What a Playbook Gives You <pb-what-playbook-gives-you>
 #figure(
   [#table(
-    columns: (17%, 83%),
+    columns: (23%, 77%),
     align: (auto,auto,),
     table.header([Element], [Detail],),
     table.hline(),
@@ -49,7 +49,7 @@
 === 1.3 Rules References Used in Abilities <pb-rules-references-used-abilities>
 #figure(
   [#table(
-    columns: (14%, 86%),
+    columns: (22%, 78%),
     align: (auto,auto,),
     table.header([Term], [Meaning (core section)],),
     table.hline(),
@@ -74,7 +74,7 @@ Before a mission, choose your #strong[load];. During play, declare items from yo
 
 #figure(
   [#table(
-    columns: (9%, 14%, 77%),
+    columns: (14%, 14%, 72%),
     align: (auto,auto,),
     table.header([Load], [Capacity], [Effect],),
     table.hline(),

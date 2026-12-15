@@ -1,5 +1,6 @@
 #import "common.typ": *
 
+#pagebreak(weak: true)
 == 9. Weal and Woe <core-weal-woe>
   #columns(2, gutter: 6mm)[
 === 9.1 Weal (shared by the party, max 6) <core-weal>

@@ -6,12 +6,16 @@
 //  Standalone documents: core references are plain text, not @labels.
 // =====================================================================
 
-#import "common.typ": ink, ash, paper, tint, blood, ember, brass, dust, moon, body-font, display-font, symbol-font, diamond
+#import "common.typ": ink, ash, paper, tint, blood, ember, brass, dust, moon, body-font, display-font, symbol-font, diamond, print-mode, print-paper
 
 #let qr-sheet(title: "", subtitle: "", body) = {
-  set document(title: "The 2d12 System · " + title, author: "SkroxiousDM",
-    keywords: ("2d12", "quick reference", "player", "tabletop RPG"))
-  set page(paper: "a4", fill: paper,
+  // Included in the print edition, the book's own document title and author stay.
+  show: it => if print-mode { it } else {
+    set document(title: "The 2d12 System · " + title, author: "SkroxiousDM",
+      keywords: ("2d12", "quick reference", "player", "tabletop RPG"))
+    it
+  }
+  set page(paper: if print-mode { print-paper } else { "a4" }, fill: paper, header: none,
     margin: (x: 11mm, top: 10mm, bottom: 11mm),
     footer: context {
       set text(font: display-font, size: 6.4pt, fill: dust, tracking: 0.1em)
@@ -64,7 +68,11 @@
       },
       text(font: body-font, size: 8.6pt, fill: moon, style: "italic", subtitle)))
 
-  body
+  // The sheets are laid out for A4. On US Letter in the print edition the page
+  // is 18 mm shorter, so the body is scaled down to keep one sheet to one page.
+  if print-mode and print-paper == "us-letter" {
+    layout(size => scale(92%, reflow: true, block(width: size.width / 0.92, body)))
+  } else { body }
 }
 
 // a boxed callout for the single line players must remember

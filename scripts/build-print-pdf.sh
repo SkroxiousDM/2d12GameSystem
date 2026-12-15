@@ -2,17 +2,17 @@
 # Build the print-friendly core rulebook: greyscale, white paper, duplex
 # margins (wide inside margin), chapters opening on right-hand pages.
 #
-#   scripts/build-print-pdf.sh [us-letter|a4] [output.pdf] [font-path]
+#   scripts/build-print-pdf.sh [a4] [output.pdf] [font-path]
 #
 # Needs Typst 0.15 and ImageMagick (convert or magick). Run from anywhere.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-PAPER="${1:-us-letter}"
-OUT="${2:-pdf/the-2d12-system-v2-core-rulebook-print.pdf}"
+PAPER="${1:-a4}"
+OUT="${2:-pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf}"
 FONT_PATH="${3:-}"
 
-case "$PAPER" in us-letter|a4) ;; *) echo "paper must be us-letter or a4" >&2; exit 2;; esac
+case "$PAPER" in a4) ;; *) echo "paper must be a4" >&2; exit 2;; esac
 
 if command -v magick >/dev/null 2>&1; then IM=(magick); else IM=(convert); fi
 

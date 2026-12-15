@@ -15,6 +15,10 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 - The character sheet's pages moved to `generic-character-sheet-pages.typ` as a function, so the book can embed them in its own palette and fonts. `generic-character-sheet.typ` still builds the standalone sheet. The quick reference sheets are functions in the same way. The standalone sheets render unchanged; the standalone `blank-adversary-cards.typ` sheet stays A4 landscape.
 - The Author's note no longer has a chapter divider page. It opens on an ordinary page under its own heading with no running header.
 - No rules change. Apart from Appendix C and the Author's note, the screen edition's text and layout are unchanged.
+### Fixed — Core Rulebook Table First-Column Overflow (2026-12-15)
+
+- Widened the first columns of three tables in `chapter-5-playbooks.typ` so their text no longer runs into the next column: What a Playbook Gives You (§1.1, 17% to 23%), Rules References Used in Abilities (§1.3, 14% to 22%) and Load (§2.1, 9% to 14%).
+- Started Weal and Woe (§9) on a new page in `chapter-2.9-weal-and-woe.typ`. At the foot of a page, the last Weal row overlapped the row above and the footer. No rule text changed.
 
 ### Added — Core Rulebook Appendix C, Blank Adversary Cards (2026-12-11)
 

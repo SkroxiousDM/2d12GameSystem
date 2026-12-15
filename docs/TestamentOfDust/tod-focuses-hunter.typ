@@ -153,10 +153,10 @@ A vampire took your family, your village, or your life as it was. You'll find it
       limit: [That vampire only.],
     )],
     [2b], [#strong[Nothing Held Back];], [#ability(
-      trigger: [You roll against the named vampire or its servants.],
-      cost: [No additional cost.],
-      benefit: [One relevant tag may add #strong[+1 above the normal +2 cap] (maximum +3).],
-      limit: [One tag per roll. That vampire and its servants only.],
+      trigger: [You burn a tag on a roll against the named vampire or its servants.],
+      cost: [The tag stays burned until you recover it (Core Rules, burning a tag).],
+      benefit: [The burn gives #strong[+2 Power] instead of +1.],
+      limit: [That vampire and its servants only.],
     )],
     [3a], [#strong[Its Servants Die First];], [#ability(
       trigger: [A conflict against the named vampire's servants or retainers begins.],

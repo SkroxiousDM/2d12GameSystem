@@ -4,7 +4,7 @@
 // =====================================================================
 //  PAGE 3 — FRONTIER INSERT
 // =====================================================================
-#title-band([INSERT], [Testament of Dust], text(font: display-font, size: 8pt, fill: dust, tracking: 0.1em)[USE WITH FRONTIER RULES · CH. VII])
+#title-band([INSERT], [Testament of Dust], text(font: display-font, size: 8pt, fill: dust, tracking: 0.1em)[USE WITH FRONTIER RULES · CH. II])
 
 #grid(columns: (1fr, 1fr), column-gutter: 14pt,
   // ---------- left
@@ -21,7 +21,7 @@
     sec([Frontier Playbook])
     set text(size: 7.2pt)
     grid(columns: (1fr, 1fr, 1fr), row-gutter: 6pt, column-gutter: 4pt,
-      ..("Sellsword", "Stalker", "Frontier Doctor", "Broker", "Rider", "Occultist", "Mutant", "Cyborg Hunter", "Warden").map(p => [#cb() #p]))
+      ..("Sellsword", "Stalker", "Frontier Doctor", "Broker", "Rider", "Occultist", "Mutant", "Cyborg Hunter").map(p => [#cb() #p]))
     v(4pt)
     grid(columns: (auto, 1fr), column-gutter: 6pt, align: horizon,
       lbl(fill: ink, size: 6.5pt)[Wealth],
@@ -31,15 +31,11 @@
     grid(columns: (auto, auto, 1fr), column-gutter: 6pt, align: (left + top, left, left + bottom),
       pad(top: 1pt, lbl(fill: ink, size: 6.5pt)[Bled]), tiers(), wline(label: [By], lw: 14pt))
     v(3pt)
-    rows-table((24pt, 1fr), ([Tier], [Effect]), (
-      ([1], [Pale and tired; no roll penalty. Clears after a full night's safe rest with food and water.]),
-      ([2], [Light-headed: −1 on Sōma and Mētis rolls.]),
-      ([3], [Weak: −2 on Sōma and Mētis rolls, and gain _Weary_.]),
-      ([4], [Critical: −4 on Sōma and Mētis rolls. Unrelated harm does not automatically Take you Out.]),
-      ([5], [Severe: −5 on Sōma and Mētis rolls. No Dying or death deadline from this tier alone.]),
-      ([6], [*Drained:* Taken Out and a Scar. If lethal stakes allow, start the core 3-segment Dying clock; not immediate death.]),
-    ), size: 6.8pt, inset: (x: 3pt, y: 3pt))
-    note(size: 6.5pt)[Resist with *Sōma* when blood is taken. Listed penalties replace the normal tier penalty. Pools and Bled recover separately. Once blood loss stops: tier 1 clears after a full safe night with food/water; tiers 2–5 recover 1 tier per full safe day with care, food and water. Tier 6 needs definitive care. *Stabilise:* Medicine, Hard 18; stops the Dying clock, not Bled. *Transfusion* (willing donor and kit): Medicine, Standard 15; −1 Bled tier per Power; donor gains Bled-1. Explicitly bypasses the ordinary 1-tier treatment limit and _treated_ restriction. Suitable transfusion can provide definitive care at tier 6; clear the clock when Bled drops below 6 and its immediate lethal cause ends. No pool refill or Scar removal.]
+    note(size: 6.5pt)[Resist with *Sōma* when blood is taken, unless it's an accepted payment. A donation or a measured feeding is _Bled −1_; a hard feeding is an Attack. Bled hinders Sōma and Mētis activity like any harmful status. At tier 6 follow Core Rules §6.3 and §6.4; no Dying clock unless lethal stakes are established.
+
+    *Recovery* (once blood loss stops): tier 1 clears after a full night's safe rest with food and water. Tiers 2–5: appropriate care and a full day's safe rest remove 1 tier. Tier 6 needs definitive care first (Core Rules §6.7). Restoring pools doesn't remove Bled.
+
+    *Transfusion* (willing donor and kit): definitive care for Bled at tier 6. Lower tiers use ordinary treatment (Core Rules §6.6).]
   },
   // ---------- right
   {
@@ -49,15 +45,13 @@
     grid(columns: (52pt, auto), column-gutter: 6pt, align: horizon,
       text(font: display-font, size: 9pt, fill: blood, weight: 700)[Sun-Sick], tiers())
     v(2pt)
-    note(size: 6.5pt)[In direct sun under the *Day* Truth: +1 tier at the start of each outdoor scene (+2 under _Merciless Sun_). Penalty applies to Sōma and Mētis rolls. Resist with Sōma; a wide hat, dark cloak or partial shade is +1 Sōma Edge for that Resist. No dhampir healing while Sun-Sick. A full scene in shade or darkness removes 2 tiers; night clears it.
-
-    *Normal cap:* tier 5; ordinary gains and stacking cannot raise it further. *Tier 5:* collapse; Taken Out until carried into shade. Collapse alone causes no Scar or Dying.
-
-    *Full-day exposure:* a dhampir at tier 5 left in the sun for a full day advances to tier 6 and remains Taken Out. Record one Sōma Scar under core limits. Start the core 3-segment Dying clock only if established lethal stakes permit.
-
-    *Rescue:* removal from harmful sunlight stabilises sunlight-caused Dying without erasing marked segments, lowering Sun-Sick or restoring ordinary action. When shade/darkness recovery lowers Sun-Sick below 6 and harmful exposure has ended, clear that clock as definitive care. These provisions do not stabilise or clear Dying caused by another injury.
-
-    Recovery does not remove the Scar or restore pools or Disposition. Repeated exposure follows core Scar Recorded rules; renewed Dying before clock clearance resumes recorded segments. Ordinary Sun-Sick gains remain capped at 5. Full procedure: Frontier Rules §7.1; Core Rules §§6.3 and 6.7.]
+    rows-table((1fr, 40pt, 40pt), ([Direct sun, Day Truth], [Dhampir], [Vampire]), (
+      ([Direct sun, at the start of each scene], [+1], [+2]),
+      ([_Merciless Sun_], [+2], [+3]),
+      ([Heavy overcast, per scene], [+0], [+1]),
+      ([_Sunlit_ room or _False Dawn_, per exchange], [+1], [+1]),
+    ), size: 6.7pt, inset: (x: 3pt, y: 2.8pt))
+    note(size: 6.5pt)[Resist with *Sōma*; a wide hat, dark cloak or partial shade is +1 Sōma Edge. At tier 1 or higher, abilities that heal the afflicted don't work. A full scene in shade or darkness removes 2 tiers; night clears it. At tier 6 follow Core Rules §6.3 and §6.4; removal from the sun stops further harm. A vampire at tier 4+ also gains _burning −1_ each scene in the sun, and a full day of direct sun at tier 5+ is a killing method. Frontier Rules §7.1.]
     v(3pt)
     grid(columns: (52pt, auto), column-gutter: 6pt, align: horizon,
       text(font: display-font, size: 9pt, fill: blood, weight: 700)[Thirst], tiers(from: 0))
@@ -77,21 +71,21 @@
     sec([Killing Methods & Gear], sub: [load in brackets])
     set text(size: 6.8pt)
     grid(columns: (1fr, 1fr), row-gutter: 6pt, column-gutter: 6pt,
-      [#cb() Wooden stake (0) · _staked_], [#cb() Silver-edged blade (1) · _silvered_],
-      [#cb() Steel neck guard (1) · bites: Bled −1 tier], [#cb() Crossbow & wooden bolts (1)],
-      [#cb() Revolver or rifle (1) · +1 Attack], [#cb() Laser rifle (2) · depl. 1 in d12],
-      [#cb() Long cloak & wide hat (1)], [#cb() Signal mirrors (1) · _Sunlit_],
-      [#cb() Horse or mule (0) · _sure-footed_], [#cb() Cyborg horse (0) · _tireless_],
-      [#cb() Transfusion kit (1) · +1 vs. Bled], [#cb() Charms (1) · believers only])
+      [#cb() Wooden stake (0) · _stake_], [#cb() Silver-edged blade (1) · _silvered_],
+      [#cb() Charms (1) · believers only], [#cb() Steel neck guard (1) · _Armour 1_ vs. bites],
+      [#cb() Crossbow & wooden bolts (1) · _bolts are stakes_], [#cb() Laser rifle (2) · depl. 1 in d12],
+      [#cb() Long cloak & wide hat (1) · vs. Sun-Sick], [#cb() Signal mirrors (1) · _Sunlit_],
+      [#cb() True-light lamp (1) · _False Dawn_], [#cb() Transfusion kit (1) · transfusion],
+      [#cb() Cyborg horse (0) · _tireless_], [])
 
-    sec([Restricted Staking Equivalence], sub: [Frontier §8.1])
-    note(size: 6.5pt)[_Staked_ remains untiered: no actions or recovery while the stake remains. Solely for sustained fire, count the vampire as broken at physical status tier 5. For a subsequent killing-strike roll, reduce Difficulty by 15 or by 3 per tier of a higher actual negative status, never both; eligible killing-strike ability reductions still apply. No equivalence for staking rolls, other tests, status penalties, Blood Debt, recovery eligibility or ability triggers. Staking gives no automatic killing strike, Scar, Dying or destruction. Extra stakes add no benefit. Removing the stake ends the condition and both equivalences; actual statuses remain.]
+    sec([Destroying a Vampire], sub: [Frontier §5.2, §8.1])
+    note(size: 6.5pt)[*Staking:* a Maneuver for 3 Power creates _staked_; it can't act or recover while the stake remains. A stake is not a killing method. *Killing methods:* beheading, fire against a vampire at physical tier 6, a full day of direct sun. *Finishing* (Core Rules §10.12): the winning side needs lethal stakes, announced before the roll, and a killing method. One roll against *Standard 15 + Guard*. On a failure the vampire survives; no repeat without changed circumstances. *Hard to Kill:* at physical tier 6 a vampire is Taken Out, not dead, and its Blood Debt ticks.]
   })
 
 #grid(columns: (1fr, 1fr), column-gutter: 14pt,
   {
     sec([Day & Night], sub: [every scene has a time Truth])
-    note(size: 6.5pt)[*Day:* direct sun gives vampires and dhampirs _Sun-Sick_; vampires keep indoors but aren't helpless. *Dusk:* GM +2 Woe; vampires come out. *Night:* vampires and dhampirs ignore darkness; +1 Woe per scene with a vampire present. *Dawn:* a vampire in direct light at the scene's end gains _Sun-Sick_ 2. *Hard to Kill:* physical statuses normally stop at tier 5; specific exceptions apply. Sun-Sick 5 causes collapse, not ordinary broken activity. A vampire at Sun-Sick 5 left in direct sun for a full day reaches tier 6 and is destroyed by an automatic killing strike, with no roll or Dying clock (§7.1).]
+    note(size: 6.5pt)[*Day:* direct sun gives vampires and dhampirs _Sun-Sick_; vampires keep indoors but aren't helpless. *Dusk:* one scene; vampires come out. *Night:* vampires and dhampirs ignore darkness Truths; the GM can use vampire Woe spends. *Dawn:* one scene; any vampire still in direct light at its end gains _Sun-Sick_ 2. *Dawn clock:* 6 or 8 segments, a core progress clock; when it fills, the scene becomes Dawn (Frontier Rules §4).]
   },
   {
     sec([Bounties & Contracts])

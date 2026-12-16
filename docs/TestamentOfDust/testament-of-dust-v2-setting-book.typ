@@ -152,7 +152,7 @@ The source documents used the working names on the left. This book uses the hous
 #figure(table(columns: (24%, 22%, 54%),
   table.header([Working name], [House name], [What it is]),
   [Threat], [*Woe*], [The GM's pool: complications, escalation, vampire Woe spends],
-  [Momentum], [*Fortune*], [The party's shared pool of surplus Power],
+  [Momentum], [*Weal*], [The party's shared pool of surplus Power],
   [Fate / Fate Points], [*Tychē* / *Tychē Points*], [Each PC's narrative currency: invoke tags, accept compels; set by Refresh],
   [Vitality], [*Sōma*], [Pool: strength, endurance, toughness. Resists wounds, poison, exhaustion, cold],
   [Alacrity], [*Mētis*], [Pool: speed, precision, stealth, reflexes. Resists traps, falls, being caught],

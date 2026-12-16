@@ -2,72 +2,116 @@
 == 9. Household Focuses
 === 18. Once Served a Household
 #quote(block: true)[
-You were a household servant, a steward, a chosen companion, or a vampire\'s ward. You got out. The house hasn\'t forgotten.
+You were a household servant, a steward, a chosen companion, or a vampire's ward. You got out. The house hasn't forgotten.
 ]
 
-- #strong[Power tags:] #emph[knows household etiquette];, #emph[they still think I\'m theirs]
-- #strong[Weakness tag:] #emph[the house still has a claim on me]
-- #strong[PC link:] \"\[PC\] helped me escape the estate, and I never repaid them.\"
+- #strong[PC link:] "\[PC\] helped me escape the estate, and I never repaid them."
+- #strong[Tags:]
+
+#h(20pt)#emph[I Know Household Etiquette]
+
+#pad(left: 40pt)[Power: Pass among servants, serve a table, or read a household's ranks. \
+    Compel: You obey a vampire's command out of habit.]
+
+#h(20pt)#emph[The House Still Has a Claim on Me]
+
+#pad(left: 40pt)[Power: Be taken for one of the house's own. \
+    Compel: The house calls you back, or its claim comes due.]
 
 #figure(
   [#table(
-    columns: (8%, 13%, 79%),
+    columns: (7%, 18%, 75%),
     align: (auto,auto,auto,),
     table.header([Tier], [Ability], [Effect],),
     table.hline(),
-    [1], [#strong[Inside Knowledge];], [Once per scene in any estate of your former house, ask a free Discover. Once per session, ask a free Discover about any vampire\'s habits.],
-    [2a], [#strong[Pass as a Servant];], [In vampire estates, servants and guardian machines ignore you unless you act against them, or a vampire looks at you directly.],
-    [2b], [#strong[Old Loyalties];], [Once per session, a former fellow servant helps you: a secret passage, a warning, a key, or a hiding place. This cannot contradict resolved events or retroactively recalculate Superiority after setup.],
-    [3a], [#strong[The Master\'s Secrets];], [You know one weakness of your former master. Upgrading it into a killing method costs #strong[1 Power];.],
-    [3b], [#strong[★ Turncoat\'s Key];], [Once per session, open any door or switch off any defence in an estate of your former house, without a roll. This grants no additional scripted turn and does not undo a resolved action or settled outcome.],
+    [1], [#strong[Inside Knowledge];], [#ability(
+      trigger: [You are in an estate of your former house.],
+      cost: [No additional cost.],
+      benefit: [Ask a free Discover. Once per session, ask a free Discover about any vampire's habits.],
+      limit: [Once per scene in an estate.],
+    )],
+    [2a], [#strong[Pass as a Servant];], [#ability(
+      trigger: [You are in a vampire estate.],
+      cost: [No additional cost.],
+      benefit: [Servants and guardian machines ignore you.],
+      limit: [Until you act against them, or a vampire looks at you directly.],
+    )],
+    [2b], [#strong[Old Loyalties];], [#ability(
+      trigger: [You call on a former fellow servant.],
+      cost: [No additional cost.],
+      benefit: [They help: a secret passage, a warning, a key, or a hiding place.],
+      limit: [Once per session. It can't contradict resolved events or recalculate Superiority after setup.],
+    )],
+    [3a], [#strong[The Master's Secrets];], [#ability(
+      trigger: [You name your former master.],
+      cost: [No additional cost.],
+      benefit: [You know one of its weakness tags. Upgrading it into a killing method (Frontier Rules §8.1) costs #strong[1 Power];.],
+      limit: [That vampire only.],
+    )],
+    [3b], [#strong[★ Turncoat's Key];], [#ability(
+      trigger: [You are in an estate of your former house.],
+      cost: [No additional cost.],
+      benefit: [Open any door or switch off any defence, without a roll.],
+      limit: [Once per session. It grants no additional scripted turn and doesn't undo a resolved action or settled outcome.],
+    )],
   )]
   , kind: table
   )
 
-=== 19. Reads the Ruins of History
-#quote(block: true)[
-You study the old world, the rise of the Kept, and the founders whose names are still on the doors. Most of it is lost. Some of it isn\'t.
-]
-
-- #strong[Power tags:] #emph[reads the old script];, #emph[knows the old wars]
-- #strong[Weakness tag:] #emph[lost in the past]
-- #strong[PC link:] \"\[PC\] found the book that started my obsession.\"
-
-#figure(
-  [#table(
-    columns: (8%, 14%, 78%),
-    align: (auto,auto,auto,),
-    table.header([Tier], [Ability], [Effect],),
-    table.hline(),
-    [1], [#strong[Archive Mind];], [Once per scene, ask a free Discover with Old Lore about a place, a vampire house, or an ancient device.],
-    [2a], [#strong[Decipher];], [Science rolls to use or read old-world machines are #strong[one step easier] when you can study the controls.],
-    [2b], [#strong[Genealogist];], [When you learn a vampire\'s name, you also learn its house, its rivals, and one weakness tag. This information may support applicable Superiority at setup; it does not automatically qualify for every category or recalculate it mid-conflict.],
-    [3a], [#strong[History Repeats];], [Once per session, create a #strong[Site Truth] from history: a forgotten passage, a buried weapon, an old treaty a vampire must honour. This cannot contradict resolved events, reverse a settled outcome or retroactively recalculate Superiority.],
-    [3b], [#strong[★ The Ancestor\'s Notes];], [Once per session, with GM approval, reveal an ancient secret as a #strong[Region or Campaign Truth];: a weakness shared by a whole bloodline, a hidden estate, the reason a vampire won\'t die. This does not itself destroy a creature or replace an expressly required finishing procedure.],
-  )]
-  , kind: table
-  )
-
-=== 20. Loves What It Should Hate
+=== 19. Loves What It Should Hate
 #quote(block: true)[
 A vampire, a dhampir, a retainer, a monster. You love them anyway, and both worlds will make you pay for it.
 ]
 
-- #strong[Power tags:] #emph[love makes me brave];, #emph[they listen to me]
-- #strong[Weakness tag:] #emph[torn between two worlds]
-- #strong[PC link:] \"\[PC\] is the only one who knows about us.\"
+- #strong[PC link:] "\[PC\] is the only one who knows about us."
+- #strong[Tags:]
+
+#h(20pt)#emph[Love Makes Me Brave]
+
+#pad(left: 40pt)[Power: Find courage when protecting your beloved, or when speaking across the divide. \
+    Compel: You take risks for them, or put them first.]
+
+#h(20pt)#emph[Torn Between Two Worlds]
+
+#pad(left: 40pt)[Power: Be heard by creatures of the night. \
+    Compel: Neither world fully trusts you.]
 
 #figure(
   [#table(
-    columns: (7.92%, 12.87%, 79.21%),
+    columns: (7%, 18%, 75%),
     align: (auto,auto,auto,),
     table.header([Tier], [Ability], [Effect],),
     table.hline(),
-    [1], [#strong[Beloved];], [Create your beloved with the GM: a creature of the night with 2 power tags and 1 weakness. They won\'t harm you directly. Once per session, they give you information or help. These benefits do not grant a separate Disposition track, injury trade or additional scripted turn.],
-    [2a], [#strong[Speak for Them];], [In Argument and Negotiation conflicts with creatures of the night, your side\'s starting Disposition is #strong[+2];. Changing conflict type within the same unresolved struggle does not refresh Disposition or reapply setup bonuses.],
-    [2b], [#strong[For Their Sake];], [When your beloved is threatened, gain a free bonus die on your next roll to protect them, subject to the normal bonus-dice cap. This grants no additional action.],
-    [3a], [#strong[Bridge Between Worlds];], [Once per session, broker a truce between humans and creatures of the night for one night. Neither side attacks unless the other breaks it.],
-    [3b], [#strong[★ Love Over Death];], [Once per session, you or your beloved take an imposed consequence meant for the other, and #strong[ignore it entirely];. Declare this before that consequence is applied; it cannot undo resolved effects. It cannot redirect or cancel shared Disposition loss, injury-trade payments, running-dry statuses, agreed concession costs or other accepted payments. The GM gains 2 Woe.],
+    [1], [#strong[Beloved];], [#ability(
+      trigger: [You take this ability.],
+      cost: [No additional cost.],
+      benefit: [Create your beloved with the GM: a creature of the night with 2 power tags and 1 weakness. They won't harm you directly. Once per session, they give you information or help.],
+      limit: [They have no separate Disposition track, injury trade or additional scripted turn.],
+    )],
+    [2a], [#strong[Speak for Them];], [#ability(
+      trigger: [An Argument or Negotiation conflict with creatures of the night begins.],
+      cost: [No additional cost.],
+      benefit: [Your side's starting Disposition is #strong[+2];.],
+      limit: [A setup modifier. Changing conflict type within the same struggle doesn't reapply it.],
+    )],
+    [2b], [#strong[For Their Sake];], [#ability(
+      trigger: [Your beloved is threatened, and you roll to protect them.],
+      cost: [No additional cost.],
+      benefit: [Gain a free bonus die on your next roll.],
+      limit: [The die counts toward the +2 cap. It grants no additional action.],
+    )],
+    [3a], [#strong[Bridge Between Worlds];], [#ability(
+      trigger: [Humans and creatures of the night face a standoff.],
+      cost: [#strong[2 Power];.],
+      benefit: [Create the Truth #emph["Truce for the Night"]: neither side attacks unless the other breaks it.],
+      limit: [Once per session. It lasts one night.],
+    )],
+    [3b], [#strong[★ Love Over Death];], [#ability(
+      trigger: [You or your beloved would take an imposed consequence meant for the other. Declare this before it is applied.],
+      cost: [The GM gains 2 Woe.],
+      benefit: [Take the consequence in their place, and #strong[ignore it entirely];.],
+      limit: [Once per session. It can't undo resolved effects. It can't redirect or cancel shared Disposition loss, injury-trade payments, running-dry statuses, agreed concession costs or other accepted payments.],
+    )],
   )]
   , kind: table
   )

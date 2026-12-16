@@ -6,6 +6,23 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Testament of Dust: setting book aligned with the core rulebook (2026-12-15)
+
+- Whole setting book (`docs/TestamentOfDust/`): rewritten to state only what the setting adds, using core tools wherever they cover the case, with Acheron as the benchmark for minimal setting rules. The skill renames (Ride, Old Lore, Science, Frontier, Occult) and Ill Omens are kept.
+- Frontier Rules (`tod-setting-rules.typ`, `tod-setting-rules-8.typ`): vampires are core adversaries with a small Vampire Kind package: starting Disposition bonus +0, +2, +4, +6 and introduction Woe 1, 3, 5, 8 for Minor, Established, Great and Paramount. Destroying a vampire is a core finishing procedure (Core Rules §10.12): lethal stakes announced beforehand, a killing method, and one roll against Standard 15 + the vampire's Guard. A failed roll leaves the vampire alive and can't be repeated without changed circumstances. *Staked* is a Truth created with a Maneuver for 3 Power and is not a killing method.
+- The Bled and Sun-Sick (§6, §7): use core treatment, Scar and Dying rules (Core Rules §6.3 to §6.7). Bled keeps its faster recovery intervals as a setting exception. A transfusion is definitive care for life-threatening tier-6 Bled. Leaving a vampire at Sun-Sick 5 or higher in direct sun for a full day is a killing method, not automatic destruction. A refused Blood Crisis starts no Dying clock without lethal stakes.
+- Scene Truths (§13) and cyphers (§9.1): numeric Truth effects become Situational Conditions at rating 2, except *false dawn* at 1. The Mist grenade and Sound blaster rise from Tier 3 to Tier 4 so they can pay for their effects. The Order Sidearm is trimmed to two tags.
+- Woe spends (§14): reduced to Presence, Summon the Household, Uncanny Speed and Blood Reserve. The automatic dusk and night Woe gains are deleted.
+- Descriptors: 20 cut to 8 (two per pool), each in the core format with two double-sided tags, an Identity line and a Hook. Hidden Truths removed.
+- Playbooks: the six Frontier playbooks are reskins of the generic ones. Each entry lists the generic abilities it uses and writes out only the setting abilities that replace one. Mutant and Cyborg Hunter keep all their abilities, in the core four-field format. Warden is cut, so eight playbooks remain. The Frontier Doctor keeps three setting abilities as an approved exception.
+- Focuses: 20 cut to 16, in the core format with a PC link, two double-sided tags and four-field abilities. *Hunts the Beasts of the Frontier*, *Heals the Bled*, *Rides a Cyborg Horse* and *Reads the Ruins of History* are cut as duplicates of generic Focuses or playbook abilities. The Focus Rules table and the tag-cap citation now match Generic Focuses §1.1 and §1.3.
+- Quick Reference and introduction: the appendix is rewritten for the new rules (Day and Night, the Sun-Sick table, Destroying a Vampire, Frontier Skills, the four vampire Woe spends). The contents table now says 8 Descriptors, 16 Focuses and eight playbooks, and status notation is signed (*wounded −2*).
+- Adversaries (`tod-adversaries.typ`) and Frontier Rules design notes: the vampire construction table now takes Grit, Guard, ratings and Special limits from the core Rank table, with the starting Disposition bonus added on top of Grit. The Hard to Kill, Blood Debt and Woe spend text points to the current Frontier Rules sections.
+- New shared `ability` helper in `tod-common.typ` for the four-field abilities. `tod-playbooks-warden.typ` is deleted.
+- Marked for playtest: finishing Difficulty (Standard 15 + Guard, was Hard 18 to Divine 30), Condition ratings of 2, Bled recovery intervals, reduced Woe spends, the Frontier Doctor's three setting abilities, *Living Weapon* and *More Machine Than Man*, and the vampire tag counts (3/1, 4/1, 5/2, 5/2).
+- Not changed: the character sheet page (`tod-character-sheet-page.typ`) and `2d12-character-sheet-v2.typ`; the character sheet page still names Warden and carries the old Sun-Sick, staking and Bled text. Not built or rendered; CI rebuilds the PDF on `main`.
+- Design note: `docs/design/tod-frontier-rules-alignment-design-note.md`. Issue: #88.
+
 ### Removed — US Letter paper size from the print edition and character sheet (2026-12-15)
 
 - The print edition is A4 only. Removed the US Letter build from `scripts/build-print-pdf.sh` (the paper argument now accepts only `a4` and defaults to it) and `build-core-print.yml`, and the Letter-only 92% scaling of the quick reference sheets in `qr-sheet-style.typ`. `print-paper` in `common.typ` is always `a4`.

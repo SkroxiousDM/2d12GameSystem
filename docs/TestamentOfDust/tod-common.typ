@@ -94,6 +94,15 @@
 // ---------------------------------------------------------------- helpers
 #let horizontalrule = v(0.6em) + ornament-rule(width: 40%) + v(0.6em)
 
+// four-field special ability: Trigger, Cost, Benefit, Limit (Generic Playbooks §1.2)
+#let ability(trigger: [], cost: [], benefit: [], limit: []) = {
+  let field(label, body) = block(spacing: 0.4em, [#strong[#label:] #body])
+  field("Trigger", trigger)
+  field("Cost", cost)
+  field("Benefit", benefit)
+  field("Limit", limit)
+}
+
 #let sidebar(title, body) = block(width: 100%, breakable: true, inset: 10pt, radius: 1pt,
   fill: ink, stroke: 0.8pt + brass, spacing: 1.2em, {
     set text(fill: moon, size: 9.6pt)

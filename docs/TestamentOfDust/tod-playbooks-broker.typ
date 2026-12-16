@@ -18,28 +18,58 @@ Contracts, rumours, debts, and deals. You find the work, set the price, and make
   , kind: table
   )
 
-#strong[Playbook tags (choose 2):] #emph[silver tongue] · #emph[knows every saloon on the Frontier] · #emph[reads a bluff] · #emph[owed many favours] · #emph[dressed like money] · #emph[speaks the households\' tongue]
+#strong[Playbook tags (choose 2 of 6):]
+
+#emph[Silver Tongue]
+
+#pad(left: 20pt)[Power: Charm a mark, smooth a quarrel or talk past a guard. \
+    Compel: Your words promise more than you can deliver.]
+
+#emph[I Know Every Saloon on the Frontier]
+
+#pad(left: 20pt)[Power: Find the right table, the right rumour or the person who owes a favour. \
+    Compel: An old debt or grudge turns up in the room.]
+
+#emph[I Read a Bluff]
+
+#pad(left: 20pt)[Power: Spot a lie, a tell or a hidden hand. \
+    Compel: You call a bluff that was honest.]
+
+#emph[Owed Many Favours]
+
+#pad(left: 20pt)[Power: Call in a debt, borrow a horse or get a door opened. \
+    Compel: Someone calls one in on you.]
+
+#emph[Dressed Like Money]
+
+#pad(left: 20pt)[Power: Be taken for a person of means, or be let in on appearance. \
+    Compel: Appearances draw thieves, or raise the price.]
+
+#emph[I Speak the Households' Tongue]
+
+#pad(left: 20pt)[Power: Understand a vampire household's etiquette and formal speech. \
+    Compel: The households treat you as one of theirs, and the Frontier notices.]
 ]
 
 === 4.1 Special Abilities
+Use the Interlocutor's special abilities (Generic Playbooks §6.1): Silver Tongue, Read the Room, Network, Smooth Recovery, Many Faces, ★ Inspire, ★ Crowd Work and the ◆ Word Is Law capstone. #strong[Contract Lawyer] replaces Command. Veteran abilities, ★ costs and the ability limits in Generic Playbooks §1.2 apply as normal.
+
 #figure(
   [#table(
     columns: (5%, 20%, 75%),
     align: (auto,auto,auto,),
     table.header([\#], [Ability], [Effect],),
     table.hline(),
-    [1], [#strong[Silver Tongue];], [When you Create a social story tag with Persuade or Deceive (#emph[the mayor will hear us out];), it costs #strong[1 Power] instead of 2. During a conflict, the tag establishes leverage or a supporting attitude; it cannot grant the disputed objective, reverse a resolved outcome or bypass the action interaction.],
-    [2], [#strong[Contract Lawyer];], [When you successfully negotiate a contract (Frontier Rules §10.2), raise the fee #strong[one free step];. Apply this once to the completed negotiation: after the single-roll result, or after winning a Negotiation conflict, not after each successful volley. A client who breaks a deal with you gains the weakness tag #emph[broke their word to \[name\]];.],
-    [3], [#strong[Ear to the Ground];], [When you arrive in a settlement, ask one free #strong[Discover] about local rumours. When you confirm a rumour (Module C.4), add #strong[+2] to the d12.],
-    [4], [#strong[Smooth It Over];], [On a successful Persuade, spend 1 Power to remove #emph[Frightened Villagers] or #emph[Feared and Despised] for the party for the scene.],
-    [5], [#strong[Read the Room];], [Once per scene, ask a free Discover about what one person present wants most.],
-    [6], [#strong[Courtly Manners];], [You know household etiquette. In a Duel of Wills, you may use #strong[Persuade] to Defend. Compelling a vampire\'s pride (Frontier Rules §5.3) costs you nothing once per scene.],
-    [7], [#strong[★ Contacts Everywhere];], [Once per session, declare a useful contact in this town. Pay Momentum by plausibility: 0 (obvious), 1 (reasonable), 2 (a stretch), 3 (wild). They exist and owe you one favour. This cannot contradict resolved events or retroactively recalculate Superiority after setup.],
-    [8], [#strong[★ Hired Guns];], [Once per mission, spend a wealth tag (#emph[a fat purse] or better) to hire a minion group with 2 power tags and 1 weakness. It acts as one group and fights for you for the mission. It is one participant in your side\'s three-action script, continuous rotation and area-effect Disposition bonuses, with no personal Disposition track. Hiring it grants no extra scripted action or retroactive setup Help; its removal does not directly subtract shared Disposition.],
-    [◆], [#strong[The Word on the Frontier];], [Your word is a #strong[Region Truth] (#emph[\"\[name\]\'s deal is law here\"];). Once per session, before the next roll in an unresolved Negotiation or Argument conflict, end it in your favour; the compromise is at most Minor. This is an explicit exception to ordinary victory and compromise. It cannot be used after the deciding roll to reverse a settled defeat.],
+    [6], [#strong[Contract Lawyer];], [#ability(
+      trigger: [You complete a negotiation over a contract fee (Frontier Rules §10.1).],
+      cost: [No additional cost.],
+      benefit: [Raise the fee one step on the wealth ladder (Frontier Rules §8.2).],
+      limit: [Once per completed negotiation. A client who breaks the deal gains the weakness tag #emph[broke their word to \[name\]].],
+    )],
   )]
   , kind: table
   )
+
 #pagebreak()
 === 4.2 Starting Equipment
 #strong[Signature item (choose 1)]
@@ -74,11 +104,11 @@ Contracts, rumours, debts, and deals. You find the work, set the price, and make
   , kind: table
   )
 
-#strong[Always carried (0):] pocket watch, calling cards, a vampire\'s old signet ring you shouldn\'t have.
+#strong[Always carried (0):] pocket watch, calling cards, a vampire's old signet ring you shouldn't have.
 
 === 4.3 BIG Examples
-- #strong[Belief:] \"Everything on the Frontier has a price, even mercy.\" / \"A Hunter without a broker is a corpse that works for free.\"
-- #strong[Goal:] \"Get the village to pay double before we ride out.\" / \"Find out who really posted this bounty.\"
-- #strong[Instinct:] \"Always get half up front.\" / \"Never sit with my back to the saloon doors.\"
+- #strong[Belief:] "Everything on the Frontier has a price, even mercy." / "A Hunter without a broker is a corpse that works for free."
+- #strong[Goal:] "Get the village to pay double before we ride out." / "Find out who really posted this bounty."
+- #strong[Instinct:] "Always get half up front." / "Never sit with my back to the saloon doors."
 
-#strong[Relationships:] Ally --- a mayor who trusts you, a saloon owner who passes on rumours, a Hunter you\'ve represented for years. Rival --- a rival broker in the city, a vampire\'s agent who outbids you, a client you cheated.
+#strong[Relationships:] Ally --- a mayor who trusts you, a saloon owner who passes on rumours, a Hunter you've represented for years. Rival --- a rival broker in the city, a vampire's agent who outbids you, a client you cheated.

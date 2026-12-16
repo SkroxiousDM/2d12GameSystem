@@ -3,34 +3,34 @@
 == 16. Frontier Adversaries
 Use the core Adversaries chapter for Rank, Role, ordinary Human/Beast/Guardian packages, encounter preparation, shared Disposition, scripting, rotation, Boss Phases and the common Special procedures. This section supplies the Frontier-specific construction exceptions and entries relocated from core. It adds no new action, phase permission, discount or Special slot.
 
-References to #emph[Core Adversaries] point to that chapter in The 2d12 System, not to a section of Frontier Rules. Last Stand and Fail-safe retain their separate core procedures (§§7.1--7.2); a deferred setting Special uses Core Adversaries §7.3 only when its entry explicitly says so.
+References to #emph[Core Adversaries] point to that chapter in The 2d12 System, not to a section of Frontier Rules. Last Stand and Fail-safe retain their separate core procedures (Core Adversaries §§7.1--7.2); a setting Special uses the deferred-injury procedure in Core Adversaries §7.3 only when its entry explicitly says so.
 
 === 16.1 Vampire Construction Exceptions
-Use the following values when constructing an ordinary vampire adversary with the core card. Ratings, Guard, Shrugs, Roles and Special limits still follow core Rank. These allowances relocate the vampire exceptions; they are not additional bonuses to apply on top of the card.
+Build a vampire as a core adversary. Grit, Guard, Shrugs, ratings, Roles and Special limits come from the core Rank table. The values below are the Vampire Kind's additions and exceptions; they are not extra bonuses to apply on top of the card.
 
 #figure(table(columns: (25%, 25%, 25%, 25%),
-  table.header([Rank], [Grit = Threat], [Power / weakness tags], [Introduction Woe]),
-  [Minor], [3], [3 / 1], [1],
-  [Established], [5], [4 / 1], [3],
-  [Great], [8], [5 / 2], [5],
-  [Paramount], [12], [5 / 2], [8],
+  table.header([Rank], [Power / weakness tags], [Starting Disposition bonus], [Introduction Woe]),
+  [Minor], [3 / 1], [+0], [1],
+  [Established], [4 / 1], [+2], [3],
+  [Great], [5 / 2], [+4], [5],
+  [Paramount], [5 / 2], [+6], [8],
 ))
 
-Vampire Grit already includes the Threat Rank Disposition bonus (+0 / +2 / +4 / +6) in Frontier Rules §5.1. Do not add it again. Grit contributes to the side's shared starting Disposition; it is not a personal track. Introduction Woe is paid once, the first time the vampire appears in the campaign, not again for each encounter or new source fragment.
+The starting Disposition bonus (Frontier Rules §5.1) is added to the vampire's side's starting shared Disposition on top of Grit. Grit contributes to the side's shared starting Disposition; it is not a personal track. Introduction Woe is paid once, the first time the vampire appears in the campaign, not again for each encounter or new source fragment.
 
-The construction table makes the inherited Rank-based tag allowances explicit; it does not add tags beyond them. Frontier Rules §5.3 supplies tag examples and the Pride procedure. Apply that procedure, Blood Debt (§5.4), killing methods (§8.1) and Sunlight Syndrome (§7.1) only in their stated scopes.
+Frontier Rules §5.3 supplies tag examples. Apply Blood Debt (§5.4), killing methods (§8.1) and Sunlight Syndrome (§7.1) only in their stated scopes.
 
 === 16.2 Vampire Kind Package
-- #strong[Hard to Kill.] Physical statuses normally stop at tier 5, which normally means broken (−2 on physical rolls). Apply the eligible killing-method exceptions in Frontier Rules §5.2. Sun-Sick uses its own collapse and full-day destruction rules (§7.1).
-- #strong[Blood Debt.] −1 to all ratings at 4 segments, −2 at 5. Being broken ticks the clock. Staked's restricted equivalence for sustained fire and subsequent killing-strike Difficulty does not count as becoming broken for Blood Debt or other ability triggers (§8.1).
-- #strong[Pride, Sun-Sick and killing methods] all apply.
-- #strong[Killing strike.] Defeating a vampire side does not automatically wound or destroy its members. Within the established lethal stakes, name the target and follow Frontier Rules §5.2 for eligible methods, timing and resolution.
+- #strong[Hard to Kill.] Wounds don't destroy a vampire. Its physical statuses follow Core Rules §6.3 and §6.4, and Frontier Rules §5.2 covers its recovery and how it is destroyed. Sun-Sick follows §7.1.
+- #strong[Blood Debt.] −1 on all its rolls at 4 segments, −2 at 5 (Frontier Rules §5.4). Each time it reaches tier 6 in a physical status, tick the clock (§5.2).
+- #strong[Sun-Sick and killing methods] apply as written in Frontier Rules §7.1 and §8.1.
+- #strong[Destroying a vampire.] Defeating a vampire side does not automatically wound or destroy its members. Within the established lethal stakes, name the target and follow the finishing procedure in Frontier Rules §5.2.
 - #strong[Introduction Woe,] paid once, the first time it appears in the campaign: Minor 1, Established 3, Great 5, Paramount 8.
-- #strong[Woe Spends] (Presence, Uncanny Speed, Summon the Household) are open to every vampire and do not count against Specials.
+- #strong[Woe spends] (Presence, Summon the Household, Uncanny Speed, Blood Reserve; Frontier Rules §14) are open to every vampire and do not count against Specials.
 
 #figure(table(columns: (22%, 8%, 70%),
   table.header([Special], [Woe], [Effect]),
-  [Feed], [1], [After it wins a versus Attack in melee against a PC, record one deferred Bled-2 application against that PC (Core Adversaries §7.3). Outside conflicts, Bled-2 on the hit. It recovers 1 tier of physical status when used, not at deferred settlement.],
+  [Feed], [1], [After it wins a versus Attack in melee against a PC, record one deferred #emph[bled −2] application against that PC (Core Adversaries §7.3). Outside conflicts, #emph[bled −2] on the hit. It recovers 1 tier of physical status when used, not at deferred settlement.],
   [Unnatural Strength], [1], [+1 Power on a successful Attack. Outside conflicts, +2 tiers.],
   [Terrible Patience], [1], [Ignore one status or Blood Debt penalty for one roll.],
   [Fade], [2], [Create the Truth Deep Shadows. It may be gone when the light returns.],

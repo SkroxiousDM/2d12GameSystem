@@ -2,7 +2,7 @@
 // =====================================================================
 //  CHAPTER — FRONTIER PLAYBOOKS
 // =====================================================================
-#chapter("Frontier Playbooks", [Nine ways to earn a living hunting the things that hunt humanity. Six reskin the generic playbooks; the Mutant, the Cyborg Hunter and the Warden are new to the Frontier.], epigraph: [Sellsword · Stalker · Frontier Doctor · Broker · Rider · Occultist · Mutant · Cyborg Hunter · Warden])
+#chapter("Frontier Playbooks", [Eight ways to earn a living hunting the things that hunt humanity. Six reskin the generic playbooks; the Mutant and the Cyborg Hunter are new to the Frontier.], epigraph: [Sellsword · Stalker · Frontier Doctor · Broker · Rider · Occultist · Mutant · Cyborg Hunter])
 
 == Playbook Overview
 #figure(
@@ -19,14 +19,13 @@
     [6], [Occultist], [Adept], [Occult or Science], [7 / 8 / 9 / 12], [Psychic, curse-witch, old-world scavenger],
     [7], [Mutant], [New], [Athletics or Stealth], [11 / 11 / 6 / 8], [Monster-blooded fighter and infiltrator],
     [8], [Cyborg Hunter], [New], [Shoot or Fight], [12 / 9 / 9 / 6], [Rebuilt killer with implants],
-    [9], [Warden], [New], [Craft], [10 / 9 / 9 / 8], [Village defender, trap-maker, siege leader],
   )]
   , kind: table
   )
 
-#strong[Frontier playbooks replace the generic versions.] In Testament of Dust, use Sellsword instead of Bellator, Stalker instead of Furcifer, Frontier Doctor instead of Savant, Broker instead of Interlocutor, Rider instead of Explorator, and Occultist instead of Adept. These six Frontier playbooks replace their corresponding generic versions; the generic versions are not additional character options in this setting. Mutant, Cyborg Hunter and Warden are additional Frontier playbooks.
+#strong[Frontier playbooks replace the generic versions.] In Testament of Dust, use Sellsword instead of Bellator, Stalker instead of Furcifer, Frontier Doctor instead of Savant, Broker instead of Interlocutor, Rider instead of Explorator, and Occultist instead of Adept. The generic versions are not additional character options in this setting. Mutant and Cyborg Hunter are additional Frontier playbooks.
 
-References to generic playbooks explain the underlying system or identify a reskin's source; they do not grant access to the replaced generic ability lists.
+#strong[Reskins use the generic abilities.] Each reskin's entry names the special abilities it takes from its generic playbook (Generic Playbooks §3 to §8) and lists the setting abilities that replace a generic one. Everything else, including ★ costs, veteran abilities and the ability limits in Generic Playbooks §1.2, works as in core. Mutant and Cyborg Hunter write out all their abilities.
 
 #strong[Dhampirs] are not a playbook. Any playbook can take the Focus #emph[Carries Her Mother\'s Blood] (#emph[Frontier Focuses];).
 
@@ -48,34 +47,12 @@ References to generic playbooks explain the underlying system or identify a resk
 #include "tod-playbooks-mutant.typ"
 #pagebreak(weak: true)
 #include "tod-playbooks-cyborg-hunter.typ"
-#pagebreak(weak: true)
-#include "tod-playbooks-warden.typ"
 #pagebreak()
 == 10. Design Notes
-=== 10.1 Balance Targets
-#figure(
-  [#table(
-    columns: (14%, 21%, 24%, 26%, 15%),
-    align: (auto,auto,auto,auto,auto,),
-    table.header([Playbook], [Main pool], [Conflict role], [Exploration role], [Social role],),
-    table.hline(),
-    [Sellsword], [Sōma], [Attack / Defend, killing strikes], [Forcing obstacles], [Intimidation],
-    [Stalker], [Mētis], [Feint / Maneuver], [Estates by day, security], [Deception],
-    [Frontier Doctor], [Psychē], [Maneuver (Discover), Restore], [Investigation, healing, the bled], [Expertise, trust],
-    [Broker], [Pneuma], [Negotiation and Argument lead], [Rumours, contacts], [Persuasion, contracts],
-    [Rider], [Sōma/Mētis], [Ranged Attack, Chase, Hunt], [Travel, Grind, tracking], [Local knowledge],
-    [Occultist], [Pneuma/Psychē], [Flexible (Domain), Duel of Wills], [Supernatural and old-world access], [Varies by Domain],
-    [Mutant], [Sōma/Mētis], [Attack / Maneuver], [Climbing, hiding, wastelands], [Monsters and servants],
-    [Cyborg Hunter], [Sōma], [Ranged Attack, heavy firepower], [Old-world machines, estates], [Intimidation],
-    [Warden], [Sōma/Psychē], [Siege of the Night, Defend], [Preparation, fortification], [Villagers, local law],
-  )]
-  , kind: table
-  )
-
-=== 10.2 Things to Watch in Playtest
-- #strong[Mutant and Cyborg core features] each grant two tagged abilities for free, more than other playbooks. They\'re balanced by #emph[Feared and Despised] (Mutant) and glitches and a low Pneuma pool (Cyborg). If they outshine others, drop to 1 free Mutation or Implant.
-- #strong[Hard to Kill vs. More Machine Than Man:] the Cyborg capstone is strong by design at 12 Advances. Watch that it doesn\'t end the threat of mundane harm entirely.
-- #strong[Warden] is strongest in sieges and weaker on estate raids. Make sure the campaign has both, or let the Warden\'s traps travel (Trapmaker works anywhere).
-- #strong[Free bonus dice] (Stake Driver, Horse-Bond, Targeting eye, Combat Mode, Full Transformation) still count toward the +2 bonus die maximum.
-- #strong[★ count:] each playbook has two Major abilities and a free capstone, as in #emph[Generic Playbooks];.
-- #strong[Hex] gives the Occultist a ninth ability. It costs a Tychē Point and the GM can buy it off for 2 Woe, so it trades one problem for another rather than winning a fight. Watch whether it lands on every boss roll.
+=== 10.1 Things to Watch in Playtest
+- #strong[Free core features.] Mutant and Cyborg Hunter each take two free tagged features, more than other playbooks. They're balanced by #emph[Feared and Despised] (Mutant) and glitches and a low Pneuma pool (Cyborg). If they outshine others, drop to 1 free Mutation or Implant.
+- #strong[Cyborg capstone.] #emph[More Machine Than Man] gives 2 extra tiers of armour without the Mētis Effort penalty. Check how it plays against #emph[Armour plating], and that Science and EMPs still make a cyborg feel vulnerable.
+- #strong[Mutant exceptions.] #emph[Living Weapon] raises one tag to +3 and adds +1 Power. #emph[Full Transformation] adds Disposition or a status tier on every Attack. Check that neither crowds out other characters.
+- #strong[Setting abilities.] The Frontier Doctor replaces three generic abilities (#emph[Treat the Bled], #emph[Serum], #emph[The Blood Bank]); every other reskin replaces one. Check that the Doctor doesn't outweigh the others in any conflict type.
+- #strong[Chase bonus.] #emph[Outrun the Night] gives +3 Disposition and doesn't stack with #emph[At the Helm] (+2). Check that the Rider doesn't win every chase against the Kept.
+- #strong[Hex.] It costs a Tychē Point and the GM can buy it off for 2 Woe, so it trades one problem for another rather than winning a fight. Watch whether it lands on every boss roll.

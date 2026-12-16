@@ -18,28 +18,70 @@ The only doctor for a hundred kilometres. You sew up Hunters, deliver babies, an
   , kind: table
   )
 
-#strong[Playbook tags (choose 2):] #emph[steady surgeon\'s hands] · #emph[seen every wound there is] · #emph[reads old books] · #emph[the village trusts me] · #emph[knows blood] · #emph[calm in a crisis]
+#strong[Playbook tags (choose 2 of 6):]
+
+#emph[Steady Surgeon's Hands]
+
+#pad(left: 20pt)[Power: Operate, suture or work finely under pressure. \
+    Compel: You stay at a patient's side when the whole group needs to move.]
+
+#emph[I've Seen Every Wound There Is]
+
+#pad(left: 20pt)[Power: Judge how bad an injury is, or what caused it. \
+    Compel: You call a strange wound ordinary and miss what's new.]
+
+#emph[I Read the Old Books]
+
+#pad(left: 20pt)[Power: Recall remedies, folklore or an old-world treatise. \
+    Compel: You trust a book over the patient in front of you.]
+
+#emph[The Village Trusts Me]
+
+#pad(left: 20pt)[Power: Calm a frightened crowd, win a patient's consent or be let in. \
+    Compel: The village brings you every problem, or expects you to take its side.]
+
+#emph[I Know Blood]
+
+#pad(left: 20pt)[Power: Read a bite, a transfusion's risk or what a sample has been through. \
+    Compel: Your knowledge draws the attention of the bled, or of the Kept.]
+
+#emph[Calm in a Crisis]
+
+#pad(left: 20pt)[Power: Keep your head in a mass casualty, an ambush or at a deathbed. \
+    Compel: Your calm reads as coldness to the grieving.]
 ]
 
 === 3.1 Special Abilities
+Use the Savant's special abilities (Generic Playbooks §5.1): Encyclopedic, Analyze, Field Medic, Steady Mind, Briefing and ★ I Planned for This. Three setting abilities replace three generic ones: #strong[Treat the Bled] replaces Decipher, #strong[★ Serum] replaces ★ Connect the Dots, and #strong[The Blood Bank] replaces the Master of the Field capstone. Veteran abilities, ★ costs and the ability limits in Generic Playbooks §1.2 apply as normal.
+
 #figure(
   [#table(
     columns: (5%, 20%, 75%),
     align: (auto,auto,auto,),
     table.header([\#], [Ability], [Effect],),
     table.hline(),
-    [1], [#strong[Field Surgeon];], [Restore effects from your Medicine rolls remove #strong[2 tiers per Power];. (One cost reduction per Effect.) Increased Restore output does not override lasting-injury treatment limits unless another rule explicitly does so.],
-    [2], [#strong[Treat the Bled];], [Your Medicine rolls to stabilise a character Dying from #emph[Bled] are #strong[Standard 15] instead of Hard 18. You can give a transfusion without a kit. Other treatment limits remain unchanged unless another ability explicitly overrides them.],
-    [3], [#strong[Read the Body];], [When you examine a victim, a corpse, or a slain creature, ask #strong[2 free Discover] questions about what did it and how.],
-    [4], [#strong[Anatomy of Monsters];], [When you tell an ally a creature\'s weak point (a Discover you made this scene), that ally\'s next successful Attack on it gains #strong[+1 Power];.],
-    [5], [#strong[Chemist];], [In the Players\' Turn, spend 1 Check to make one cypher from: #emph[healing gel] (tier 3), #emph[mind-seal patch] (tier 3), #emph[blood ampoule] (tier 3), or #emph[iron tonic] (tier 2: Restore #emph[Bled] by 1 tier). Healing gel, mind-seal patch and blood ampoule use their standard definitions in Frontier Rules §9.1.],
-    [6], [#strong[Bedside Manner];], [Use Medicine or Empathy to Restore fear and despair statuses. Once per scene, a successful roll removes #emph[Frightened Villagers] from the scene.],
-    [7], [#strong[★ Not on My Table];], [Once per session, when an ally is Taken Out by physical harm, they don\'t die: they\'re stabilised at tier 5, and wake after 10 minutes of safe care.],
-    [8], [#strong[★ Serum];], [With a sample of a specific vampire\'s blood, run a downtime clock (6 segments). When it fills, you turn one of its weakness tags into a #strong[killing method] (Frontier Rules §8.1). The party\'s Attacks against that vampire outside conflicts inflict #strong[+1 tier];. During conflicts, the party\'s successful Attacks against that vampire gain #strong[+1 Power] that can be committed only to that Attack's Disposition-loss effect; this bonus grants no individual status, cannot buy another Effect and cannot become Momentum.],
-    [◆], [#strong[The Blood Bank];], [You run a reliable blood exchange. Once per patient per scene, a transfusion you oversee needs no roll and removes up to #strong[3 Bled tiers] from that patient. This is a fixed result: it generates no Power or Momentum, cannot buy additional Effects and is not multiplied by abilities that improve Restore's tiers per Power. You may instead use the normal rolled transfusion procedure in Frontier Rules §6; the once-per-patient-per-scene limit applies only to this no-roll benefit. Transfusion requirements and donor Bled-1 remain unchanged; #emph[Treat the Bled] retains its kit exception. Suitable transfusion can provide definitive care at Bled-6: clear the Dying clock when Bled falls below 6 and its immediate lethal cause has ended. This does not restore pools, remove Scars, undo resolved death or automatically return a Taken Out patient to an ongoing conflict. Once per session, you can supply half a litre of blood to anyone who needs it. This becomes a #strong[Region Truth] (#emph[\"The doctor keeps blood\"];), and vampire households will send for you, or send against you.],
+    [5], [#strong[Treat the Bled];], [#ability(
+      trigger: [You make a Medicine roll to stabilise a character Dying from #emph[Bled], or you give a transfusion (Frontier Rules §6).],
+      cost: [No additional cost.],
+      benefit: [The stabilising roll is against Standard 15 instead of Hard 18. You can give a transfusion without a kit.],
+      limit: [#emph[Bled] only. A willing donor is still needed, and other treatment limits apply (Core Rules §6.6, §6.7).],
+    )],
+    [7], [#strong[★ Serum];], [#ability(
+      trigger: [In downtime, you work from a sample of a specific vampire's blood to upgrade one of its weakness tags (Frontier Rules §8.1).],
+      cost: [The 8-segment downtime clock.],
+      benefit: [Each successful roll on that clock advances it 1 extra segment. When it fills, the weakness tag becomes a killing method.],
+      limit: [Once per vampire. It doesn't replace the finishing roll or the lethal-stakes announcement.],
+    )],
+    [◆], [#strong[The Blood Bank];], [#ability(
+      trigger: [You oversee a transfusion for a patient (Frontier Rules §6).],
+      cost: [No additional cost.],
+      benefit: [Once per patient per scene, the transfusion needs no roll and removes up to #strong[3 #emph[Bled] tiers]. It's a fixed result: it generates no Power and can't buy Effects. Once per session, you can supply half a litre of blood to anyone who needs it. The first time you do, record the Region Truth #emph[“The doctor keeps blood”]; vampire households will send for you, or send against you.],
+      limit: [A willing donor still takes #emph[Bled] 1. A suitable transfusion is definitive care at #emph[Bled] 6 (Core Rules §6.7): clear the Dying clock when #emph[Bled] falls below 6 and its immediate lethal cause has ended. It doesn't restore pools, remove Scars or return a Taken Out patient to a conflict.],
+    )],
   )]
   , kind: table
   )
+
 #pagebreak()
 === 3.2 Starting Equipment
 #strong[Signature item (choose 1)]
@@ -50,8 +92,8 @@ The only doctor for a hundred kilometres. You sew up Hunters, deliver babies, an
     align: (auto,auto,),
     table.header([Option], [Item],),
     table.hline(),
-    [#strong[A];], [#strong[Doctor\'s bag] (1) --- #emph[surgeon\'s tools];; once per scene, a Restore removes +1 extra tier; this does not override lasting-injury treatment limits],
-    [#strong[B];], [#strong[Old-world medical scanner] (1) --- once per scene, free Discover about one body\'s condition, poisons, or mutations. Depletion 1 in d12 (needs a new power cell)],
+    [#strong[A];], [#strong[Doctor's bag] (1) --- #emph[surgeon's tools];; once per scene, a Restore removes +1 extra tier; this does not override lasting-injury treatment limits],
+    [#strong[B];], [#strong[Old-world medical scanner] (1) --- once per scene, free Discover about one body's condition, poisons, or mutations. Depletion 1 in d12 (needs a new power cell)],
   )]
   , kind: table
   )
@@ -65,7 +107,7 @@ The only doctor for a hundred kilometres. You sew up Hunters, deliver babies, an
     table.header([Load], [Item],),
     table.hline(),
     [1], [Bandages, splints, and morphine],
-    [1], [Transfusion kit --- needed for transfusion; #emph[+1] on Medicine against #emph[Bled] (Frontier Rules §8.3)],
+    [1], [Transfusion kit --- needed for transfusion (Frontier Rules §6); gives a Medicine tag against #emph[Bled]],
     [1], [Revolver --- #emph[+1 Attack] (range)],
     [1], [Books of Old Lore --- #emph[the answer is in here somewhere] (Old Lore tag)],
     [1], [Microscope and sample case],
@@ -77,9 +119,9 @@ The only doctor for a hundred kilometres. You sew up Hunters, deliver babies, an
 #strong[Always carried (0):] scalpel, spectacles, a small cross.
 
 === 3.3 BIG Examples
-- #strong[Belief:] \"Every life is worth saving, even a mutant\'s.\" / \"Knowledge is the only thing the vampires can\'t take back.\"
-- #strong[Goal:] \"Keep the mayor\'s daughter below Bled-4 until the Hunter returns.\" / \"Find out what the vampire is doing in its laboratory.\"
-- #strong[Instinct:] \"Always check the throat first.\" / \"Never let a patient die alone.\"
+- #strong[Belief:] "Every life is worth saving, even a mutant's." / "Knowledge is the only thing the vampires can't take back."
+- #strong[Goal:] "Keep the mayor's daughter below Bled-4 until the Hunter returns." / "Find out what the vampire is doing in its laboratory."
+- #strong[Instinct:] "Always check the throat first." / "Never let a patient die alone."
 
-#strong[Relationships:] Ally --- a patient who owes you their life, a city professor who writes back, a Hunter you\'ve patched up too often. Rival --- a quack selling charms against the bite, a vampire physician whose notes you stole, a mayor who wants the bitten burned.
+#strong[Relationships:] Ally --- a patient who owes you their life, a city professor who writes back, a Hunter you've patched up too often. Rival --- a quack selling charms against the bite, a vampire physician whose notes you stole, a mayor who wants the bitten burned.
 

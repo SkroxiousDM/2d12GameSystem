@@ -18,11 +18,41 @@ Psychic, curse-witch, hypnotist, or scavenger of old-world machines. You use the
   , kind: table
   )
 
-#strong[Playbook tags (choose 2):] #emph[touched by old-world secrets] · #emph[disciplined mind] · #emph[sees what others can\'t] · #emph[blessed by the old faith] · #emph[tinkers with old-world machines] · #emph[fluent in the old pacts]
+#strong[Playbook tags (choose 2 of 6):]
+
+#emph[Touched by Old-World Secrets]
+
+#pad(left: 20pt)[Power: Recognise a relic or understand an old-world work. \
+    Compel: The old world notices you, or something you touched keeps working.]
+
+#emph[Disciplined Mind]
+
+#pad(left: 20pt)[Power: Keep a working steady, resist intrusion or hold a thought under strain. \
+    Compel: You refuse help or comfort because you must stay in control.]
+
+#emph[I See What Others Can't]
+
+#pad(left: 20pt)[Power: Notice a presence, a haunting or a working at play. \
+    Compel: You see something that isn't there, or can't ignore it.]
+
+#emph[Blessed by the Old Faith]
+
+#pad(left: 20pt)[Power: Draw on old rites, hallowed ground or the trust of believers. \
+    Compel: The faithful ask for a miracle, or the Kept notice the blessing.]
+
+#emph[I Tinker With Old-World Machines]
+
+#pad(left: 20pt)[Power: Coax a dead machine, jury-rig a relic or read its controls. \
+    Compel: You pull apart something that was still working.]
+
+#emph[Fluent in the Old Pacts]
+
+#pad(left: 20pt)[Power: Read and compose charter-speech (Frontier Rules §10.2) or recognise a binding bargain. \
+    Compel: An old pact claims you, or you spot its flaw too late.]
 ]
 
 === 6.1 Core Feature --- Domain (free)
-Use the Adept\'s #strong[Domain] rules (Generic Playbooks §8.1) unchanged: workings with your anchor skill, scope sets Difficulty, each working costs 1 point from Pneuma (Occult) or Psychē (Science), and doubles on a failure cause backlash.
+Use the Adept's #strong[Domain] rules (Generic Playbooks §8.1) unchanged: workings with your anchor skill, scope sets Difficulty, each working costs 1 point from Pneuma (Occult) or Psychē (Science), and doubles on a failure cause backlash.
 
 #strong[Setting Domains:]
 
@@ -45,22 +75,20 @@ Use the Adept\'s #strong[Domain] rules (Generic Playbooks §8.1) unchanged: work
   )
 
 === 6.2 Special Abilities
+Use the Adept's special abilities (Generic Playbooks §8.2): Focused Channel, Ward, Sense the Unseen, Overchannel, Ritual, ★ Second Domain, ★ Unleash and the ◆ Ascendant capstone. #strong[Hex] replaces Bound Servant. Veteran abilities, ★ costs and the ability limits in Generic Playbooks §1.2 apply as normal.
+
 #figure(
   [#table(
     columns: (5%, 20%, 75%),
     align: (auto,auto,auto,),
     table.header([\#], [Ability], [Effect],),
     table.hline(),
-    [1], [#strong[Focused Channel];], [Workings inside your Domain cost #strong[0 pool points] if you don\'t use Effort on that roll.],
-    [2], [#strong[Ward Against the Night];], [You can create protective statuses (#emph[warded-X];) with Enhance. While warded, an ally reduces supernatural harm by #strong[+1 tier] when Resisting, including fear, intimidation and Presence, and Resists bites (Bled) at +1.],
-    [3], [#strong[Sense the Unseen];], [Once per scene, ask a free Discover about #strong[hidden supernatural or old-world forces] nearby. You always notice when an old-world work starts or stops near you.],
-    [4], [#strong[Over-channel];], [When you use Effort for Power on a working, gain #strong[+2 Power] instead of +1, but take #emph[strained-1];.],
-    [5], [#strong[Ritual];], [Given time, materials, and a safe place, run a working as a #strong[progress clock] (8 segments for Formidable, 12 for Heroic). Ritual results can create Site or Region Truths: a warded valley, a broken weather tower, an estate sealed shut.],
-    [6], [#strong[Familiar];], [You have a doll, a bat, a homunculus, or a small old-world drone, with 1 power tag and 1 weakness. It can scout (one free Discover per scene where it can reach), carry messages, or handle simple tasks. It can\'t fight.],
-    [7], [#strong[★ Second Domain];], [Gain a second Domain. Workings in it use the same rules.],
-    [8], [#strong[★ Unleash];], [Once per scene, a working hits #strong[every target] in an area or group, following the #strong[Area Rule] (Core Rules §10.16, provisional for playtesting). Explicitly inflicted statuses apply at full tier to every affected character. In conflicts, apply normal Disposition loss once to the opposing side, plus 1 per additional opposing participant affected; do not multiply full loss by the number of targets or add a status to an ordinary conflict Attack. Afterwards, take #emph[Weary] or lose 3 points from your casting pool.],
-    [9], [#strong[Hex];], [Once per scene, before an NPC you can see makes a roll, spend #strong[1 Tychē Point];: that roll brings a complication whatever it shows, as if it were a twist (Core Rules §2.6). The GM may spend 2 Woe to cancel it as normal, unless the hex works through a folk remedy the target believes in (#emph[believers], Frontier Rules §8.1).],
-    [◆], [#strong[Ascendant];], [Once per session, a Heroic-scope working succeeds automatically with #strong[5 Power];, no ritual required. If you use it again before your next downtime, gain a Pneuma or Psychē Scar.],
+    [6], [#strong[Hex];], [#ability(
+      trigger: [Before an NPC you can see makes a roll.],
+      cost: [1 Tychē Point.],
+      benefit: [That roll also brings a moderate complication, whatever the dice show.],
+      limit: [Once per scene. The GM may cancel it by paying 2 Woe, the normal buyoff for a moderate complication (Core Rules §10.7), unless the hex works through a folk remedy the target believes in (#emph[believers], Frontier Rules §8.1).],
+    )],
   )]
   , kind: table
   )
@@ -101,10 +129,10 @@ Use the Adept\'s #strong[Domain] rules (Generic Playbooks §8.1) unchanged: work
 #strong[Always carried (0):] a ring, a pendant, or a tattoo that marks what you are.
 
 === 6.4 BIG Examples
-- #strong[Belief:] \"The vampires\' power isn\'t evil; how they used it was.\" / \"Every gift has a price, and I\'ve already paid mine.\"
-- #strong[Goal:] \"Break the curse on the well before the next full moon.\" / \"Get the estate\'s guardian machines to obey me.\"
-- #strong[Instinct:] \"Always look at a stranger\'s reflection.\" / \"Never use my power in front of villagers.\"
+- #strong[Belief:] "The vampires' power isn't evil; how they used it was." / "Every gift has a price, and I've already paid mine."
+- #strong[Goal:] "Break the curse on the well before the next full moon." / "Get the estate's guardian machines to obey me."
+- #strong[Instinct:] "Always look at a stranger's reflection." / "Never use my power in front of villagers."
 
-#strong[Relationships:] Ally --- a teacher who vanished into an estate, a village wise-woman, an old-world machine that likes you. Rival --- a psychic Hunter from a rival crew, a household\'s occultist, a priest who calls you a witch.
+#strong[Relationships:] Ally --- a teacher who vanished into an estate, a village wise-woman, an old-world machine that likes you. Rival --- a psychic Hunter from a rival crew, a household's occultist, a priest who calls you a witch.
 
 #strong[Field guide:] Occultists read and argue over the hunters' field guide (Stalker §2.4). An Occultist may find that its causes are wrong; its observations are mostly right.

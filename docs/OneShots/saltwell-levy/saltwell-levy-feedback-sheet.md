@@ -150,17 +150,14 @@ Write down every ruling you made where the text was silent, unclear or contradic
 
 ### B8. Known text issues to check
 
-Checked against `main` after the Frontier rules pass (PR #92). The Pride cost, the "Success at a Cost" staking wording and the transfusion-kit roll bonus are fixed on `main`. Note whether each remaining item caused trouble in play.
+Checked against `main` after the Frontier rules pass (PR #92). The Pride cost, the "Success at a Cost" staking wording and the transfusion-kit roll bonus are fixed on `main`. *Fortune* is replaced with *Weal* in PR #94, and PR #95 rebuilds the Testament of Dust character sheet on the current rules. Note whether each remaining item caused trouble in play.
 
 | # | Location | Issue | Caused trouble? |
 |---|---|---|---|
-| 1 | Setting book, Terminology table | Still lists Momentum → *Fortune* as the house name; the core uses *Weal*. | |
-| 2 | Frontier Focuses, Hunter (`tod-focuses-hunter.typ`) | An ability grants "+1 Fortune". Should this be +1 Weal? | |
-| 3 | ToD character sheet (`2d12-character-sheet-v2.typ`) | Still uses the old roll-under outcomes ("Success at a Cost", "Miss by 1–3") and *Momentum*. | |
-| 4 | Adversaries §5 | Legacy P table stops at 5 players. This adventure extrapolates P = 14 for 6. | |
-| 5 | Frontier Rules §4.1, §11 | The Dawn clock and Siege Until Dawn give no tick rate or conflict-ending result. Scene 7a uses a scenario ruling (racing clocks). | |
-| 6 | Frontier Rules §11 | Duel of Wills and Estate Assault lost their special rules. Did ordinary compromise carry the scene? | |
-| 7 | Frontier Rules §14 | Summon the Household covers retainers, donors and dependants. With Kennel and Guardians gone, there's no spend for a vampire's beasts or guardians. | |
+| 1 | Adversaries §5 | Legacy P table stops at 5 players. This adventure extrapolates P = 14 for 6. | |
+| 2 | Frontier Rules §4.1, §11 | The Dawn clock and Siege Until Dawn give no tick rate or conflict-ending result. Scene 7a uses a scenario ruling (racing clocks). | |
+| 3 | Frontier Rules §11 | Duel of Wills and Estate Assault lost their special rules. Did ordinary compromise carry the scene? | |
+| 4 | Frontier Rules §14 | Summon the Household covers retainers, donors and dependants. With Kennel and Guardians gone, there's no spend for a vampire's beasts or guardians. | |
 
 ### B9. Playtest Value rules
 

@@ -9,7 +9,7 @@ A *Testament of Dust* one-shot for playtesting *The 2d12 System*.
 | **Rules** | Core Rules, Module A (Cyphers & Artifacts), Module F (Inquiry & Revelation), Frontier Rules |
 | **Not used** | Modules B, C, D and E |
 | **Contract type** | Commission (an investigation) that can turn into a Bounty |
-| **Status** | Playtest draft. Nothing here changes a rule. |
+| **Status** | Playtest draft, aligned with the Frontier rules pass (PR #92). Nothing here changes a rule. |
 
 This document addresses the GM. References point to the current `main` source: *Core Rules*, *Adversaries*, *Module A*, *Module F* and *Frontier Rules* (the *Testament of Dust* setting book). Where a rule is marked Playtest Value in the source, this adventure uses it as written and lists it on the feedback sheet.
 
@@ -38,8 +38,8 @@ Each scene is built to put weight on particular procedures. The feedback sheet (
 | Effort, Weal, Help, Specialisation dice | Scenes 1, 2, 4 |
 | Power purchases and Effects (Discover, Create, Advance, Restore) | Scenes 2, 3, 5 |
 | GM-bought complications, buyoff and Risky rolls | Scenes 2, 5 |
-| Tags, compels and Tychē Points | Every scene; Pride in Scene 6 |
-| Truths, Situational Conditions, time-of-day Truth | Every scene |
+| Tags, compels and Tychē Points | Every scene; Vesna's weakness compel in Scene 6 |
+| Truths, rated scene Conditions, time-of-day Truth | Every scene |
 | Progress and danger clocks | *They Know We Know*, *Guardian Machines*, *Dawn* |
 | Scripted conflicts, Disposition, compromise, concession | Scenes 1, 4, 6, 7 |
 | Superiority | Scene 4 (ambush site), Scene 7 |
@@ -47,7 +47,7 @@ Each scene is built to put weight on particular procedures. The feedback sheet (
 | Adversary Specials: Last Stand, Call for Help, Volley, Interpose, Self-Repair, Lockdown, deferred injuries | Scenes 4, 5, 7 |
 | Module A: cyphers, Cypher Limit, artifacts, depletion, attunement | Scenes 2, 4, 5 |
 | Module F: core clues, Probe, Buy, Insight, case clock | Scenes 2, 3, 5 |
-| Frontier: Bled, Sun-Sick, Thirst, Blood Debt, killing strikes, staking, charter-speech, Ill Omen, vampire Woe spends | Scenes 2–7 |
+| Frontier: Bled, Sun-Sick, Thirst, Blood Debt, finishing a vampire, staking, charter-speech, Ill Omen, Escalation, vampire Woe spends | Scenes 2–7 |
 
 ---
 
@@ -86,7 +86,7 @@ Tell the players up front that Truth 8 is in play. A PC who is bled during the s
 
 ### Building six characters
 
-Follow *Character Creation at a Glance* (Core Rules §3). Use the Frontier skill list (Frontier Rules §3) and the Frontier Descriptors, Playbooks and Focuses.
+Follow *Character Creation at a Glance* (Core Rules §3). Use the Frontier skill list (Frontier Rules §3) and the Frontier Descriptors, the eight Frontier Playbooks and the sixteen Frontier Focuses.
 
 To keep creation inside 75 minutes:
 
@@ -142,7 +142,7 @@ Hand this to the players (Frontier Rules §10.1).
 | **Deadline** | The town's barrelled water runs out in two days |
 | **Complication** | The magistrate wants a quick answer. A rival crew is already in town. |
 
-**Negotiating the fee.** If the players haggle with Pryne, use one Persuade roll vs. Standard 15 (Frontier Rules §10.2). Each Power above 1 raises the fee a step or adds a perk. Pryne gives ground easily because he never intends to pay.
+**Negotiating the fee.** Haggling with Pryne is a core Negotiation conflict (Frontier Rules §10.1; Core Rules §10.4). Run it only if the table wants an early conflict to learn scripting on low stakes: Pryne (3) alone, with the PCs' intent a higher fee or an advance. He concedes early because he never intends to pay. A dhampir negotiating faces *feared and despised 2* unless the town already knows them (Frontier Rules §13).
 
 ---
 
@@ -168,7 +168,7 @@ Start this at Scene 7 (Frontier Rules §4.1). It ticks 1 per conflict exchange o
 
 ### Scene 1: The Dry Trough
 
-**Type:** Introduction. **Time:** *Day*. **Truths:** *Merciless Sun*, *Frightened Villagers*.
+**Type:** Introduction. **Time:** *Day*. **Truths and Conditions:** *Merciless Sun*; *Frightened Villagers* with *frightened villagers 2*, which hinders Persuade (Frontier Rules §13).
 
 The square around the stone trough is crowded with empty barrels. A crow sits on the dead pump handle. Pryne meets the PCs here with two deputies and a council clerk.
 
@@ -176,10 +176,10 @@ The square around the stone trough is crowded with empty barrels. A crow sits on
 
 - Pryne gives the contract. He is warm, tired and in a hurry.
 - A woman in the crowd, **Lettie Haws**, shouts that the steward was "kind to everyone, even the donors". She is the donor-roll keeper and knows the levy stopped five weeks ago. She won't say so in front of Pryne.
-- **Ill Omen.** The crow is there for a player who wants it. Once per contract, a player may declare an Ill Omen (Frontier Rules §10.6). The GM gains 2 Woe + 1 per PC (8 Woe at this table), and every PC gains 1 Tychē Point at the end of the scene, within the cap. Note on the feedback sheet whether anyone took it, and what 8 Woe did to the session.
+- **Ill Omen.** The crow is there for a player who wants it. Once per contract, a player may declare an Ill Omen (Frontier Rules §10.3). The GM gains 2 Woe + 1 per PC (8 Woe at this table), and every PC gains 1 Tychē Point at the end of the scene, within the cap. Note on the feedback sheet whether anyone took it, and what 8 Woe did to the session.
 - **Sun-Sick.** A dhampir PC in the square gains Sun-Sick at the start of this scene: +2 under *Merciless Sun* (Frontier Rules §7.1). A wide hat counts as +1 Sōma Edge for the Resist.
 
-**Optional conflict: the crowd.** If the PCs try to calm the crowd or turn it against Pryne, it's an Argument (Core Rules §10.4) only if the stakes matter. Otherwise, one Persuade roll vs. Hard 18 (*Frightened Villagers* adds a step).
+**Optional conflict: the crowd.** If the PCs try to calm the crowd or turn it against Pryne, it's an Argument (Core Rules §10.4) only if the stakes matter. Otherwise, one Persuade roll vs. Standard 15, with −2 from *frightened villagers 2*. On a failure, the Truth *Frightened Villagers* lets the crowd start to turn into a mob.
 
 **Lead-ins out:** Mott's body is laid out at the chapel (Scene 2). The Compact hangs in the magistrate's office (Scene 3). The Works is visible on the ridge, a 40-minute walk (Scene 5).
 
@@ -208,7 +208,7 @@ Mott lies on a trestle in the chapel. Sister **Anwen Roe** washed the body and w
 
 **Frontier rules in this scene**
 
-- Mott is a test case for **Bled** (Frontier Rules §6). He reached Bled-6 (*Drained*). Ask a Medicine PC what tier a living victim would be at each stage; it's a quick way to teach the table the track.
+- Mott is a test case for **Bled** (Frontier Rules §6). Bled is an ordinary harmful physical status: he reached tier 6, and with lethal stakes in play the core Dying clock ran out (Core Rules §6.3, §6.4, §6.7). Ask a Medicine PC what a transfusion could have done for him; it's a quick way to teach that transfusion is definitive care at tier 6.
 - A dhampir gains Thirst +1 if the wounds are reopened (*fresh blood spilled nearby*, Frontier Rules §7.2).
 
 **Cypher:** Sister Anwen keeps a **healing gel** (tier 3) in the vestry and gives it to whoever helps her bury Mott properly.
@@ -221,7 +221,7 @@ Mott lies on a trestle in the chapel. Sister **Anwen Roe** washed the body and w
 
 ### Scene 3: The Compact
 
-**Type:** Core. **Time:** *Day*. **Truths:** *Overcast* (it clouds over by afternoon), *Custom of Invitation* (the magistrate's rooms).
+**Type:** Core. **Time:** *Day*. **Truths:** *Overcast* (it clouds over by afternoon), *Custom of Invitation* (the magistrate's rooms; if the PCs are seen entering uninvited, the scene gains *hostile crowd 2*).
 
 This scene has two locations. Play either or both.
 
@@ -229,12 +229,12 @@ This scene has two locations. Play either or both.
 
 The **Saltwell Compact** hangs framed behind Pryne's desk, in faded charter-speech. Pryne lets the PCs read it and offers his own reading.
 
-**Core clue:** The Compact obliges the town to supply the levy and the house to keep the water running. If either side fails for **forty days**, the instrument lapses. It's been 35 days since the levy stopped. Pryne needs five more days of the town blaming the house. Reached by Old Lore (reading charter-speech is Old Lore vs. Standard 15 for full detail, Frontier Rules §10.5, but the core clue is free at +1), Investigate, Persuade (Pryne explains it, smugly), or Notice (the clerk's calendar has day 40 circled).
+**Core clue:** The Compact obliges the town to supply the levy and the house to keep the water running. If either side fails for **forty days**, the instrument lapses. It's been 35 days since the levy stopped. Pryne needs five more days of the town blaming the house. Reached by Old Lore (reading charter-speech is Old Lore vs. Standard 15 for full detail, Frontier Rules §10.2, but the core clue is free at +1), Investigate, Persuade (Pryne explains it, smugly), or Notice (the clerk's calendar has day 40 circled).
 
 **Insight on offer**
 
 - **Detail:** The levy clause names a donor roll kept by "the Keeper of the Rolls". That's Lettie Haws.
-- **Detail (Discover on the instrument):** The Compact has a flaw, *sworn in the wrong form*: it was sworn by a deputy, not a magistrate. It's grounds, not a verdict (Frontier Rules §10.5). This becomes a tag either side can use in Scene 7.
+- **Detail (Discover on the instrument):** The Compact has a flaw, *sworn in the wrong form*: it was sworn by a deputy, not a magistrate. It's grounds, not a verdict (Frontier Rules §10.2): the challenge is settled by a Negotiation or a Duel of Wills. This becomes a tag either side can use in Scene 6 or 7.
 - **Foresight:** "Pryne plans to address the town at sunset."
 
 #### 3b. Lettie Haws and the trading post
@@ -255,7 +255,7 @@ The locket is the **Blood Locket** artifact (§8). The draft is a lead-in to Sce
 
 ### Scene 4: Ambush at Cutbank Wash
 
-**Type:** Action. **Time:** *Day*. **Truths:** *Dust Storm* (rising), *Narrow Wash* (a scene Truth: no flanking, only two can stand abreast).
+**Type:** Action. **Time:** *Day*. **Truths:** *Narrow Wash* (no flanking, only two can stand abreast); *Dust Storm* as a Truth only (wind rising, no rating yet). If the scene runs past two exchanges, the storm arrives: the GM gives the scene *dust storm 2*, which hinders Ride, Shoot and Notice for both sides (Frontier Rules §13). Establish this before scripting.
 
 Triggered when the case clock reaches 2, or when the PCs leave town for the Works.
 
@@ -283,7 +283,7 @@ Marrow Cade and two bands of Brass Combine raiders hold the cutbank above the dr
 - **Injury trades:** prompt players the first time an Attack lands.
 - **Morale** after the conflict: a raider band at half Bodies or without Cade runs.
 
-**If the PCs win,** Cade's side is defeated. If Cade is captured, he talks under Intimidate (Duel of Wills is overkill for him; one Intimidate roll vs. Hard 18). He has the **bleeder rig** in his saddlebag and an Order Sidearm (§8). **If the PCs lose,** they wake in Pryne's lock-up at dusk, bruised, with their cyphers gone. Scene 7 starts with them breaking out, and every core clue they missed floats to a sympathetic deputy.
+**If the PCs win,** Cade's side is defeated. If Cade is captured, he talks under Intimidate (Duel of Wills is overkill for him; one Intimidate roll vs. Hard 18). He has the **bleeder rig** in his saddlebag and an Order Sidearm (§8). A PC who straps the Sidearm on openly gives the GM +1 Woe once per scene under Escalation (Frontier Rules §8.3). **If the PCs lose,** they wake in Pryne's lock-up at dusk, bruised, with their cyphers gone. Scene 7 starts with them breaking out, and every core clue they missed floats to a sympathetic deputy.
 
 **Rest afterward.** Prompt the table to use a second or third rest (Core Rules, Rest and recovery) on the walk to the Works.
 
@@ -312,6 +312,8 @@ The Works is a concrete pump house half-buried in the ridge, with brass doors an
 
 **Freeing the valve** is a 4-segment progress clock, *Clear the Intake*. Use Athletics, Craft or Science. Each Power buys one segment (Advance). The drones hear it. Treat this as **Risky 2**: roll a separate Risk die; at 1–2 it triggers an independent complication, such as a tick on *Guardian Machines*.
 
+**Escalation.** Declaring an attempt to wake or re-key an old-world work the PCs don't understand gives the GM +1 Woe before any roll (Frontier Rules §8.3). Clearing a jammed valve isn't waking the work; restarting the pumps or re-keying the panel is.
+
 #### Guardian Machines (danger clock, 4 segments)
 
 Tick it on noise, on a failed Stealth action, on a Risk die result, or when the GM spends 1 Woe. When it fills, the Gate Warden and the drones attack. Run an **Estate Assault** conflict (Frontier Rules §11).
@@ -323,7 +325,7 @@ Tick it on noise, on a failed Stealth action, on a Risk die result, or when the 
 - **Opposition intent:** expel the intruders.
 - **Stakes:** injury, not death. The Warden's protocol is non-lethal.
 - **Opposition:** Gate Warden (5) + Sweeper Drones (3) = **8 starting Disposition**.
-- **Special rule:** each exchange, the GM may spend 1 Woe to wake a guardian as reinforcement instead of buying a bonus die (Frontier Rules §11.1). Wake a second Sweeper Drones card, once.
+- **No reserve.** The Frontier rules no longer give Estate Assault a free guardian-waking spend, and neither card has a call Special. Run it with the starting cards only.
 - **Tech override:** a PC with access can use Science as Attack (shutdown) or Maneuver (override) against Guardians (Adversaries §4, Guardian).
 - **Bloodline:** the Blood Locket's ability (+1 die with this bloodline's guardians) applies.
 
@@ -331,27 +333,29 @@ Tick it on noise, on a failed Stealth action, on a Risk die result, or when the 
 
 **Cyphers in the Works:** a **true-light capsule** and a **mist grenade** in a maintenance locker. This pushes at least one PC over the Cypher Limit of 2, so watch the end-of-scene Woe and Volatile roll (Module A.1).
 
-**Dusk.** When the scene ends, the sun sets. The GM gains **+2 Woe** (Frontier Rules §4).
+**Dusk.** When the scene ends, the sun sets and the next scene is *Dusk*: vampires come out (Frontier Rules §4).
 
 ---
 
 ### Scene 6: The Lady of the Works
 
-**Type:** Reaction. **Time:** *Dusk*. **Truths:** *Their Own House*, *Coveted* (if a dhampir is present).
+**Type:** Reaction. **Time:** *Dusk*. **Truths and Conditions:** *Their Own House* (Vesna's Woe spends cost 1 less, minimum 1); *Coveted* with *coveted 2* helping a dhampir's social rolls here, though every success puts them further in the household's debt (Frontier Rules §13).
 
-The Corrow house stands below the Works, shuttered. **Vesna Corrow** receives the PCs in a dim parlour, because she knows they are coming. Her retainer **Sabine** stands behind her chair. Vesna is introduced for the first time this session: the GM gains her **Introduction Woe of 3** (Adversaries, Frontier §16.1).
+The Corrow house stands below the Works, shuttered. **Vesna Corrow** receives the PCs in a dim parlour, because she knows they are coming. Her retainer **Sabine** stands behind her chair. Vesna is introduced for the first time this session: the GM gains her **Introduction Woe of 3** (Frontier Rules §5.1, §16.1).
 
-Vesna is starving (Blood Debt 4: −1 to all ratings). She is proud and tired. She'll tell the truth about the draft Compact if the PCs show her respect, the locket or the draft.
+Vesna is starving (Blood Debt 4: −1 on all her rolls). She is proud and tired. She'll tell the truth about the draft Compact if the PCs show her respect, the locket or the draft.
 
-**Duel of Wills.** If the PCs come to accuse or threaten, Vesna opens with **Presence** (1 Woe: a PC takes *shaken −2*, Resist with Pneuma) and the GM starts a **Duel of Wills** (Frontier Rules §11). There is no hypnosis. It's pressure and bargaining.
+**Duel of Wills.** If the PCs come to accuse or threaten, Vesna opens with **Presence** (1 Woe: a PC takes *shaken −2*, Resist with Pneuma) and the GM starts a **Duel of Wills** (Frontier Rules §11). There is no hypnosis. It's pressure, fear and bargaining.
 
 - **Vesna's intent:** make the PCs carry her draft and her blood to the Works before Pryne burns the house.
 - **PC intent:** the truth, or her surrender.
-- **Opposition:** Vesna (5) + Sabine (3) = **8 starting Disposition**.
-- **Pride:** once per scene, a PC may compel Vesna's pride (1 Tychē Point or 1 Weal): she accepts a duel, gives a warning, or lets an insult distract her. The GM gains 1 Woe (Frontier Rules §5.3).
-- **Outcomes:** a PC who loses is Taken Out of the contest and follows her intent for one scene. If Vesna loses, she reveals something: she loses one power tag for the session.
+- **Opposition:** Vesna (Grit 5 + Established starting Disposition bonus +2) + Sabine (3) = **10 starting Disposition** (Frontier Rules §5.1).
+- **Weakness compel:** a PC who has Discovered *proud beyond reason* can compel it like any adversary weakness, for 1 Weal or 1 Tychē Point. Vesna acts on it, and the GM gains 1 Woe (Adversaries §3, Step 4; Frontier Rules §5.3).
+- **Outcomes:** use ordinary victory and compromise. The Duel of Wills no longer has its own loss results, so state before scripting what each side's win means: Vesna's win sends the PCs to the Works with her draft tonight; the PCs' win gets them the full truth or her surrender. Record on the sheet whether the plain outcome felt strong enough.
 
 **Core clue:** Whatever happens, Vesna or Sabine says that Pryne's donor rolls went missing five weeks ago, and that Mott left the house two nights ago carrying her draft to the Works. The clue doesn't depend on winning (Module F.5).
+
+**Summon the Household.** If the PCs turn violent, Vesna can call another retainer for 1 Woe per minion, or 3 for a significant NPC (Frontier Rules §14; minimum 1 under *Their Own House*).
 
 **The bargain.** Vesna asks for a cup of blood from a willing PC: a measured feeding, *Bled −1* (Frontier Rules §6). It's a partial feeding: it stops her Blood Debt clock ticking this week but doesn't clear it, so her −1 stays (Frontier Rules §5.4). A PC who agrees under Truth 8 now has marks to hide. This is a compel, not a demand.
 
@@ -361,9 +365,9 @@ Vesna is starving (Blood Debt 4: −1 to all ratings). She is proud and tired. S
 
 ### Scene 7: Until Dawn
 
-**Type:** Conclusion. **Time:** *Night*. **Truths:** *Hostile Crowd*, *Moonless*, *Their Own House* (inside the Corrow grounds only).
+**Type:** Conclusion. **Time:** *Night*. **Truths and Conditions:** *Hostile Crowd* with *hostile crowd 2*, which hinders social rolls; *Moonless* with *moonless 2*, which hinders Notice (vampires and dhampirs ignore it); *Their Own House* inside the Corrow grounds only (Frontier Rules §13).
 
-At night with a vampire present, the GM gains **+1 Woe** at the start of the scene (Frontier Rules §4). Start the **Dawn clock** (8 segments).
+Night no longer adds Woe; it opens the vampire Woe spends (Frontier Rules §4, §14). Start the **Dawn clock** (8 segments) as a core progress clock (Frontier Rules §4.1).
 
 Pryne leads forty townsfolk with torches to the Corrow house. Cade, or his surviving Hired Guns, goes for the Works. The PCs choose where to stand. Run **one** of the conflicts below, or both if the table splits.
 
@@ -373,7 +377,11 @@ Pryne leads forty townsfolk with torches to the Corrow house. Cade, or his survi
 - **PC intent:** keep the house standing and Vesna alive until morning, or until the mob breaks.
 - **Opposition intent:** burn the house.
 - **Opposition:** Magistrate Pryne (3) + Torch Mob ×2 (3 + 3) = **9**, plus Cade (5) if he is still free = **14**.
-- **Special rule:** each exchange ticks the Dawn clock by 1. If it fills before either side reaches 0, the attackers must withdraw. The defenders win with a compromise based on remaining Disposition (Frontier Rules §11.1).
+- **Racing clocks.** The current rules say only to run a Siege alongside the Dawn clock (Frontier Rules §11), and a player clock ticks with Advance (Core Rules §7). For this adventure, set up two racing clocks before scripting:
+  - *Dawn* (8): the PCs Advance it with Attack or Maneuver Power (1 per segment) by stalling, hiding or leading the mob in circles.
+  - *The House Burns* (6): a danger clock the GM ticks with Woe (1 per segment).
+  - State before scripting, as the conflict-ending clock relationship (Quick Reference §4, Advance): if *Dawn* fills first, the mob withdraws and the defenders win, with compromise from remaining Disposition as normal. If *The House Burns* fills first, the attackers achieve their intent.
+  - This is a scenario ruling. Record on the sheet whether it played well.
 - **Talking:** humans can be talked to. Exposing Pryne with the donor rolls, the bleeder rig or Lettie's testimony is a Maneuver that can **Disarm** his *the town's own magistrate* power tag (3 Power) or Create *The Crowd Doubts Him* (2 Power).
 
 #### 7b. Duel at the Works: stop Cade
@@ -382,18 +390,19 @@ Use the Scene 4 setup with whatever survived, plus one Sweeper Drones card if th
 
 #### 7c. Hunt the Lady: take the bounty
 
-If the PCs decide Vesna is guilty, or take the bounty anyway, run a **Fight** against Vesna (5), Sabine (3) and one Hound Pack (3) she summons with **Kennel and Guardians** (2 Woe). Use the vampire rules in full:
+If the PCs decide Vesna is guilty, or take the bounty anyway, run a **Fight** against Vesna (5 + 2), Sabine (3) and the Corrow Hound Pack (3) from the house kennel: **13 starting Disposition**. Use the vampire rules in full:
 
-- **Hard to Kill:** physical statuses stop at tier 5 (*broken*).
-- **Killing strike:** defeating her side doesn't destroy her. After the deciding volley, a PC names Vesna and rolls an eligible method. Base Difficulty for an Established vampire is **Formidable 21**, minus 3 per tier of her highest negative status (Frontier Rules §5.2).
-- **Staking:** a scripted Attack against the staking Difficulty, Formidable 21 with the same reductions. It inflicts *staked*, not Disposition loss (Frontier Rules §8.1).
-- **Fire:** the mob's torches make sustained fire available if she is broken or staked.
+- **Hard to Kill:** wounds don't destroy her. Her physical statuses follow the core rules; at tier 6 she is Taken Out but not dead, and her Blood Debt clock ticks by 1 (Frontier Rules §5.2).
+- **Destroying her** is a finishing procedure (Core Rules §10.12). It needs established lethal stakes, announced before the roll, and a killing method. After the deciding volley and before compromise, the attacker makes one roll with a fitting skill against **Standard 15 + Guard: 16 for Vesna**. On a failure she survives, the victory and compromise stand, and the attempt can't be repeated without changed circumstances (Frontier Rules §5.2).
+- **Staking:** a Maneuver that spends 3 Power to Create the Truth *staked*, lasting beyond the scene: she can't act or recover while the stake remains. It isn't a killing method (Frontier Rules §8.1).
+- **Fire:** the mob's torches are a killing method once she is at physical status tier 6.
+- **Blood Reserve** (3 Woe, once per session): if blood is at hand and she is at physical tier 6, she feeds and recovers 2 tiers, leaving evidence (Frontier Rules §14).
 
 #### Binding a new Compact
 
 If the PCs have Vesna's draft and the locket, they can finish the night by re-keying the Works.
 
-- Composing the final instrument is **Old Lore vs. Hard 18**, or Standard 15 with a tag such as *fluent in the old pacts* (Frontier Rules §10.5).
+- Composing the final instrument is **Old Lore vs. Hard 18**, or Standard 15 with a tag such as *fluent in the old pacts* (Frontier Rules §10.2).
 - It needs a bloodline holder present (Vesna, or the locket's blood under the Works' *Leverage* Truth from Scene 5) and must be read aloud at the control panel.
 - Treat it as a 4-segment progress clock, *The New Compact*, alongside 7a or 7b. PCs can Advance it with a Maneuver in a conflict.
 - The flaw from Scene 3 (*sworn in the wrong form*) is a tag the PCs can invoke against Pryne's claim that the old Compact has lapsed.
@@ -485,19 +494,21 @@ Wants: herd intruders toward the Warden.
 ```
 LADY VESNA CORROW — Vampire · Established · Controller        Threat 5
 Grit 5 · Guard +1 · Shrugs 1 · Armour 0
+  Starting Disposition bonus +2 (Established; added to her side on top of Grit)
 Attack +2 · Defend +2 · Feint +0 · Maneuver +4 · Other +2 (Old Lore +4)
-  Blood Debt 4: −1 to all ratings (already shown below)
+  Blood Debt 4: −1 on all her rolls (shown below)
   Current: Attack +1 · Defend +1 · Feint −1 · Maneuver +3 · Other +1
 Harm: wounded or shaken (presence)
 Power tags: the Works opens for my blood, remembers the founding,
   faster than you can see, sees perfectly in the dark
 Weakness tags: proud beyond reason
-Kind: Vampire (Frontier §16.2): Hard to Kill, Blood Debt, Pride, Sun-Sick,
-  killing methods. Introduction Woe 3.
+Kind: Vampire (Frontier §16.2): Hard to Kill, Blood Debt, Sun-Sick,
+  killing methods. Introduction Woe 3. Destroy: Standard 15 + Guard = 16.
 Role: Shape the Ground.
 Specials: Feed (1), Fade (2)
-Woe spends: Presence (1), Summon the Household (1), Kennel and Guardians (2),
-  The Old Door (2); Uncanny Speed unavailable at Blood Debt 4+
+Woe spends: Presence (1), Summon the Household (1 per minion, 3 for a
+  significant NPC), Blood Reserve (3, once per session); Uncanny Speed
+  unavailable at Blood Debt 4+
 Tell: she folds her hands and goes very still.
 Wants: to be free of Saltwell without leaving it dry.
 ```
@@ -546,7 +557,7 @@ Wants: water, and someone to blame.
 
 ```
 HOUND PACK — Beast · Minion group (5 Bodies) · Skirmisher     Threat 3
-(Core template; arrives through Kennel and Guardians)
+(Core template; the Corrow house kennel)
 Grit 3 · Guard +0 · Bodies 5 · Armour 0
 Attack +0 · Defend +0 · Feint — · Maneuver +2 · Other +0 (Notice +2)
 Harm: wounded (bites)
@@ -560,7 +571,7 @@ Wants: drive the prey toward the house.
 
 **Notes for the GM**
 
-- Vesna's Controller Role is a construction choice for this adventure. Established Rank gives her 2 Specials; she takes Feed and Fade from the Vampire menu. Her four power tags match the Frontier construction table.
+- Vesna's Controller Role is a construction choice for this adventure. Established Rank gives her 2 Specials; she takes Feed and Fade from the Vampire menu. Her four power tags match the Frontier construction table (§16.1). Her Threat stays 5 (= Grit); the +2 starting Disposition bonus is a Kind addition, so count it separately against the encounter budget.
 - Pryne's Leader Best is Defend. His Command applies only to minion groups.
 - The Torch Mob takes Volley as its one group trait (thrown torches and stones). Human Morale already keeps it in the fight while Pryne, a Leader, still stands.
 
@@ -576,7 +587,7 @@ Use Module A and Frontier Rules §9. Each PC starts with one cypher. Hand out th
 | Blood ampoule | 3 | Scene 4 (Cade's saddlebag) | Restore 3 Sōma; a dhampir also loses 2 Thirst |
 | Electro-whip charge | 4 | Scene 4 (raider's belt) | Attack (*stunned*), or +1 Attack in a conflict for one exchange |
 | True-light capsule | 4 | Scene 5 (maintenance locker) | Attack (Sun-Sick +2) against one vampire |
-| Mist grenade | 3 | Scene 5 (maintenance locker) | Create *Thick Mist* for a scene |
+| Mist grenade | 4 | Scene 5 (maintenance locker) | Create *thick mist 2* for a scene |
 | Bloodline vial | 2 | Scene 6 (Vesna's gift, if asked) | Opens one Corrow door, or quiets one Corrow guardian for a scene |
 
 **Cypher Limit** is 2 per PC. Watch for over-limit Woe and Volatile rolls at scene end.
@@ -584,7 +595,7 @@ Use Module A and Frontier Rules §9. Each PC starts with one cypher. Hand out th
 **Artifacts**
 
 - **Blood Locket** (Scene 3). *Tags:* holds a vampire's blood. *Ability:* the Corrow bloodline's doors and guardians half-recognise you (+1 die). *Depletion:* 1 in d12 (the blood spoils). *Quirk:* the bloodline's records note every door you open. Not ★, so no attunement.
-- **★ Order Sidearm** (Scene 4, Cade's holster). Use the full entry in Frontier Rules §9.2. It's *locked*: it fires only for someone in the Order's armoury log, so for a PC it's a heavy club unless their background says otherwise. Attunement costs 1 Refresh. Carried openly, it's Escalation (+1 Woe once per scene).
+- **★ Order Sidearm** (Scene 4, Cade's holster). Use the full entry in Frontier Rules §9.2. Many fire only for someone registered in the Order's armoury log; for this adventure, Cade's does, and no PC is registered unless their background says so. Attunement costs 1 Refresh. Carried openly, it counts for Escalation: +1 Woe once per item per scene (Frontier Rules §8.3).
 - **Bleeder rig** (Scene 4 or 5). Evidence, not an artifact. A cuffed hand-pump with a 24-needle grid. Showing it in Scene 7 is a strong basis for Disarming Pryne's power tag.
 
 ---
@@ -632,11 +643,10 @@ Both sides script three actions.
 
 **Volley 3: Raiders B Attack vs. Tamsin Maneuver.** Attack vs. Maneuver is a versus test.
 
-- **Tamsin** uses her mist grenade on her scripted Maneuver. A cypher is used with no roll: automatic success on an action that's otherwise allowed (Module A.1). In a versus test, one automatic success wins and neither actor rolls action dice. Raiders B get no Power and their Attack has no normal Effect.
-- The grenade generates 3 Power, spent only on its listed Effect. Tamsin Creates *Thick Mist*, a scene Truth, for 2 Power. That gives +1 step Difficulty to Shoot and Notice: bad news for a crew of Shooters.
-- **Open question for the playtest:** the grenade's third Power has no listed Effect to buy. Module A says cypher Power is spent only on listed Effects; the core says unspent Power becomes Weal. Rule it at the table and record the ruling on the feedback sheet.
+- **Tamsin** uses her mist grenade (tier 4) on her scripted Maneuver. A cypher is used with no roll: automatic success on an action that's otherwise allowed (Module A.1). In a versus test, one automatic success wins and neither actor rolls action dice. Raiders B get no Power and their Attack has no normal Effect.
+- The grenade generates 4 Power, spent only on its listed Effect. Tamsin Creates *thick mist 2*, a Situational Condition, for 2 Power per rating: all 4 Power. For the rest of the scene it hinders Shoot and Notice by −2 (Frontier Rules §13): bad news for a crew of Shooters, and for the PCs' own rifles.
 
-**End of exchange.** PCs at 9 of 11, opposition at 7 of 10. Cade's side is now at 70% of its start. At the next call window, the GM considers Call for Help for a Hired Gun (2 Woe, adding its Grit 3 to current Disposition only).
+**End of exchange.** PCs at 9 of 11, opposition at 7 of 10. From the next volley, every Shoot-based Attack on both sides takes −2 from the mist. Cade's side is now at 70% of its start. At the next call window, the GM considers Call for Help for a Hired Gun (2 Woe, adding its Grit 3 to current Disposition only).
 
 ---
 
@@ -676,16 +686,15 @@ Fill in each PC's rating before Scene 1 (Module F.7). Give every PC at least one
 |---|---|
 | Session start (2 per PC) | 12 |
 | Ill Omen (if declared) | +8 |
-| Dusk (end of Scene 5) | +2 |
 | Vesna's Introduction Woe (Scene 6) | +3 |
-| Night with a vampire present (Scene 7) | +1 |
-| Player-bought dice, buyoffs, Escalation | as earned |
+| Escalation (old-world weapons, Hunter's tools in the Corrow house, waking the Works) | +1 each |
+| Player-bought dice, buyoffs | as earned |
 
 Spend Woe on Best actions early. Unspent Woe at the end of the session is wasted tension.
 
 ### Rules to keep in reach
 
 - Quick Reference (Core Rules, Appendix A), all five sections and the GM Strip.
-- Frontier Quick Reference.
+- Frontier Quick Reference, including *Destroying a Vampire*.
 - Module F sidebar *Quick Reference*.
 - Adversaries §7 Special rulings for Last Stand, Interpose, Self-Repair, Lockdown and deferred injuries.

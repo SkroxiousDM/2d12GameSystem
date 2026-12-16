@@ -137,7 +137,7 @@ This setting book holds everything specific to #emph[Testament of Dust]: the Fro
   [II], [Frontier Rules], [The Frontier setting: Campaign Truths, skills, day and night, vampires, the Bled, afflicted blood, killing methods, old-world works, contracts, conflicts, travel, Woe spends],
   [III], [Frontier Descriptors], [8 Descriptors with Frontier hooks],
   [IV], [Frontier Playbooks], [Sellsword, Stalker, Frontier Doctor, Broker, Rider, Occultist, Mutant, Cyborg Hunter],
-  [V], [Frontier Focuses], [20 setting Focuses, including the dhampir Focus],
+  [V], [Frontier Focuses], [16 setting Focuses, including the dhampir Focus],
   [App.], [Frontier Quick Reference], [Day and night, Frontier skills and vampire Woe spends at a glance],
 ))
 
@@ -180,7 +180,7 @@ The source documents used the working names on the left. This book uses the hous
 - *★ Major.* An ability that costs *1 Refresh* when you take it, at creation or through advancement.
 - *◆ Capstone.* Unlocked after *12 Advances* if you have at least 4 abilities from that playbook. It costs no Refresh, and each character can have one.
 - *◈ Weird.* A Focus that assumes the supernatural, old-world works or afflicted blood. On the Frontier every ◈ Focus is allowed, but the marker shows which ones draw the attention of vampire households, Occultists and frightened villagers.
-- *Tags* are written in _italics_, such as _marks on my throat_. *Statuses* add a tier, such as _wounded-2_.
+- *Tags* are written in _italics_, such as _marks on my throat_. *Statuses* add a tier, such as _wounded −2_.
 - *Difficulty* is written by name and target, such as *Standard 15* or *Hard 18*.
 
 #sidebar("A Note on Tone")[
@@ -207,16 +207,28 @@ The source documents used the working names on the left. This book uses the hous
 [
 == Day and Night
 - *Day:* direct sun gives vampires and dhampirs _Sun-Sick_ (Frontier Rules §7.1). Vampires keep indoors but aren't helpless.
-- *Dusk:* the GM gains +2 Woe. Vampires come out.
-- *Night:* vampires and dhampirs ignore darkness. A scene at night with a vampire present adds +1 Woe at the start.
-- *Dawn:* a vampire still in direct light at the end of the scene gains _Sun-Sick_ at tier 2 at once.
-- *Hard to Kill:* physical statuses normally stop at tier 5; specific creature rules can override this. Sun-Sick 5 causes collapse and Taken Out, not ordinary broken activity (Frontier Rules §5.2, §7.1).
+- *Dusk:* one scene. Vampires come out.
+- *Night:* vampires and dhampirs ignore darkness Truths. The GM can use vampire Woe spends (Frontier Rules §14).
+- *Dawn:* one scene. At the end, any vampire still in direct light gains _Sun-Sick_ at tier 2 at once.
 
 == Sun-Sick (Frontier Rules §7.1)
-Ordinary gains and stacking stop at tier 5; collapse at 5 alone grants no Scar or Dying. Full-day exposure while at 5 advances to 6. A dhampir remains Taken Out, records one Sōma Scar under core limits, and starts core Dying only with established lethal stakes. Removal from harmful sunlight stabilises without erasing segments. A full scene in shade/darkness removes 2 tiers; night clears Sun-Sick. Recovery below 6 with harmful exposure ended is definitive care and clears the sunlight-caused clock, not the Scar. Repeated exposure follows core Scar Recorded and further-harm rules; renewed Dying before clock clearance resumes recorded segments. Separate injuries retain their own consequences. Recovery restores no pools or Disposition and does not automatically return ordinary action. Full-day direct-sun exposure of a vampire at Sun-Sick 5 instead causes an automatic killing strike: destruction, no roll or Dying clock.
+Resist with Sōma; a wide hat, dark cloak or partial shade is +1 Sōma Edge.
+#table(columns: (58%, 21%, 21%),
+  table.header([Condition], [Dhampir], [Vampire]),
+  [Direct sun, each scene], [+1], [+2],
+  [_Merciless Sun_], [+2], [+3],
+  [Heavy overcast, each scene], [+0], [+1],
+  [_Sunlit_ room or _False Dawn_, each exchange], [+1], [+1])
+- At tier 1 or higher, abilities that heal the afflicted don't work.
+- A vampire at tier 4 or higher also gains _burning −1_ each scene in the sun.
+- A full scene in shade or darkness lowers it by 2 tiers; night clears it.
+- At tier 6, follow Core Rules §6.3 and §6.4. Leaving a vampire at tier 5 or higher in direct sun for a full day is a killing method.
 
-== Restricted Staking Equivalence (Frontier Rules §8.1)
-Staking is not a killing method and _staked_ remains untiered: the vampire cannot act or recover while the stake remains. Solely for sustained fire's prerequisite, a staked vampire counts as broken at physical status tier 5. For subsequent killing-strike rolls, use a −15 Difficulty reduction or the reduction from a higher actual negative status, never both; eligible killing-strike ability reductions apply additionally. No equivalence for staking rolls, other tests, status penalties, Blood Debt, recovery eligibility or ability triggers; no automatic strike, Scar, Dying or destruction. Extra stakes add no benefit. Removing the stake ends the condition and both equivalences, not actual statuses or a settled outcome.
+== Destroying a Vampire (Frontier Rules §5.2, §8.1)
+- *Staking:* create _staked_ with a Maneuver for 3 Power. The vampire can't act or recover while the stake remains. A stake is not a killing method.
+- *Killing methods:* beheading, fire against a vampire at physical tier 6, and a full day of direct sun.
+- *Finishing:* the winning side needs established lethal stakes and a killing method. The attacker makes one roll against Standard 15 + the vampire's Guard (Core Rules §10.12).
+- *On a failure* the vampire survives and the attempt can't be repeated without changed circumstances.
 
 == Frontier Skills
 Renamed skills (Frontier Rules §3). All other generic skills keep their names.
@@ -231,17 +243,12 @@ Renamed skills (Frontier Rules §3). All other generic skills keep their names.
 [
 == Woe Spends: Vampires
 Full effects in Frontier Rules §14; use with Core Rules §9.2.
-#table(columns: (64%, 36%),
-  table.header([GM spend], [Cost]),
-  [Presence], [1],
-  [Summon the Household], [1],
-  [Uncanny Speed], [1 (not at Blood Debt 4+)],
-  [The Old Door], [2],
-  [Kennel and Guardians], [2],
-  [Weather Turns], [2],
-  [The House Answers], [3],
-  [Blood Reserve], [3 (once per session)],
-  [Retainer], [3])
+#table(columns: (25%, 20%, 55%),
+  table.header([GM spend], [Cost], [At the table]),
+  [Presence], [1], [A PC facing the vampire takes _shaken −2_ (Resist with Pneuma)],
+  [Summon the Household], [1 per minion; 3 for a significant NPC], [A retainer, donor or dependant arrives and obeys],
+  [Uncanny Speed], [1], [Acts first or changes its scripted action. Not at Blood Debt 4 or higher],
+  [Blood Reserve], [3], [Once per session, a vampire at physical tier 6 with blood at hand feeds and recovers 2 tiers])
 ])
 
 #v(1fr)

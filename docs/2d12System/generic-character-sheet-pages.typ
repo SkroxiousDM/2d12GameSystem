@@ -3,12 +3,24 @@
 //  character sheet, as a function.
 //      generic-character-sheet()               standalone sheet (A4, its own palette)
 //      generic-character-sheet(embedded: true) Appendix C of the core rulebook
+//  A setting sheet can reuse these pages standalone and add its own insert:
+//      generic-character-sheet(paper-size: "us-letter", doc-title: "...",
+//        footer-label: [...], insert: helpers => [...])
+//  insert receives a dictionary of the sheet helpers (sec, note, cb, ...)
+//  and its content follows page 2; begin it with its own pagebreak().
 //  Edit the sheet here. generic-character-sheet.typ is the standalone entry point.
 // =====================================================================
 
 #import "common.typ" as cm
 
-#let generic-character-sheet(embedded: false) = [
+#let generic-character-sheet(
+  embedded: false,
+  paper-size: "a4",
+  doc-title: "The 2d12 System · Version 2 — Generic Character Sheet",
+  doc-keywords: ("2d12", "character sheet", "generic", "tabletop RPG"),
+  footer-label: [Generic Character Sheet · 2026-11-18],
+  insert: none,
+) = [
 // ---------------------------------------------------------------- palette
 // Standalone: the sheet's own palette, Cinzel, A4.
 // Embedded in the core rulebook (Appendix C): the book's palette and fonts, and
@@ -36,21 +48,21 @@
 // Embedded in the book, the book's own document title and author stay.
 #show: it => if embedded { it } else {
   set document(
-    title: "The 2d12 System · Version 2 — Generic Character Sheet",
+    title: doc-title,
     author: "SkroxiousDM",
-    keywords: ("2d12", "character sheet", "generic", "tabletop RPG"),
+    keywords: doc-keywords,
   )
   it
 }
 
-#set page(paper: if embedded { (if cm.print-mode { cm.print-paper } else { "a4" }) } else { "a4" }, fill: paper, header: none,
+#set page(paper: if embedded { (if cm.print-mode { cm.print-paper } else { "a4" }) } else { paper-size }, fill: paper, header: none,
   margin: if embedded { (x: 1.25cm, top: 0.9cm, bottom: 1.05cm) } else { (x: 1.25cm, top: 1.15cm, bottom: 1.2cm) },
   footer: context {
     set text(font: display-font, size: 6.5pt, fill: dust, tracking: 0.12em)
     grid(columns: (1fr, auto, 1fr), align: (left, center, right),
       upper[The 2d12 System · Version 2],
       text(fill: blood)[◆ #counter(page).display() ◆],
-      upper[Generic Character Sheet · 2026-11-18])
+      upper(footer-label))
   },
   footer-descent: 30%)
 
@@ -401,5 +413,13 @@
 
 #sec([Notes])
 #block(height: 1fr, width: 100%, spacing: 0pt, layout(size => lines(int(size.height / 16pt), h: 16pt)))
-]
 
+// Setting insert, with the sheet helpers in scope.
+#if insert != none {
+  insert((
+    title-band: title-band, display-font: display-font, dust: dust,
+    ink: ink, blood: blood, ash: ash, sec: sec, note: note, cb: cb,
+    lbl: lbl, tiers: tiers, wline: wline, rows-table: rows-table, lines: lines,
+  ))
+}
+]

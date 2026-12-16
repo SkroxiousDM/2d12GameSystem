@@ -37,13 +37,13 @@ Fill in one row per conflict.
 |---|---|---|---|---|---|---|---|---|---|---|
 | 4 | Fight | | 11 → | | | | | | | |
 | 5 | Estate Assault | | 8 → | | | | | | | |
-| 6 | Duel of Wills | | 8 → | | | | | | | |
+| 6 | Duel of Wills | | 10 → | | | | | | | |
 | 7 | | | | | | | | | | |
 
 | Scene | Reserve Grit available | Reserve Grit introduced | Calls made (cost) | Last Stand used? | Phases | Concession offered? |
 |---|---|---|---|---|---|---|
 | 4 | 6 | | | | — | |
-| 5 | 3 (woken Drones) | | | — | — | |
+| 5 | 0 | — | — | — | — | |
 | 7 | | | | | | |
 
 ### B2. Woe economy
@@ -56,14 +56,14 @@ Fill in one row per conflict.
 | Complication buyoffs (minor/moderate/major) | | |
 | Escalation | | |
 | Cypher over-limit | | |
-| Dusk / Night / Introduction | | |
+| Vesna's Introduction Woe | | |
 | **Total gained** | | |
 
 | Spend | Woe spent | Notes |
 |---|---|---|
 | Adversary bonus dice | | |
 | Specials | | Which ones? |
-| Vampire Woe spends | | Presence, Kennel, Old Door… |
+| Vampire Woe spends | | Presence, Summon the Household, Blood Reserve… |
 | GM-bought complications | | |
 | Script changes | | |
 | Danger-clock ticks | | |
@@ -78,6 +78,7 @@ Fill in one row per conflict.
 | *Guardian Machines* | 4 | | | |
 | *Clear the Intake* | 4 | | | |
 | *Dawn* | 8 | | | |
+| *The House Burns* | 6 | | | |
 | *The New Compact* | 4 | | | |
 
 ### B4. Inquiry (Module F)
@@ -119,15 +120,18 @@ Fill in one row per conflict.
 | Thirst | | | |
 | Bled and Truth 8 | | | |
 | Blood Debt penalty on Vesna | | | |
-| Pride compel | | | |
+| Weakness compel (*proud beyond reason*) | | | |
 | Presence | | | |
-| Duel of Wills outcome | | | |
-| Killing strike (Difficulty, reductions) | | | |
-| Staking | | | |
+| Duel of Wills with ordinary compromise only | | | |
+| Rated scene Conditions (*frightened villagers 2*, *thick mist 2*, *hostile crowd 2*) | | | |
+| Finishing a vampire (Standard 15 + Guard, one attempt) | | | |
+| Staking as a 3-Power Truth | | | |
+| Hard to Kill at tier 6 (Taken Out, not dead) | | | |
+| Blood Reserve | | | |
 | Charter-speech reading / composing | | | |
 | Ill Omen | | | |
-| Escalation | | | |
-| Siege Until Dawn and the Dawn clock | | | |
+| Escalation (per item; +1 on declaring a risky action) | | | |
+| Siege Until Dawn with racing *Dawn* / *The House Burns* clocks | | | |
 
 ### B7. Rulings log
 
@@ -135,7 +139,7 @@ Write down every ruling you made where the text was silent, unclear or contradic
 
 | # | Scene | Situation | Rule consulted | Ruling made | Time lost |
 |---|---|---|---|---|---|
-| 1 | 4 | Mist grenade: third Power with no listed Effect | Module A.1; Core outcomes (unspent Power → Weal) | | |
+| 1 | | | | | |
 | 2 | | | | | |
 | 3 | | | | | |
 | 4 | | | | | |
@@ -146,15 +150,17 @@ Write down every ruling you made where the text was silent, unclear or contradic
 
 ### B8. Known text issues to check
 
-The draft found these while preparing the adventure. Note whether each caused trouble in play.
+Checked against `main` after the Frontier rules pass (PR #92). The Pride cost, the "Success at a Cost" staking wording and the transfusion-kit roll bonus are fixed on `main`. Note whether each remaining item caused trouble in play.
 
 | # | Location | Issue | Caused trouble? |
 |---|---|---|---|
-| 1 | Frontier Rules §5.3 (Pride) | Cost is written as "1 Tychē Point or 1 Momentum". Momentum is a retired working name; core uses Weal. | |
-| 2 | Setting book, Terminology table | Lists Momentum → *Fortune* as the house name, but the core uses *Weal*. | |
-| 3 | Frontier Rules §8.1 (Staking) | Says "Success or Success at a Cost". Core outcomes use *Success with Complication*. | |
-| 4 | Frontier Rules §8.3 (Transfusion kit) | Gives "+1 on Medicine against Bled", a roll bonus from gear. Core tags supply Power, not roll modifiers. | |
-| 5 | Adversaries §5 | Legacy P table stops at 5 players. This adventure extrapolates P = 14 for 6. | |
+| 1 | Setting book, Terminology table | Still lists Momentum → *Fortune* as the house name; the core uses *Weal*. | |
+| 2 | Frontier Focuses, Hunter (`tod-focuses-hunter.typ`) | An ability grants "+1 Fortune". Should this be +1 Weal? | |
+| 3 | ToD character sheet (`2d12-character-sheet-v2.typ`) | Still uses the old roll-under outcomes ("Success at a Cost", "Miss by 1–3") and *Momentum*. | |
+| 4 | Adversaries §5 | Legacy P table stops at 5 players. This adventure extrapolates P = 14 for 6. | |
+| 5 | Frontier Rules §4.1, §11 | The Dawn clock and Siege Until Dawn give no tick rate or conflict-ending result. Scene 7a uses a scenario ruling (racing clocks). | |
+| 6 | Frontier Rules §11 | Duel of Wills and Estate Assault lost their special rules. Did ordinary compromise carry the scene? | |
+| 7 | Frontier Rules §14 | Summon the Household covers retainers, donors and dependants. With Kennel and Guardians gone, there's no spend for a vampire's beasts or guardians. | |
 
 ### B9. Playtest Value rules
 

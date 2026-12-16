@@ -1,6 +1,6 @@
 #import "tod-common.typ" : *
 == 9. Household Focuses
-=== 18. Once Served a Household
+=== 15. Once Served a Household
 #quote(block: true)[
 You were a household servant, a steward, a chosen companion, or a vampire's ward. You got out. The house hasn't forgotten.
 ]
@@ -58,7 +58,7 @@ You were a household servant, a steward, a chosen companion, or a vampire's ward
   , kind: table
   )
 
-=== 19. Loves What It Should Hate
+=== 16. Loves What It Should Hate
 #quote(block: true)[
 A vampire, a dhampir, a retainer, a monster. You love them anyway, and both worlds will make you pay for it.
 ]

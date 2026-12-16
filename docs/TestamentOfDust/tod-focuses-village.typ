@@ -1,6 +1,6 @@
 #import "tod-common.typ" : *
 == 7. Village Focuses
-=== 13. Holds the Line Until Dawn
+=== 11. Holds the Line Until Dawn
 #quote(block: true)[
 All you have to do is survive the night. You've done it before.
 ]
@@ -58,7 +58,7 @@ All you have to do is survive the night. You've done it before.
   , kind: table
   )
 
-=== 14. Forges Weapons Against the Night
+=== 12. Forges Weapons Against the Night
 #quote(block: true)[
 Stakes that don't splinter, bolts that fly true, blades that can cut a vampire's neck. Every Hunter in the region knows your mark.
 ]

@@ -116,7 +116,7 @@ A Hunter is a professional. You take the job, you finish it, and you get paid.
   , kind: table
   )
 
-=== 6. Seeks Revenge on a Vampire
+=== 5. Seeks Revenge on a Vampire
 #quote(block: true)[
 A vampire took your family, your village, or your life as it was. You'll find it, and you'll end it.
 ]

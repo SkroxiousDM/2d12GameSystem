@@ -1,6 +1,6 @@
 #import "tod-common.typ" : *
 == 8. Frontier Focuses
-=== 16. Leaves No Name Behind
+=== 13. Leaves No Name Behind
 #quote(block: true)[
 You ride in, do what needs doing, and ride out. People remember the stranger, not the name.
 ]
@@ -58,7 +58,7 @@ You ride in, do what needs doing, and ride out. People remember the stranger, no
   , kind: table
   )
 
-=== 17. Rides With Family
+=== 14. Rides With Family
 #quote(block: true)[
 Brothers, sisters, cousins: a Hunter clan that rides together, fights together, and splits every bounty.
 ]

@@ -1,6 +1,6 @@
 #import "tod-common.typ" : *
 == 6. Occult Focuses
-=== 10. Sends the Mind Abroad ◈
+=== 9. Sends the Mind Abroad ◈
 #quote(block: true)[
 A sliver of old-work sits behind your ear. A teacher set it there, or a household surgeon, or you woke with it. When you close your eyes, your mind slips into whatever old works still run around you: the glass eyes in estate walls, the door that remembers every hand, the speaker in the chapel roof. Folk call it walking abroad.
 ]
@@ -60,7 +60,7 @@ A sliver of old-work sits behind your ear. A teacher set it there, or a househol
   , kind: table
   )
 
-=== 11. Keeps the Old Faith
+=== 10. Keeps the Old Faith
 #quote(block: true)[
 Crosses don't burn anything, whatever the stories say. But the rites are older than anyone can explain, the faithful stand together, and some vampires still believe. You keep the old ways anyway.
 ]

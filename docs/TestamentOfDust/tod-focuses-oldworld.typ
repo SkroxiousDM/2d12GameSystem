@@ -1,6 +1,6 @@
 #import "tod-common.typ" : *
 == 5. Old-World Focuses
-=== 7. Bears an Old-World Relic ◈
+=== 6. Bears an Old-World Relic ◈
 #quote(block: true)[
 You carry a piece of the old world's power: a sword that cuts anything, a pendant that opens one family's doors, a gauntlet that hums when old-world works are near.
 ]
@@ -58,7 +58,7 @@ You carry a piece of the old world's power: a sword that cuts anything, a pendan
   , kind: table
   )
 
-=== 8. Plunders the Old Estates
+=== 7. Plunders the Old Estates
 #quote(block: true)[
 Every abandoned estate holds treasure, machines, and traps. You go in for the first, use the second, and survive the third.
 ]
@@ -116,7 +116,7 @@ Every abandoned estate holds treasure, machines, and traps. You go in for the fi
   , kind: table
   )
 
-=== 9. Carries a Passenger ◈
+=== 8. Carries a Passenger ◈
 #quote(block: true)[
 A voice rides with you, through a relic at your ear, a grille in a buckle, a speaker no bigger than a coin. It speaks from an old-world site somewhere behind you: a shrine, an archive, a buried hospital. It says it was a person before the fall. It is rude, curious and out of date, and it has saved your life more than once.
 ]

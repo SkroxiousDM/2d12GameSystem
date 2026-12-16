@@ -2,7 +2,7 @@
 // =====================================================================
 //  CHAPTER — FRONTIER FOCUSES
 // =====================================================================
-#chapter("Frontier Focuses", [Twenty Focuses steeped in the Frontier: afflicted blood, bounties, relics and ruins, the old faith, villages holding the line until dawn, and the people who love what they should hate.], epigraph: [Dhampirs enter play here, through Carries Her Mother\'s Blood.])
+#chapter("Frontier Focuses", [Sixteen Focuses steeped in the Frontier: afflicted blood, bounties, relics and ruins, the old faith, villages holding the line until dawn, and the people who love what they should hate.], epigraph: [Dhampirs enter play here, through Carries Her Mother\'s Blood.])
 
 == 1. Focus Rules
 Focus rules are unchanged from #emph[Generic Focuses] §1:
@@ -38,22 +38,18 @@ Focus rules are unchanged from #emph[Generic Focuses] §1:
     [2], [Was Kept and Got Out], [Bloodline], [Any], [◈],
     [3], [Hunts the Kept], [Hunter], [Sellsword, Stalker, Cyborg Hunter], [],
     [4], [Collects the Bounty], [Hunter], [Broker, Sellsword, Rider], [],
-    [5], [Hunts the Beasts of the Frontier], [Hunter], [Rider, Mutant, Sellsword], [],
-    [6], [Seeks Revenge on a Vampire], [Hunter], [Any], [],
-    [7], [Bears an Old-World Relic], [Old-World], [Occultist, Stalker, Cyborg Hunter], [◈],
-    [8], [Plunders the Old Estates], [Old-World], [Stalker, Occultist, Broker], [],
-    [9], [Carries a Passenger], [Old-World], [Any], [◈],
-    [10], [Sends the Mind Abroad], [Occult], [Occultist, Frontier Doctor], [◈],
-    [11], [Keeps the Old Faith], [Occult], [Warden, Frontier Doctor, Sellsword], [],
-    [12], [Heals the Bled], [Village], [Frontier Doctor, Occultist], [],
-    [13], [Holds the Line Until Dawn], [Village], [Warden, Sellsword, Cyborg Hunter], [],
-    [14], [Forges Weapons Against the Night], [Village], [Warden, Cyborg Hunter, Stalker], [],
-    [15], [Rides a Cyborg Horse], [Frontier], [Rider, Sellsword, Broker], [],
-    [16], [Leaves No Name Behind], [Frontier], [Any], [],
-    [17], [Rides With Family], [Frontier], [Any], [],
-    [18], [Once Served a Household], [Households], [Broker, Stalker, Frontier Doctor], [],
-    [19], [Reads the Ruins of History], [Households], [Frontier Doctor, Occultist, Broker], [],
-    [20], [Loves What It Should Hate], [Households], [Any], [],
+    [5], [Seeks Revenge on a Vampire], [Hunter], [Any], [],
+    [6], [Bears an Old-World Relic], [Old-World], [Occultist, Stalker, Cyborg Hunter], [◈],
+    [7], [Plunders the Old Estates], [Old-World], [Stalker, Occultist, Broker], [],
+    [8], [Carries a Passenger], [Old-World], [Any], [◈],
+    [9], [Sends the Mind Abroad], [Occult], [Occultist, Frontier Doctor], [◈],
+    [10], [Keeps the Old Faith], [Occult], [Frontier Doctor, Sellsword, Occultist], [],
+    [11], [Holds the Line Until Dawn], [Village], [Sellsword, Cyborg Hunter, Rider], [],
+    [12], [Forges Weapons Against the Night], [Village], [Sellsword, Cyborg Hunter, Stalker], [],
+    [13], [Leaves No Name Behind], [Frontier], [Any], [],
+    [14], [Rides With Family], [Frontier], [Any], [],
+    [15], [Once Served a Household], [Households], [Broker, Stalker, Frontier Doctor], [],
+    [16], [Loves What It Should Hate], [Households], [Any], [],
   )]
   , kind: table
   )

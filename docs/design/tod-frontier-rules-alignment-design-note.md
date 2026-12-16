@@ -2,7 +2,7 @@
 
 Status: draft for review, 2026-12-15. Branch: `refactor/tod-frontier-rules-pass`. Issue: #88. Not built.
 
-This note is open. The Frontier Rules, Descriptors, Playbooks, Focuses and Quick Reference passes are recorded below. A Typst build and layout check, and the pull request, are still to do.
+This note is open. The Frontier Rules, Descriptors, Playbooks, Focuses, Quick Reference and Cross-reference passes are recorded below. A Typst build and layout check, and the pull request, are still to do.
 
 It merges these notes, which are removed in the same pass: `tod-frontier-rules-pass-notes.md`, `tod-frontier-rules-citation-check.md`, `tod-frontier-rules-condition-conversion.md`, `tod-frontier-rules-queries-resolved.md` and `tod-frontier-rules-finishing-treatment-check.md` (all in `docs/design/Rules Audit/simplicity-flow/`).
 
@@ -12,7 +12,7 @@ Align the setting book with the current core rulebook so it states only what the
 
 ## Frontier Rules pass
 
-Scope: `docs/TestamentOfDust/tod-setting-rules.typ` and `tod-setting-rules-8.typ`. `tod-setting-rules-15-design-notes.typ` is untouched.
+Scope: `docs/TestamentOfDust/tod-setting-rules.typ` and `tod-setting-rules-8.typ`. `tod-setting-rules-15-design-notes.typ` was untouched in this pass; the Cross-reference pass edited it.
 
 ### Decisions
 
@@ -102,25 +102,25 @@ Checked 2026-12-12, 2026-12-13 and 2026-12-14.
 - Location: other Testament of Dust chapters.
 - Type: reference
 - Problem: other chapters may still cite the old Truth names and effects, such as a Mist grenade at Tier 3 or the old Sidearm tags.
-- Decision needed: none now. Handle in later passes.
+- Decision: partly resolved. The Cross-reference pass read the adversaries file and the Frontier Rules design notes and found none. The character sheet page was not edited (see Cross-reference pass).
 
 #### Editorial query: Grind hardships
 - Location: other Testament of Dust chapters.
 - Type: terminology
 - Problem: Module B renamed Grind "conditions" to "hardships" and notes Testament of Dust isn't updated. Frontier Rules §12 uses only "Grind clocks", but other chapters may say "conditions".
-- Decision needed: none. Check in later passes.
+- Decision: partly resolved. The adversaries file, the Frontier Rules design notes and the character sheet page don't use it. The playbook, Descriptor and common files were not re-read in the Cross-reference pass.
 
 #### Editorial query: Renumbered sections
 - Location: Frontier Rules §10 and other chapters.
 - Type: reference
 - Problem: §10 is now 10.1 Contract Sheet, 10.2 Charter-Speech and 10.3 Ill Omens. Other chapters, the skill table and the Quick Reference cite §10.5 and old §5.2, §7.1, §8.1 and §14 content.
-- Decision: partly resolved. The Quick Reference appendix now cites the current sections (Quick Reference pass). Other chapters were not searched.
+- Decision: partly resolved. The Quick Reference appendix and the Frontier Rules design notes now cite the current sections. The character sheet page was not edited.
 
 #### Editorial query: Status notation
 - Location: whole book.
 - Type: notation
 - Problem: this pass uses signed notation, for example *shaken −2*. Other chapters still use the old form.
-- Decision needed: none. The setting book's introduction and the Quick Reference appendix now use signed notation. Check the remaining chapters in later passes.
+- Decision: partly resolved. The introduction, the Quick Reference appendix and the adversaries file now use signed notation. The character sheet page still uses the old form.
 
 ### Checks
 
@@ -231,7 +231,7 @@ Scope: `docs/TestamentOfDust/tod-playbooks.typ`, the eight playbook files `tod-p
 - Location: Focuses, Quick Reference and other chapters.
 - Type: reference
 - Problem: other chapters may cite cut abilities, "Momentum" (house name Fortune), or killing-strike wording.
-- Decision: partly resolved. The Focuses pass fixed the Focus files, and the Quick Reference pass removed the killing-strike wording from the appendix. Other chapters were not searched.
+- Decision: partly resolved. The Focuses pass fixed the Focus files, the Quick Reference pass removed the killing-strike wording from the appendix, and the Cross-reference pass removed it from the adversaries file and the Frontier Rules design notes. The character sheet page was not edited.
 
 #### Editorial query: Warden still named in other files
 - Location: the character-sheet page's playbook grid.
@@ -316,7 +316,7 @@ Done: read all seven category files and the index before and after the edits; re
 
 ## Quick Reference pass
 
-Scope: the introduction and the Frontier Quick Reference appendix in `docs/TestamentOfDust/testament-of-dust-v2-setting-book.typ`. Commit `6c9a136`.
+Scope: the introduction and the Frontier Quick Reference appendix in `docs/TestamentOfDust/testament-of-dust-v2-setting-book.typ`. Commits `6c9a136` and `06380c1`.
 
 ### Decisions
 
@@ -327,7 +327,7 @@ Scope: the introduction and the Frontier Quick Reference appendix in `docs/Testa
 | Destroying a vampire | "Restricted Staking Equivalence" is replaced by a short section: *staked* costs 3 Power and isn't a killing method; a finish needs lethal stakes and a killing method; one roll against Standard 15 + Guard; a failure leaves the vampire alive with no retry. | Frontier Rules §5.2, §8.1; Core Rules §10.12. |
 | Woe spends | The nine-row table is cut to Presence (1), Summon the Household (1 per minion, 3 for a significant NPC), Uncanny Speed (1) and Blood Reserve (3), each with a short effect. | Frontier Rules §14. |
 | Frontier Skills | Kept as written. | Frontier Rules §3. |
-| Introduction | The contents table says 16 setting Focuses. The notation example reads *wounded −2*. | Focuses pass; signed status notation. |
+| Introduction | The contents table says 16 setting Focuses. The notation example reads *wounded −2*. The appendix row in the contents table now names Sun-Sick and destroying a vampire. | Focuses pass; signed status notation. |
 
 ### Citations verified
 
@@ -353,19 +353,71 @@ Checked 2026-12-15 against the branch.
 #### Editorial query: Appendix contents row
 - Location: the contents table in the introduction.
 - Type: wording
-- Problem: the appendix row says "Day and night, Frontier skills and vampire Woe spends at a glance". It doesn't mention the Sun-Sick and Destroying a Vampire sections.
-- Decision needed: whether to reword the row.
+- Problem: the appendix row didn't mention the Sun-Sick and Destroying a Vampire sections.
+- Decision: resolved. The row now reads "Day and night, Sun-Sick, destroying a vampire, Frontier skills and vampire Woe spends at a glance" (commit `06380c1`).
 
 #### Editorial query: Cross-references in other chapters
 - Location: other Testament of Dust chapters and the character sheet.
 - Type: reference
-- Problem: other chapters may still cite the old section numbers, Truth names, status notation, Grind "conditions" or killing-strike wording. These were not searched.
-- Decision needed: none now. A full cross-reference search is a separate task.
+- Problem: other chapters may still cite the old section numbers, Truth names, status notation, Grind "conditions" or killing-strike wording.
+- Decision: partly resolved. See the Cross-reference pass.
 
 ### Checks
 
-Done: read the full setting book file, Frontier Rules §1 to §8 and §14 as pushed, and the resulting file after the push. Not done: Typst build and layout check, including the appendix tables, and a cross-reference search of the other chapters.
+Done: read the full setting book file, Frontier Rules §1 to §8 and §14 as pushed, and the resulting file after the push. Not done: Typst build and layout check, including the appendix tables.
+
+## Cross-reference pass
+
+Scope: `tod-adversaries.typ` (§16), `tod-setting-rules-15-design-notes.typ` (§15) and a read of `tod-character-sheet-page.typ`. The adversaries file reaches the book through the design notes file. The character sheet is out of scope for this branch.
+
+### Decisions
+
+| Area | Decision | Basis |
+|---|---|---|
+| Vampire construction (§16.1) | The Grit column and "Grit already includes the bonus" are removed. Grit, Guard, Shrugs, ratings, Roles and Special limits come from the core Rank table. The table keeps tag counts, starting Disposition bonus and introduction Woe. The bonus is added to starting shared Disposition on top of Grit. | Frontier Rules §5.1; core Rank table. Author ruling (option a). |
+| Kind package (§16.2) | Hard to Kill, Blood Debt, the killing-strike bullet and the Pride bullet are rewritten to point to Frontier Rules §5.2, §5.4, §7.1 and §8.1 and to Core Rules §6.3, §6.4 and §10.12. The Woe spends bullet lists the four §14 spends. The Specials table is unchanged except *bled −2* notation. | Frontier Rules §5 to §14. Author ruling. |
+| Frontier Rules design notes (§15) | The Hard to Kill bullet names the finishing procedure; the Bled bullet follows core harm rules instead of "tier 6 is death"; charter-speech cites §10.2. | Frontier Rules §5.2, §6, §10.2. |
+| Character sheet page | Left out of this branch. | Author ruling. |
+
+### Citations verified
+
+Checked 2026-12-15 against `main`.
+
+| Citation | Where used | Result |
+|---|---|---|
+| Core Adversaries Rank table | §16.1 | Read. Grit 3, 5, 8, 12; Guard +0 to +3; tags 2/1, 3/1, 4/2, 5/2. The core table says not to add a setting bonus again when listed Grit includes it. |
+| Core Adversaries §7.1, §7.2 (Last Stand, Fail-safe) | §16 intro | Verified. |
+| Core Adversaries §7.3 (Deferred Special Injuries) | §16 intro, *Feed* | Verified. Applies to Specials that explicitly refer to it. |
+
+### What to watch in playtest
+
+- Vampire tag counts (3/1, 4/1, 5/2, 5/2) are one more power tag than core at Minor, Established and Great. They match Frontier Rules §5.3 (3 to 5 power tags). Check that they don't overstate vampires.
+- Starting Disposition bonus is now explicitly additional to core Grit. Check encounter budgets, since the core budget counts Threat as Grit only.
+
+### Open queries
+
+#### Editorial query: Character sheet page
+- Location: `tod-character-sheet-page.typ`.
+- Type: reference
+- Problem: the page still names Warden, carries the old Sun-Sick procedure, the "Restricted Staking Equivalence" block, Dusk +2 Woe and Night +1 Woe, the old Bled tier table and old notation (*Bled-1*).
+- Decision needed: none now. Left out of this branch. Fix in a separate pass.
+
+#### Editorial query: Files not re-read
+- Location: `tod-playbooks.typ`, `tod-descriptors.typ`, `tod-common.typ`, `2d12-character-sheet-v2.typ`.
+- Type: reference
+- Problem: these were not re-read in the Cross-reference pass. The playbook and Descriptor files were checked in their own passes.
+- Decision needed: none now.
+
+#### Editorial query: Vampire tag counts
+- Location: `tod-adversaries.typ` §16.1.
+- Type: design
+- Problem: vampire tag counts exceed the core Rank table at three Ranks.
+- Decision needed: keep (matches Frontier Rules §5.3), or use core counts.
+
+### Checks
+
+Done: read `tod-adversaries.typ`, `tod-setting-rules-15-design-notes.typ` and `tod-character-sheet-page.typ` on the branch, and the core Adversaries chapter (card, Rank table, Kind packages, §6 and §7). Not done: Typst build and layout check, and a search of the files listed under "Files not re-read".
 
 ## Later passes
 
-None planned. Remaining work: the Typst build and layout check, the cross-reference search and the pull request.
+None planned. Remaining work: the Typst build and layout check, and the pull request.

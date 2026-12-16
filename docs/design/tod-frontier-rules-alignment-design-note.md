@@ -2,7 +2,7 @@
 
 Status: draft for review, 2026-12-14. Branch: `refactor/tod-frontier-rules-pass`. Issue: #88. Not built.
 
-This note is open. The Frontier Rules, Descriptors and Playbooks passes are recorded below. Later passes (Focuses, Quick Reference) add their own sections.
+This note is open. The Frontier Rules, Descriptors, Playbooks and Focuses passes are recorded below. A later pass (Quick Reference) adds its own section.
 
 It merges these notes, which are removed in the same pass: `tod-frontier-rules-pass-notes.md`, `tod-frontier-rules-citation-check.md`, `tod-frontier-rules-condition-conversion.md`, `tod-frontier-rules-queries-resolved.md` and `tod-frontier-rules-finishing-treatment-check.md` (all in `docs/design/Rules Audit/simplicity-flow/`).
 
@@ -175,7 +175,7 @@ The cut Descriptors have generic equivalents. This is guidance, not a rule.
 - Location: Focuses, Playbooks, Quick Reference and other chapters.
 - Type: reference
 - Problem: the old Hidden Truths section named *Carries Her Mother's Blood*, *Was Kept and Got Out* and *Once Served a Household* as candidates. Other chapters may also cite Hidden Truths, the cut Descriptors or the old power and weakness wording. The code search index returned only the old Descriptors file, so these weren't confirmed.
-- Decision needed: none now. Check in the Playbooks, Focuses and Quick Reference passes.
+- Decision needed: none now. The Focuses pass found no other Focus file citing Hidden Truths. Check the Playbooks and Quick Reference passes.
 
 ### Checks
 
@@ -190,7 +190,7 @@ Scope: `docs/TestamentOfDust/tod-playbooks.typ`, the eight playbook files `tod-p
 | Area | Decision | Basis |
 |---|---|---|
 | Playbook model | Hybrid reskins. The six Frontier names stay (Sellsword, Stalker, Frontier Doctor, Broker, Rider, Occultist). Each entry names the generic playbook's special abilities it uses (Generic Playbooks §3 to §8) and writes out only the setting abilities that replace a generic one. | Acheron scale; Generic Playbooks §1.2 for ability limits. Author ruling. |
-| Setting abilities | Guideline: at most one per reskin. Rider's mount counts as its own vehicle for *At the Helm*. Broker, Occultist and the others each replace one generic ability. The Frontier Doctor replaces three (see Open queries). | Author ruling for the guideline. |
+| Setting abilities | Guideline: at most one per reskin. Rider's mount counts as its own vehicle for *At the Helm*. Broker, Occultist and the others each replace one generic ability. The Frontier Doctor replaces three (author-approved exception; see Open queries). | Author ruling for the guideline. |
 | Format | Tags and abilities use the core format. A shared `ability` helper in `tod-common.typ` lays out Trigger, Cost, Benefit and Limit. | Core four-field ability format. Author ruling. |
 | Mutant and Cyborg Hunter | Kept and converted to core format, with every ability written out. Approved exceptions: *Living Weapon* raises one tag to +3, and a new Cyborg capstone, *More Machine Than Man*, replaces the old tier-5 cap. | Author ruling. |
 | Warden | Cut. The file `tod-playbooks-warden.typ` is deleted. The playbooks count falls from nine to eight. | Author ruling. |
@@ -219,7 +219,7 @@ Scope: `docs/TestamentOfDust/tod-playbooks.typ`, the eight playbook files `tod-p
 - Location: `tod-playbooks-frontier-doctor.typ`, §3.1.
 - Type: design
 - Problem: the Doctor replaces three generic abilities (*Treat the Bled* for Decipher, *★ Serum* for *★ Connect the Dots*, *The Blood Bank* for the Master of the Field capstone). This exceeds the one-per-reskin guideline.
-- Decision needed: keep all three, or cut to one.
+- Decision: resolved. Keep all three. Author-approved exception to the one-setting-ability guideline. Watch it in playtest (see above).
 
 #### Editorial query: Reconstructed helper lines
 - Location: `tod-common.typ`, `ability` helper.
@@ -231,13 +231,13 @@ Scope: `docs/TestamentOfDust/tod-playbooks.typ`, the eight playbook files `tod-p
 - Location: Focuses, Quick Reference and other chapters.
 - Type: reference
 - Problem: other chapters may cite cut abilities, "Momentum" (house name Fortune), or killing-strike wording.
-- Decision needed: none now. Check in the Focuses and Quick Reference passes.
+- Decision needed: none now. The Focuses pass fixed the Focus files. Check the Quick Reference pass.
 
 #### Editorial query: Warden still named in other files
-- Location: `tod-focuses.typ` (three Focus suggestions: *Keeps the Old Faith*, *Holds the Line Until Dawn*, *Forges Weapons Against the Night*), and the character-sheet page's playbook grid.
+- Location: the character-sheet page's playbook grid.
 - Type: reference
-- Problem: these still name Warden.
-- Decision needed: Focuses pass for the Focus rows. The character sheet is out of scope.
+- Problem: the grid still names Warden. The three Focus suggestions in `tod-focuses.typ` were fixed in the Focuses pass (Sellsword replaces Warden).
+- Decision needed: none. The character sheet is out of scope.
 
 #### Editorial query: Stale Quick Reference
 - Location: setting book appendix.
@@ -255,6 +255,64 @@ Scope: `docs/TestamentOfDust/tod-playbooks.typ`, the eight playbook files `tod-p
 
 Done: read the old and new playbook files, the generic playbooks and the Frontier Doctor file as pushed. Not done: Typst build and layout check, and a full cross-reference check of the other chapters.
 
+## Focuses pass
+
+Scope: `docs/TestamentOfDust/tod-focuses.typ` and the seven category files `tod-focuses-bloodline.typ`, `-hunter.typ`, `-oldworld.typ`, `-occult.typ`, `-village.typ`, `-frontier.typ` and `-household.typ`. The Focus count falls from 20 to 16. The character sheet is out of scope.
+
+### Decisions
+
+| Area | Decision | Basis |
+|---|---|---|
+| Format | Core Focus format: a PC link, two double-sided tags with Power and Compel text, and four-field abilities (Trigger, Cost, Benefit, Limit) through the `ability` helper. Focus rules are unchanged from Generic Focuses §1. | Author ruling. |
+| Cuts | Four Focuses: *Hunts the Beasts of the Frontier*, *Heals the Bled*, *Rides a Cyborg Horse* and *Reads the Ruins of History*. Each mostly duplicates a generic Focus or a playbook ability. The cyborg horse stays as §8.3 gear and can be a Signature Vehicle. | Author ruling; Acheron scale. |
+| Bloodline | Both Focuses kept. The *Knows How They Die* option and three dhampir table options are cut. *Rare blood* and *Costly blood* are kept as a note. *Household Ways*' bonus die moved into tag Power. *Awaken the Blood* stays at +2 dice. Compel choices stay in the tag text. | Author ruling. |
+| *Mother's Blood* | Restores Sōma on a Second or Third rest out of direct sunlight, and restores nothing while *Hungry & Thirsty* applies. | Core Rules §6.5; Module B. Author ruling. |
+| Hunter | *Stake and Finish* replaces *Killing Mastery*: a staked vampire counts as having a killing method (an exception to Frontier Rules §8.1). *Prepared Ground* reduces a trap Create by 1, minimum 1. *Beat the Competition* is an Advance that removes an extra segment from a rival's project clock. *Nothing Held Back* burns a tag for +2 Power instead of +1. | Author ruling. |
+| Old-World | All three kept. *Talk You Through It* costs 1 Check. *Carries a Passenger* keeps both the relay range and the open-sky d12 rule. | Author ruling. |
+| Occult | Both kept. *Sworn Truce* replaces *Faith Unbroken*. *Feedback* costs 1 Pneuma. In *Take the Hand* the machine takes harm normally and the user pays Pneuma each exchange they hold it. *Holy Symbol* creates the personal status *warded +X* against one believing vampire. | Author ruling. |
+| Village | *Heals the Bled* cut. *Old-World Steel* has free attunement. *Field Armourer* keeps its once-per-mission armour absorption. | Author ruling. |
+| Frontier | *The Stranger's Look* lets you use Sōma for Intimidate Effort, because Intimidate is already a Pneuma skill. | Author ruling. |
+| Household | *Reads the Ruins of History* cut. *Once Served a Household* kept despite overlapping *Was Kept and Got Out*. *Bridge Between Worlds* costs 2 Power. | Author ruling. |
+| Index | Focuses numbered 1 to 16. The Suits column uses Sellsword where it named the Warden. | Author ruling; Warden deleted. |
+
+### Citations verified
+
+| Citation | Where used | Result |
+|---|---|---|
+| Frontier Rules §3 (skill table) | *The Stranger's Look* | Verified. Intimidate is a Pneuma skill. |
+| Frontier Rules §11 (setting conflict types) | *Turn the Bond* | Verified. Duel of Wills is a setting conflict type; Deceive is its Feint skill. |
+| Frontier Rules §7.1 (Sun-Sick) | *Mother's Blood* | Verified. Healing abilities don't work while Sun-Sick is at tier 1 or higher. |
+| Frontier Rules §8.1 (killing methods) | Hunter and Household abilities | Verified. The base upgrade is 3 Power; *Find the Killing Way* costs 2, *The Master's Secrets* 1. |
+| Frontier Rules §10.1 (contracts) | *Beat the Competition* | Verified. Rival crews use E.10, or C.5 without Module E. |
+| Module C.5 and Module E.10 | *Beat the Competition* | Verified. PC actions tick faction clocks forward or back with Advance. |
+| Core Rules §6.5 (rests) | *Mother's Blood* | Verified. First to Fourth rests; Second and Third are the short rests, as the generic *Regeneration* uses them. |
+| Module B (Hungry & Thirsty) | *Mother's Blood* | Verified. First to Third rests restore nothing under the condition. |
+| Core Rules §5 (Effects) | *Feedback*, Create prices | Verified. Attack buys a status at 1 Power per tier. In a scripted conflict it buys only what the conflict rules permit, so *Feedback* states the explicit permission. |
+| Adept *Ward* (chapter 5.8) | *Holy Symbol* | Verified. Same *warded +X* mechanics (never a roll modifier, drops by 1, ends at 0). The Focus is narrower: one believing vampire's supernatural harm. |
+
+### What to watch in playtest
+
+- *Shared Spirit* adds +1 Disposition per kin, so it could scale with a large clan.
+- *Field Armourer* absorbs a tier-4+ hit once per mission.
+- *Mother's Blood* gives nothing under *Hungry & Thirsty*. Check that it isn't dead during journeys.
+- *Feedback* inflicts mental statuses on vampires. Core has no vampire immunity to them, so this is a setting choice.
+- *Talk You Through It* and *Hunter's Smith* cost a Module B.4 Check, and *Old-World Steel* uses an 8-segment downtime clock and Module A.2. They do little if those modules aren't in play.
+- The Passenger needs something it wants brought to it in the Players' Turn. Check that this upkeep doesn't become a chore.
+- *Beat the Competition* needs rival crews modelled as factions with project clocks.
+- A PC with both *Holy Symbol* and the Adept's *Ward* shares one *warded* track.
+
+### Open queries
+
+#### Editorial query: Generic Focus names
+- Location: `tod-focuses.typ`, §1.
+- Type: reference
+- Problem: §1 says to use the setting Focuses "in place of *Hunts the Things in the Dark* and *Is More Than Human*" and cites "the 24 Focuses" in Generic Focuses. Those names and that count weren't re-checked after the generic pass.
+- Decision needed: none. Check against Generic Focuses.
+
+### Checks
+
+Done: read all seven category files and the index before and after the edits; read Frontier Rules §3 to §14, Core Rules §5 (Effects), Modules B, C.5 and E.10, and the Adept chapter. Not done: Typst build and layout check, and the Generic Focus names above.
+
 ## Later passes
 
-Add a section here for each pass: Focuses, Quick Reference.
+Add a section here for the Quick Reference pass.

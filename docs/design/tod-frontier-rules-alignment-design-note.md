@@ -1,8 +1,8 @@
 # Testament of Dust: alignment with the core rulebook
 
-Status: draft for review, 2026-12-14. Branch: `refactor/tod-frontier-rules-pass`. Issue: #88. Not built.
+Status: draft for review, 2026-12-15. Branch: `refactor/tod-frontier-rules-pass`. Issue: #88. Not built.
 
-This note is open. The Frontier Rules, Descriptors, Playbooks and Focuses passes are recorded below. A later pass (Quick Reference) adds its own section.
+This note is open. The Frontier Rules, Descriptors, Playbooks, Focuses and Quick Reference passes are recorded below. A Typst build and layout check, and the pull request, are still to do.
 
 It merges these notes, which are removed in the same pass: `tod-frontier-rules-pass-notes.md`, `tod-frontier-rules-citation-check.md`, `tod-frontier-rules-condition-conversion.md`, `tod-frontier-rules-queries-resolved.md` and `tod-frontier-rules-finishing-treatment-check.md` (all in `docs/design/Rules Audit/simplicity-flow/`).
 
@@ -114,13 +114,13 @@ Checked 2026-12-12, 2026-12-13 and 2026-12-14.
 - Location: Frontier Rules §10 and other chapters.
 - Type: reference
 - Problem: §10 is now 10.1 Contract Sheet, 10.2 Charter-Speech and 10.3 Ill Omens. Other chapters, the skill table and the Quick Reference cite §10.5 and old §5.2, §7.1, §8.1 and §14 content.
-- Decision needed: fix in the Playbook, Focus and Quick Reference passes.
+- Decision: partly resolved. The Quick Reference appendix now cites the current sections (Quick Reference pass). Other chapters were not searched.
 
 #### Editorial query: Status notation
 - Location: whole book.
 - Type: notation
 - Problem: this pass uses signed notation, for example *shaken −2*. Other chapters still use the old form.
-- Decision needed: none. Fix in later passes.
+- Decision needed: none. The setting book's introduction and the Quick Reference appendix now use signed notation. Check the remaining chapters in later passes.
 
 ### Checks
 
@@ -231,7 +231,7 @@ Scope: `docs/TestamentOfDust/tod-playbooks.typ`, the eight playbook files `tod-p
 - Location: Focuses, Quick Reference and other chapters.
 - Type: reference
 - Problem: other chapters may cite cut abilities, "Momentum" (house name Fortune), or killing-strike wording.
-- Decision needed: none now. The Focuses pass fixed the Focus files. Check the Quick Reference pass.
+- Decision: partly resolved. The Focuses pass fixed the Focus files, and the Quick Reference pass removed the killing-strike wording from the appendix. Other chapters were not searched.
 
 #### Editorial query: Warden still named in other files
 - Location: the character-sheet page's playbook grid.
@@ -242,8 +242,8 @@ Scope: `docs/TestamentOfDust/tod-playbooks.typ`, the eight playbook files `tod-p
 #### Editorial query: Stale Quick Reference
 - Location: setting book appendix.
 - Type: reference
-- Problem: the appendix still carries killing-strike, staking-equivalence, Dusk Woe and the old Woe-spend list.
-- Decision needed: none. Fix in the Quick Reference pass.
+- Problem: the appendix still carried killing-strike, staking-equivalence, Dusk Woe and the old Woe-spend list.
+- Decision: resolved in the Quick Reference pass (commit `6c9a136`).
 
 #### Editorial query: Contents commit message
 - Location: commit `b70ee40`.
@@ -314,6 +314,58 @@ Scope: `docs/TestamentOfDust/tod-focuses.typ` and the seven category files `tod-
 
 Done: read all seven category files and the index before and after the edits; read Frontier Rules §3 to §14, Core Rules §5 (Effects), Modules B, C.5 and E.10, the Adept chapter, and Generic Focuses §1 and §2. Not done: Typst build and layout check.
 
+## Quick Reference pass
+
+Scope: the introduction and the Frontier Quick Reference appendix in `docs/TestamentOfDust/testament-of-dust-v2-setting-book.typ`. Commit `6c9a136`.
+
+### Decisions
+
+| Area | Decision | Basis |
+|---|---|---|
+| Day and Night | Dusk and Night no longer give automatic Woe. Dusk and Dawn are one scene each. Night points to the §14 vampire Woe spends. Dawn keeps the end-of-scene *Sun-Sick* tier 2. | Frontier Rules §4; Frontier Rules pass ruling on Woe gains. |
+| Sun-Sick | The long procedure is replaced by the §7.1 gains table, the +1 Sōma Edge, the healing block, *burning −1* at tier 4, recovery and the tier-6 pointer to core. A full day in direct sun at tier 5 or higher is a killing method, not an automatic destruction. | Frontier Rules §7.1, §8.1; Core Rules §6.3, §6.4. |
+| Destroying a vampire | "Restricted Staking Equivalence" is replaced by a short section: *staked* costs 3 Power and isn't a killing method; a finish needs lethal stakes and a killing method; one roll against Standard 15 + Guard; a failure leaves the vampire alive with no retry. | Frontier Rules §5.2, §8.1; Core Rules §10.12. |
+| Woe spends | The nine-row table is cut to Presence (1), Summon the Household (1 per minion, 3 for a significant NPC), Uncanny Speed (1) and Blood Reserve (3), each with a short effect. | Frontier Rules §14. |
+| Frontier Skills | Kept as written. | Frontier Rules §3. |
+| Introduction | The contents table says 16 setting Focuses. The notation example reads *wounded −2*. | Focuses pass; signed status notation. |
+
+### Citations verified
+
+Checked 2026-12-15 against the branch.
+
+| Citation | Where used | Result |
+|---|---|---|
+| Frontier Rules §3 (skill list) | Frontier Skills table | Verified. Five renames. |
+| Frontier Rules §4 (Day and Night) | Day and Night | Verified. Dusk and Dawn are one scene; Night allows §14 spends. |
+| Frontier Rules §5.2 (Hard to Kill) | Destroying a Vampire | Verified. Finishing procedure, Standard 15 + Guard, no retry. |
+| Frontier Rules §7.1 (Sun-Sick) | Sun-Sick | Verified. Gains table, Edge, healing block, *burning −1*, recovery, full-day killing method. |
+| Frontier Rules §8.1 (killing methods) | Destroying a Vampire | Verified. *Staked* is a 3-Power Truth and not a killing method. |
+| Frontier Rules §14 (Woe spends) | Woe Spends table | Verified. Four spends, costs and effects as listed. |
+| Core Rules §10.12 | Destroying a Vampire | Verified earlier in the Frontier Rules pass. |
+
+### What to watch in playtest
+
+- The appendix gives only a short effect for each Woe spend. Check that a GM can run them from the appendix without turning to §14.
+- The appendix no longer lists a Dusk or Night Woe gain. Check that night scenes still feel dangerous (see the Frontier Rules pass).
+
+### Open queries
+
+#### Editorial query: Appendix contents row
+- Location: the contents table in the introduction.
+- Type: wording
+- Problem: the appendix row says "Day and night, Frontier skills and vampire Woe spends at a glance". It doesn't mention the Sun-Sick and Destroying a Vampire sections.
+- Decision needed: whether to reword the row.
+
+#### Editorial query: Cross-references in other chapters
+- Location: other Testament of Dust chapters and the character sheet.
+- Type: reference
+- Problem: other chapters may still cite the old section numbers, Truth names, status notation, Grind "conditions" or killing-strike wording. These were not searched.
+- Decision needed: none now. A full cross-reference search is a separate task.
+
+### Checks
+
+Done: read the full setting book file, Frontier Rules §1 to §8 and §14 as pushed, and the resulting file after the push. Not done: Typst build and layout check, including the appendix tables, and a cross-reference search of the other chapters.
+
 ## Later passes
 
-Add a section here for the Quick Reference pass.
+None planned. Remaining work: the Typst build and layout check, the cross-reference search and the pull request.

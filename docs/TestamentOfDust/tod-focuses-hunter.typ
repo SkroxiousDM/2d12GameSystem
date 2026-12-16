@@ -85,7 +85,7 @@ A Hunter is a professional. You take the job, you finish it, and you get paid.
     [1], [#strong[Professional];], [#ability(
       trigger: [A contract begins (Frontier Rules §10).],
       cost: [No additional cost.],
-      benefit: [The party gains #strong[+1 Fortune]. Ask one free Discover: "What isn't the client telling us?"],
+      benefit: [The party gains #strong[+1 Weal]. Ask one free Discover: "What isn't the client telling us?"],
       limit: [Once per contract.],
     )],
     [2a], [#strong[Beat the Competition];], [#ability(

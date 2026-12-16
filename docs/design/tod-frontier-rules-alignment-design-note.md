@@ -273,7 +273,7 @@ Scope: `docs/TestamentOfDust/tod-focuses.typ` and the seven category files `tod-
 | Village | *Heals the Bled* cut. *Old-World Steel* has free attunement. *Field Armourer* keeps its once-per-mission armour absorption. | Author ruling. |
 | Frontier | *The Stranger's Look* lets you use Sōma for Intimidate Effort, because Intimidate is already a Pneuma skill. | Author ruling. |
 | Household | *Reads the Ruins of History* cut. *Once Served a Household* kept despite overlapping *Was Kept and Got Out*. *Bridge Between Worlds* costs 2 Power. | Author ruling. |
-| Index | Focuses numbered 1 to 16. The Suits column uses Sellsword where it named the Warden. | Author ruling; Warden deleted. |
+| Index | Focuses numbered 1 to 16. The Suits column uses Sellsword where it named the Warden. The Focus Rules table lists "Tags" as two double-sided tags, and the tag-cap citation points to Generic Focuses §1.3. | Author ruling; Warden deleted; Generic Focuses §1.1 and §1.3. |
 
 ### Citations verified
 
@@ -289,6 +289,7 @@ Scope: `docs/TestamentOfDust/tod-focuses.typ` and the seven category files `tod-
 | Module B (Hungry & Thirsty) | *Mother's Blood* | Verified. First to Third rests restore nothing under the condition. |
 | Core Rules §5 (Effects) | *Feedback*, Create prices | Verified. Attack buys a status at 1 Power per tier. In a scripted conflict it buys only what the conflict rules permit, so *Feedback* states the explicit permission. |
 | Adept *Ward* (chapter 5.8) | *Holy Symbol* | Verified. Same *warded +X* mechanics (never a roll modifier, drops by 1, ends at 0). The Focus is narrower: one believing vampire's supernatural harm. |
+| Generic Focuses §1.1, §1.3 and §2 | Index table, tag-cap citation, Focus names | Verified. Focuses have two fixed double-sided tags. The tag-cap rule is in §1.3 (the old §9.2 no longer exists). The 24 Focuses and the names cited in the index exist. |
 
 ### What to watch in playtest
 
@@ -306,12 +307,12 @@ Scope: `docs/TestamentOfDust/tod-focuses.typ` and the seven category files `tod-
 #### Editorial query: Generic Focus names
 - Location: `tod-focuses.typ`, §1.
 - Type: reference
-- Problem: §1 says to use the setting Focuses "in place of *Hunts the Things in the Dark* and *Is More Than Human*" and cites "the 24 Focuses" in Generic Focuses. Those names and that count weren't re-checked after the generic pass.
-- Decision needed: none. Check against Generic Focuses.
+- Problem: §1 cited generic Focus names and a count of 24, listed Power and Weakness tags in the Focus Rules table, and cited the tag-cap rule as Generic Focuses §9.2.
+- Decision: resolved. The names and the count of 24 were checked against Generic Focuses §2. The table now lists two double-sided tags (§1.1), and the tag-cap citations point to §1.3.
 
 ### Checks
 
-Done: read all seven category files and the index before and after the edits; read Frontier Rules §3 to §14, Core Rules §5 (Effects), Modules B, C.5 and E.10, and the Adept chapter. Not done: Typst build and layout check, and the Generic Focus names above.
+Done: read all seven category files and the index before and after the edits; read Frontier Rules §3 to §14, Core Rules §5 (Effects), Modules B, C.5 and E.10, the Adept chapter, and Generic Focuses §1 and §2. Not done: Typst build and layout check.
 
 ## Later passes
 

@@ -150,7 +150,7 @@ Write down every ruling you made where the text was silent, unclear or contradic
 
 ### B8. Known text issues to check
 
-Checked against `main` after the Frontier rules pass (PR #92). The Pride cost, the "Success at a Cost" staking wording and the transfusion-kit roll bonus are fixed on `main`. *Fortune* is replaced with *Weal* in PR #94, and PR #95 rebuilds the Testament of Dust character sheet on the current rules. Note whether each remaining item caused trouble in play.
+Checked against `main` after the Frontier rules pass (PR #92) and the fixes in PR #94 and PR #95. These are fixed on `main`: the Pride cost, the "Success at a Cost" staking wording, the transfusion-kit roll bonus, *Fortune* (now *Weal*) and the outdated Testament of Dust character sheet. Note whether each remaining item caused trouble in play.
 
 | # | Location | Issue | Caused trouble? |
 |---|---|---|---|

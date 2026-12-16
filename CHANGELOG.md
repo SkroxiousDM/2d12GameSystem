@@ -6,18 +6,42 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
-### Changed — Testament of Dust: Frontier Rules aligned with the core rulebook (2026-12-13)
+### Changed — Testament of Dust: setting book aligned with the core rulebook (2026-12-15)
 
-- Testament of Dust, Frontier Rules (`docs/TestamentOfDust/tod-setting-rules.typ`, `tod-setting-rules-8.typ`): rewritten to use core tools in place of bespoke procedures, with Acheron as the benchmark for minimal setting rules. The skill renames (Ride, Old Lore, Science, Frontier, Occult) and Ill Omens are kept. The Design Notes part (`tod-setting-rules-15-design-notes.typ`) is untouched.
-- Vampires (§5): built as core adversaries with a small Vampire Kind package: starting Disposition bonus +0, +2, +4, +6 and introduction Woe 1, 3, 5, 8 for Minor, Established, Great and Paramount. Destruction is a core finishing procedure (Core Rules §10.12): lethal stakes announced beforehand, a killing method, and one roll against Standard 15 + the vampire's Guard. A failed roll gives a setting-defined complication that Woe can buy off.
-- The Bled (§6): uses core treatment (Core Rules §6.6). Bled keeps its own faster recovery intervals as a setting exception: tier 1 one night, tiers 2 to 5 one tier per day with care, tier 6 definitive care first. A transfusion with a willing donor and a kit is definitive care for life-threatening tier-6 Bled (Core Rules §6.7). The old transfusion tier-lowering effect is removed.
-- Killing methods (§8.1): the bespoke killing, staking and Bled procedures are replaced by core tools. *Staked* is a Truth created with a Maneuver for 3 Power (2 for the Truth, +1 so it outlasts the scene).
-- Scene Truths (§13) and cyphers (§9.1): numeric Truth effects become Situational Conditions at rating 2, except *false dawn* at 1. The Mist grenade creates *thick mist 2*. Ratings of 2 are one point weaker than the old +1-step effects.
-- Woe spends (§14): reduced to Presence, Summon the Household, Uncanny Speed and Blood Reserve. Summon the Household uses core reinforcement pricing: 1 Woe per minion, 3 for a significant NPC. The automatic dusk and night Woe gains are deleted.
-- Citations: Core Rules references checked against `main`. Escalation now follows Core Rules §9.3, the World Turn reference names Module E.10 or Module C.5, and the treatment references point to §6.6 and §6.7.
-- Marked for playtest: Bled recovery intervals, Condition ratings, the failed-finishing-roll complication, and the lower finishing Difficulty (Standard 15 + Guard, was Hard 18 to Divine 30).
-- Not changed: Descriptors, Playbooks, Focuses, the Quick Reference and the character sheet (later passes). Not built or rendered; CI rebuilds the PDF on `main`.
+- Whole setting book (`docs/TestamentOfDust/`): rewritten to state only what the setting adds, using core tools wherever they cover the case, with Acheron as the benchmark for minimal setting rules. The skill renames (Ride, Old Lore, Science, Frontier, Occult) and Ill Omens are kept.
+- Frontier Rules (`tod-setting-rules.typ`, `tod-setting-rules-8.typ`): vampires are core adversaries with a small Vampire Kind package: starting Disposition bonus +0, +2, +4, +6 and introduction Woe 1, 3, 5, 8 for Minor, Established, Great and Paramount. Destroying a vampire is a core finishing procedure (Core Rules §10.12): lethal stakes announced beforehand, a killing method, and one roll against Standard 15 + the vampire's Guard. A failed roll leaves the vampire alive and can't be repeated without changed circumstances. *Staked* is a Truth created with a Maneuver for 3 Power and is not a killing method.
+- The Bled and Sun-Sick (§6, §7): use core treatment, Scar and Dying rules (Core Rules §6.3 to §6.7). Bled keeps its faster recovery intervals as a setting exception. A transfusion is definitive care for life-threatening tier-6 Bled. Leaving a vampire at Sun-Sick 5 or higher in direct sun for a full day is a killing method, not automatic destruction. A refused Blood Crisis starts no Dying clock without lethal stakes.
+- Scene Truths (§13) and cyphers (§9.1): numeric Truth effects become Situational Conditions at rating 2, except *false dawn* at 1. The Mist grenade and Sound blaster rise from Tier 3 to Tier 4 so they can pay for their effects. The Order Sidearm is trimmed to two tags.
+- Woe spends (§14): reduced to Presence, Summon the Household, Uncanny Speed and Blood Reserve. The automatic dusk and night Woe gains are deleted.
+- Descriptors: 20 cut to 8 (two per pool), each in the core format with two double-sided tags, an Identity line and a Hook. Hidden Truths removed.
+- Playbooks: the six Frontier playbooks are reskins of the generic ones. Each entry lists the generic abilities it uses and writes out only the setting abilities that replace one. Mutant and Cyborg Hunter keep all their abilities, in the core four-field format. Warden is cut, so eight playbooks remain. The Frontier Doctor keeps three setting abilities as an approved exception.
+- Focuses: 20 cut to 16, in the core format with a PC link, two double-sided tags and four-field abilities. *Hunts the Beasts of the Frontier*, *Heals the Bled*, *Rides a Cyborg Horse* and *Reads the Ruins of History* are cut as duplicates of generic Focuses or playbook abilities. The Focus Rules table and the tag-cap citation now match Generic Focuses §1.1 and §1.3.
+- Quick Reference and introduction: the appendix is rewritten for the new rules (Day and Night, the Sun-Sick table, Destroying a Vampire, Frontier Skills, the four vampire Woe spends). The contents table now says 8 Descriptors, 16 Focuses and eight playbooks, and status notation is signed (*wounded −2*).
+- Adversaries (`tod-adversaries.typ`) and Frontier Rules design notes: the vampire construction table now takes Grit, Guard, ratings and Special limits from the core Rank table, with the starting Disposition bonus added on top of Grit. The Hard to Kill, Blood Debt and Woe spend text points to the current Frontier Rules sections.
+- New shared `ability` helper in `tod-common.typ` for the four-field abilities. `tod-playbooks-warden.typ` is deleted.
+- Marked for playtest: finishing Difficulty (Standard 15 + Guard, was Hard 18 to Divine 30), Condition ratings of 2, Bled recovery intervals, reduced Woe spends, the Frontier Doctor's three setting abilities, *Living Weapon* and *More Machine Than Man*, and the vampire tag counts (3/1, 4/1, 5/2, 5/2).
+- Not changed: the character sheet page (`tod-character-sheet-page.typ`) and `2d12-character-sheet-v2.typ`; the character sheet page still names Warden and carries the old Sun-Sick, staking and Bled text. Not built or rendered; CI rebuilds the PDF on `main`.
 - Design note: `docs/design/tod-frontier-rules-alignment-design-note.md`. Issue: #88.
+
+### Removed — US Letter paper size from the print edition and character sheet (2026-12-15)
+
+- The print edition is A4 only. Removed the US Letter build from `scripts/build-print-pdf.sh` (the paper argument now accepts only `a4` and defaults to it) and `build-core-print.yml`, and the Letter-only 92% scaling of the quick reference sheets in `qr-sheet-style.typ`. `print-paper` in `common.typ` is always `a4`.
+- CI now writes only `pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf` and deletes the old `pdf/the-2d12-system-v2-core-rulebook-print.pdf` on its next run.
+- The standalone generic character sheet (`generic-character-sheet.typ`) is now A4 instead of US Letter. It is still two pages and no content changed.
+
+### Added — Core Rulebook print edition (2026-12-15)
+
+- New print-friendly build of the core rulebook from the same Typst source, switched on with `--input print=true` (`print-mode` in `docs/2d12System/common.typ`). Greyscale palette on white paper; the cover, chapter dividers and sidebars drop their dark fills; table headers use a light grey fill with dark text; art placeholders are omitted; playbook art is lightened greyscale.
+- Duplex layout: inside margin 24 mm, outside 14 mm, and each chapter divider opens on a right-hand page. A blank inside-front-cover page follows the cover, so the credits open on a right-hand page, and blank pages at the end bring the page count to a multiple of 4 for booklet printing. Paper is A4.
+- New `scripts/build-print-pdf.sh` makes the greyscale art copies in `build/print-art/` and compiles the PDF. New workflow `build-core-print.yml` writes `pdf/the-2d12-system-v2-core-rulebook-print.pdf` and `-print-a4.pdf` after a merge. New `.gitignore` for `build/`.
+- Appendix C is renamed Printable Game Aids (`chapter-9-appendix-c-printable-game-aids.typ`, was `chapter-9-appendix-c-blank-adversary-cards.typ`) and now holds, in both editions: the generic character sheet (2 pages), the two one-page player quick reference sheets (The Core Resolution Roll, Scripted Conflicts) and the four blank adversary cards on one portrait page in a 2 × 2 grid. In the print edition each aid starts on a right-hand page, so the sheets print double-sided.
+- The character sheet's pages moved to `generic-character-sheet-pages.typ` as a function, so the book can embed them in its own palette and fonts. `generic-character-sheet.typ` still builds the standalone sheet. The quick reference sheets are functions in the same way. The standalone sheets render unchanged; the standalone `blank-adversary-cards.typ` sheet stays A4 landscape.
+- The Author's note no longer has a chapter divider page. It opens on an ordinary page under its own heading with no running header.
+- No rules change. Apart from Appendix C and the Author's note, the screen edition's text and layout are unchanged.
+### Fixed — Core Rulebook Table First-Column Overflow (2026-12-15)
+
+- Widened the first columns of three tables in `chapter-5-playbooks.typ` so their text no longer runs into the next column: What a Playbook Gives You (§1.1, 17% to 23%), Rules References Used in Abilities (§1.3, 14% to 22%) and Load (§2.1, 9% to 14%).
+- Started Weal and Woe (§9) on a new page in `chapter-2.9-weal-and-woe.typ`. At the foot of a page, the last Weal row overlapped the row above and the footer. No rule text changed.
 
 ### Added — Core Rulebook Appendix C, Blank Adversary Cards (2026-12-11)
 

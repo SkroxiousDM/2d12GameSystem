@@ -9,7 +9,11 @@
 // =====================================================================
 
 #import "qr-sheet-style.typ": *
-#show: qr-sheet.with(title: "Scripted Conflicts", subtitle: [Core Rules §§10.1–10.13])
+
+#let qr-conflicts(embedded: false) = [
+// section heading; in the book it stays out of the contents (the sheet is listed once)
+#let sec-h(b) = heading(level: 2, outlined: not embedded, b)
+#show: qr-sheet.with(title: "Scripted Conflicts", subtitle: [Core Rules §§10.1–10.13], embedded: embedded)
 #set text(size: 8.1pt)
 #set par(spacing: 0.55em)
 
@@ -31,7 +35,7 @@
 
 #grid(columns: (1fr, 1fr), column-gutter: 6mm, [
 
-== Setup
+#sec-h[Setup]
 Use a conflict only when the outcome matters, an opponent actively resists, and several tactical choices could change the ending. Each side states what it wants to accomplish, not only what it wants to prevent.
 + *Intent and stakes.* Each side states what winning gains and what losing allows. Establish capture, death, permanent injury or other lasting stakes now, and what conceding could look like.
 + *Type.* Choose the conflict type (table above). Use the listed skill that fits your approach; a dash means the action is unavailable.
@@ -40,12 +44,12 @@ Use a conflict only when the outcome matters, an opponent actively resists, and 
 + *Superiority.* Each side gains 1 per category it earned: Know Thy Foe, Know Thy Battlefield, Know Thy Players (max 3). Reduce the opposing total by it, to a minimum of 0. One side at 0: the other wins at no cost. Both at 0: mutual defeat.
 + *Record* the adjusted start. It stays fixed as the recovery cap and the compromise reference.
 
-== Script and reveal
+#sec-h[Script and reveal]
 Each side secretly scripts *three actions in order* and assigns an eligible participant to each. Both sides commit, then reveal the first volley together and resolve it. Repeat for volleys two and three, then script a new exchange if the conflict continues.
 - *Rotation* carries across exchanges: every available participant acts once per round, and nobody acts in two volleys in a row unless they're the only one available. Helping isn't a turn.
 - *Change a script:* before a volley is revealed, spend 2 Weal to replace one unrevealed action. Keep its assigned actor.
 
-== Action interactions
+#sec-h[Action interactions]
 #table(columns: (20%, 20%, 20%, 20%, 20%),
   table.header([Your action], [vs. Attack], [vs. Defend], [vs. Feint], [vs. Maneuver]),
   [Attack], [Independent], [Versus], [Trumps], [Versus],
@@ -60,14 +64,14 @@ Each side secretly scripts *three actions in order* and assigns an eligible part
 - *Exact tie:* neither side generates Power or produces its normal effect. Paid costs stay spent.
 - *Trumped:* no roll, no Power, no normal effect. Paid costs stay spent; no replacement action.
 
-== What conflicts change
+#sec-h[What conflicts change]
 - *Three layers.* Disposition is the side's ability to keep pursuing its objective; Pools fuel Effort, abilities and Resistance; statuses are what happened to a character. Ordinary Attack and Feint remove Disposition only, and armour and Resistance don't reduce that loss.
 - Failing, losing, tying or being trumped generates no automatic Woe, automatic injury or extra Disposition loss.
 - A complication from your roll, even a Critical Failure, can't add Disposition loss or a harmful status, change the script or cancel an independent action.
 
 ], [
 
-== Spend Power
+#sec-h[Spend Power]
 All of an action's Power is one budget. Before mitigating a complication, fund at least one permitted Effect.
 #table(columns: (25%, 20%, 55%),
   table.header([Action / purchase], [Power], [Result]),
@@ -91,7 +95,7 @@ Buy Impede, Gain Position and Disarm at most once each per Maneuver. Impede and 
   [Weaken], [Explicit ability only], [As the ability states.],
 )
 
-== Accept injury
+#sec-h[Accept injury]
 Once per character per conflict, before loss is applied, accept a lasting injury to cancel some loss from a successful Attack or Feint. One participant per Attack or Feint.
 #table(columns: (34%, 22%, 22%, 22%),
   table.header([Accepted injury], [Tier 2], [Tier 3], [Tier 4]),
@@ -99,7 +103,7 @@ Once per character per conflict, before loss is applied, accept a lasting injury
 )
 The injury must follow from the action, be new or worsen a status, and stay below tier 6. It's a protected payment: it can't be Resisted or reduced.
 
-== Defeat and compromise
+#sec-h[Defeat and compromise]
 A side loses at 0 Disposition, or when none of its participants can keep pursuing its objective. The winner achieves its intent within the stakes. Defeat doesn't automatically inflict injury. If both sides fall in the same volley, it's mutual defeat: resolve compatible parts of both intents and a shared setback.
 
 Compare the winner's remaining Disposition with its recorded start, without rounding:
@@ -115,3 +119,6 @@ Compare the winner's remaining Disposition with its recorded start, without roun
 ])
 
 #pointer[Not on this sheet: lethal stakes and continuing a conflict (Core Rules §10.2), scenery Maneuvers (§10.8), companions and reinforcements (§10.9), gear qualities (§10.10), finishing procedures (§10.12), area effects (§10.17).]
+]
+
+#qr-conflicts()

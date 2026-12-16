@@ -79,6 +79,16 @@ cd ../TestamentOfDust
 typst compile testament-of-dust-v2-setting-book.typ
 ```
 
+### Print edition of the core rulebook
+
+The print edition is greyscale on white paper, with a wide inside margin for duplex printing and each chapter opening on a right-hand page. It leaves out the dark cover and divider fills and the art placeholders, and uses lightened greyscale art. It is built from the same source as the screen edition:
+
+```sh
+scripts/build-print-pdf.sh a4
+```
+
+The script needs Typst and ImageMagick. It writes `pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf` (A4 only; pass a second argument to choose another path). To compile by hand, pass `--input print=true`, and point the art at the greyscale copies the script makes in `build/print-art/`. CI builds `pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf` after a merge.
+
 Fonts are free from Google Fonts (OFL). Install them or pass `--font-path`:
 
 | Book | Body | Headings |

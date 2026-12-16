@@ -9,13 +9,17 @@
 // =====================================================================
 
 #import "qr-sheet-style.typ": *
-#show: qr-sheet.with(title: "The Core Resolution Roll", subtitle: [Core Rules §§2–2.6])
+
+#let qr-core-resolution(embedded: false) = [
+// section heading; in the book it stays out of the contents (the sheet is listed once)
+#let sec-h(b) = heading(level: 2, outlined: not embedded, b)
+#show: qr-sheet.with(title: "The Core Resolution Roll", subtitle: [Core Rules §§2–2.6], embedded: embedded)
 
 #keyline[Roll 2d12 + Skill + Modifiers vs. Difficulty. Meet or exceed it to succeed.]
 
 #grid(columns: (1fr, 1fr), column-gutter: 6mm, [
 
-== Action sequence
+#sec-h[Action sequence]
 + *Goal and approach.* Say what you want to accomplish and how. Agree what accomplishing it takes (the Truth, tier, rating or clock segments needed) and what a smaller result achieves. Don't change this after the roll.
 + *Difficulty and danger.* Confirm you can attempt it. The GM sets the Difficulty and names the danger: what could go wrong. Unavoidable costs are stated separately.
 + *Before the roll.* Declare and pay for bonus dice.
@@ -28,7 +32,7 @@
 
 *Success isn't the goal.* Success lets you buy Effects; the Effects you buy are what the action accomplishes. If they meet the agreed requirement, the goal is achieved. If not, record the progress they make.
 
-== Modifiers
+#sec-h[Modifiers]
 #table(columns: (31%, 69%),
   table.header([Source], [Apply]),
   [Skill], [+0 to +4; untrained +0.],
@@ -40,7 +44,7 @@
 )
 Use at most one helpful and one harmful modifier from each slot; equal ratings don't combine. A background, Knowledge Skill or tool grants permission to attempt, not a bonus.
 
-== Difficulty
+#sec-h[Difficulty]
 #table(columns: (1fr, auto, 1fr, auto, 1fr, auto, 1fr, auto),
   table.header([Difficulty], [Target], [Difficulty], [Target], [Difficulty], [Target], [Difficulty], [Target]),
   [Routine], [9], [Standard], [15], [Formidable], [21], [Epic], [27],
@@ -48,7 +52,7 @@ Use at most one helpful and one harmful modifier from each slot; equal ratings d
 )
 Trivial actions don't roll; they happen. Each step is 3 points. A target pushed below 9 still needs a roll.
 
-== Odds of success
+#sec-h[Odds of success]
 Need on the dice = Difficulty − Skill − net modifiers.
 #table(columns: (14%,) + (1fr,) * 8,
   table.header([Need], [7+], [9+], [11+], [13+], [15+], [17+], [19+], [21+]),
@@ -57,7 +61,7 @@ Need on the dice = Difficulty − Skill − net modifiers.
   [+2 dice], [99%], [96%], [90%], [79%], [62%], [46%], [30%], [16%],
 )
 
-== Spend Weal
+#sec-h[Spend Weal]
 The party shares Weal (max 6). It comes from unspent Power and loses 1 at the end of each scene.
 #table(columns: (78%, 22%),
   table.header([Spend], [Weal]),
@@ -71,7 +75,7 @@ When the party is short, the GM may let you pay any spend except Reduce Woe by g
 
 ], [
 
-== Bonus dice
+#sec-h[Bonus dice]
 Maximum *+2 bonus dice* from all sources, free dice included. Retain the Complication die and the highest other action die; never pick a lower die to make a match.
 #table(columns: (25%, 75%),
   table.header([Source], [Cost]),
@@ -83,7 +87,7 @@ Maximum *+2 bonus dice* from all sources, free dice included. Retain the Complic
 )
 *Effort.* Use it up to your Effort Level times per roll (1 at start). Each use buys +1 bonus die *before rolling*, or +1 Power *after a success*. Effort can't turn a failure into a success. Pay Effort and Help in full; paying the last point of a pool runs it dry (Core Rules §6.1).
 
-== Outcomes
+#sec-h[Outcomes]
 Compare the retained faces, without Skill or modifiers.
 #table(columns: (27%, 37%, 36%),
   table.header([Complication die], [Total ≥ Difficulty], [Total < Difficulty]),
@@ -95,7 +99,7 @@ Compare the retained faces, without Skill or modifiers.
 - *Failure:* no Power, including Tag Power, and no automatic Woe. A Benefit is a fictional opening the GM names, not a success. Critical Failure brings one major complication from the named danger.
 - *Unspent Power* becomes Weal. It accomplishes nothing in the fiction now.
 
-== Spend Power on Effects
+#sec-h[Spend Power on Effects]
 #table(columns: (19%, 26%, 55%),
   table.header([Effect], [Cost], [Does]),
   [Attack], [1 per tier], [Inflict a harmful status (in conflicts, see that sheet).],
@@ -109,7 +113,7 @@ Compare the retained faces, without Skill or modifiers.
   [Extra Feat], [1], [A second, related goal with the same action.],
 )
 
-== Complications and responses
+#sec-h[Complications and responses]
 #table(columns: (17%, 68%, 15%),
   table.header([Severity], [Fictional impact], [Buyoff]),
   [Minor], [Changes the next decision or creates a limited problem.], [1 Woe],
@@ -125,3 +129,6 @@ For each complication, in order:
 ])
 
 #pointer[Not on this sheet: versus tests and automatic success (Core Rules §2.5), Risky rolls (§2.7), dice manipulation (§2.8), running dry and recovery (§6), scripted conflicts (§10 and the Conflicts sheet).]
+]
+
+#qr-core-resolution()

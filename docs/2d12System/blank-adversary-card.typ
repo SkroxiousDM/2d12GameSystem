@@ -3,7 +3,7 @@
 //  Fields follow Adversaries @adv-card (The Card).
 //  Used by:
 //      blank-adversary-cards.typ                       (standalone A4 sheet)
-//      chapter-9-appendix-c-blank-adversary-cards.typ  (core rulebook appendix)
+//      chapter-9-appendix-c-printable-game-aids.typ  (core rulebook appendix)
 //  Pass a palette dictionary so each document keeps its own colours and fonts:
 //      (ink:, ash:, brass:, dust:, moon:, field-bg:, body-font:, display-font:)
 // =====================================================================

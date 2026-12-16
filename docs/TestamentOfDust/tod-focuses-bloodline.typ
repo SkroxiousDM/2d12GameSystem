@@ -28,7 +28,7 @@ Dhampir. Born to one of the Kept, and carrying a little of what she is. Tougher 
       trigger: [You take a Second or Third rest out of direct sunlight.],
       cost: [No additional cost.],
       benefit: [Restore #strong[2 + Edge] Sōma. You also notice fresh blood anywhere in the scene, and tell afflicted blood from ordinary blood by scent or taste.],
-      limit: [Pools only: it clears no statuses and restores no Disposition or Scars. You're subject to Sun-Sick and the Thirst (Frontier Rules §7).],
+      limit: [Pools only: it clears no statuses and restores no Disposition or Scars. While #emph[Hungry & Thirsty] applies, this restores nothing. You're subject to Sun-Sick and the Thirst (Frontier Rules §7).],
     )],
     [2a], [#strong[Dhampir Regeneration];], [#ability(
       trigger: [You have a physical status and aren't in direct sunlight.],

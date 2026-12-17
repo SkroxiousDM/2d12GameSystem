@@ -51,7 +51,15 @@ jobs:
       - name: Compile character sheet
         run: |
           set -euo pipefail
-          typst compile --root . --input print=true --input paper=a4 --font-path .build-fonts/ofl docs/2d12System/generic-character-sheet.typ pdf/generic-character-sheet.pdf 2>&1 | tee build/generic-character-sheet/compile.log
+          INPUTS=(--input print=true --input paper=a4 --input fields=true)
+          typst compile --root . "${INPUTS[@]}" --font-path .build-fonts/ofl docs/2d12System/generic-character-sheet.typ build/generic-character-sheet/flat.pdf 2>&1 | tee build/generic-character-sheet/compile.log
+          typst query --root . "${INPUTS[@]}" --font-path .build-fonts/ofl docs/2d12System/generic-character-sheet.typ '<sheet-field>' --field value > build/generic-character-sheet/fields.json
+          test -s build/generic-character-sheet/fields.json
+      - name: Add fillable form fields
+        run: |
+          set -euo pipefail
+          python3 -m pip install --quiet pymupdf
+          python3 scripts/add-sheet-form-fields.py build/generic-character-sheet/flat.pdf build/generic-character-sheet/fields.json pdf/generic-character-sheet.pdf 2>&1 | tee -a build/generic-character-sheet/compile.log
           test -s pdf/generic-character-sheet.pdf
       - name: Commit generated PDF
         env:

@@ -54,6 +54,10 @@ class BuildHtmlTests(unittest.TestCase):
         self.assertEqual(resolve_refs(body, {}, 'core-rules', {'chapter-focuses': 'generic-focuses'}),
                          '<a href="../generic-focuses/">Chapter VII</a>')
 
+    def test_chapter_plan_skips_pdf_only_parts(self):
+        root = '#include "a.typ"\n#include "authors-note.typ"\n#include "chapter-9-appendix-c-printable-game-aids.typ"\n'
+        self.assertEqual(chapter_plan(root), [('a.typ', [])])
+
     def test_slug(self):
         self.assertEqual(slug('Cyphers & Artifacts'), 'cyphers-artifacts')
 

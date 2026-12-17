@@ -57,7 +57,7 @@ Coin is scarce, and the treasure here is hard to sell (Acheron `04-equipment-and
 
 ## 4.4 Factor Hesk's secret
 
-Factor Hesk never planned to pay. The Company doesn't pay partners. His escort waits at the foot of the hill, where the party leaves by the shaft or the stair.
+Factor Hesk never planned to pay. The Company doesn't pay partners. His escort waits on the hillside above the Hollow, where the shaft comes out. If the party leaves by an entrance instead, the escort finds them on the trail.
 
 **The scene.** Hesk meets the party with the escort and asks for the Blind Lantern, offering the advance as if it were the whole price.
 

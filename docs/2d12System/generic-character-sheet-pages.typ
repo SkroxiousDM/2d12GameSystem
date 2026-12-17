@@ -78,6 +78,24 @@
 #if embedded { place(top + left, hide(heading(level: 2, outlined: true)[Character Sheet])) }
 
 // ---------------------------------------------------------------- helpers
+// ---------------------------------------------------------------- form fields
+// Zero-size markers that record where a fillable field belongs. Only emitted
+// with --input fields=true; scripts/add-sheet-form-fields.py reads them with
+// `typst query` and adds the matching PDF form fields.
+#let fields-on = sys.inputs.at("fields", default: "false") == "true"
+#let ff(kind, w: none, h: 11pt, dy: 0pt) = if not fields-on { none } else {
+  let rec(wd) = place(top + left, dy: dy, context {
+    let p = here().position()
+    [#metadata((kind: kind, page: p.page, x: p.x.pt(), y: p.y.pt(), w: wd.pt(), h: h.pt())) <sheet-field>]
+  })
+  if w == none { layout(sz => rec(sz.width)) } else { rec(w) }
+}
+// a write-on line (zero height, so layout is unchanged) with a field above it
+#let fline(stroke, h: 11pt) = block(width: 100%, height: 0pt, spacing: 0pt, {
+  line(length: 100%, stroke: stroke)
+  ff("text", h: h, dy: -h - 1.5pt)
+})
+
 #let diamond(size: 5pt, fill: brass) = box(baseline: -0.15em,
   polygon(fill: fill, (0pt, size/2), (size/2, 0pt), (size, size/2), (size/2, size)))
 
@@ -100,22 +118,25 @@
 })
 
 // checkbox
-#let cb(s: 7pt) = box(width: s, height: s, stroke: 0.6pt + ink, fill: field-bg, baseline: 0.12em)
+#let cb(s: 7pt) = box(width: s, height: s, stroke: 0.6pt + ink, fill: field-bg, baseline: 0.12em, ff("check", w: s, h: s))
 
 // a write-on line with an optional label in front
 #let wline(label: none, h: 14pt, lw: auto) = block(height: h, width: 100%, spacing: 0pt,
-  align(bottom, if label == none { line(length: 100%, stroke: 0.5pt + ash) } else {
+  align(bottom, if label == none { fline(0.5pt + ash) } else {
     grid(columns: (lw, 1fr), column-gutter: 4pt, align: bottom,
-      text(weight: 700, size: 8pt, label), line(length: 100%, stroke: 0.5pt + ash)) }))
+      text(weight: 700, size: 8pt, label), fline(0.5pt + ash)) }))
 // a line with a small italic prefix inside the same cell
 #let pline(prefix) = grid(columns: (auto, 1fr), column-gutter: 3pt, align: bottom,
-  pad(bottom: 1pt, text(size: 6.5pt, style: "italic", fill: dust, prefix)), line(length: 100%, stroke: 0.5pt + ash))
+  pad(bottom: 1pt, text(size: 6.5pt, style: "italic", fill: dust, prefix)), fline(0.5pt + ash))
 
 #let lines(n, h: 14pt) = for i in range(n) { wline(h: h) }
 
 // a framed write-in box
 #let wbox(w: 100%, h: 14pt, label: none) = box(width: w, height: h, stroke: 0.55pt + dust, fill: field-bg, radius: 1pt,
-  inset: (x: 2.5pt, y: 2pt), if label != none { lbl(label, size: 5.2pt) })
+  inset: (x: 2.5pt, y: 2pt), {
+    ff("text", h: h)
+    if label != none { lbl(label, size: 5.2pt) }
+  })
 
 // reminder panel (rulebook quote style)
 #let note(body, size: 6.9pt) = block(width: 100%, spacing: 4pt, fill: tint, stroke: (left: 1.8pt + blood),
@@ -141,7 +162,7 @@
     block(width: 100%, spacing: 0pt, fill: pool-bg, inset: (y: 3.5pt),
       align(center, text(font: display-font, size: 10.5pt, fill: pool-fg, weight: 700, tracking: 0.06em, name)))
     pad(x: 5pt, top: 5pt, bottom: 4pt, grid(columns: (1.15fr, 1fr), column-gutter: 5pt,
-      stack(spacing: 2.5pt, box(width: 100%, height: 36pt, stroke: 0.6pt + dust, fill: field-bg, radius: 1pt),
+      stack(spacing: 2.5pt, box(width: 100%, height: 36pt, stroke: 0.6pt + dust, fill: field-bg, radius: 1pt, ff("text", h: 36pt)),
         align(center, lbl[Current])),
       stack(spacing: 4pt,
         wbox(h: 16pt, label: [Max]),
@@ -175,7 +196,7 @@
 #block(width: 100%, fill: field-bg, stroke: 0.6pt + brass, radius: 2pt, inset: (x: 8pt, top: 7pt, bottom: 4pt), {
   set text(size: 10pt, style: "italic")
   grid(columns: (auto, 1fr, 1fr, auto, 1.6fr), column-gutter: 6pt, row-gutter: 3.5pt, align: bottom,
-    [I am a], line(length: 100%, stroke: 0.6pt + ink), line(length: 100%, stroke: 0.6pt + ink), [who], line(length: 100%, stroke: 0.6pt + ink),
+    [I am a], fline(0.6pt + ink), fline(0.6pt + ink), [who], fline(0.6pt + ink),
     [], align(center, lbl[Descriptor]), align(center, lbl[Playbook]), [], align(center, lbl[Focus]))
 })
 
@@ -210,7 +231,7 @@
       block(height: 18pt, spacing: 0pt, grid(columns: (17pt, 34pt, 1fr), align: bottom,
         text(font: display-font, size: 12pt, fill: blood, weight: 700, val),
         pad(bottom: 1.5pt, text(size: 7pt, style: "italic", fill: dust, nm)),
-        grid(columns: (1fr,) * n, column-gutter: 5pt, ..range(n).map(_ => line(length: 100%, stroke: 0.55pt + ink)))))
+        grid(columns: (1fr,) * n, column-gutter: 5pt, ..range(n).map(_ => fline(0.55pt + ink)))))
     }
     
     
@@ -218,7 +239,7 @@
     wline(label: [Anchor skill #text(weight: 400, style: "italic", fill: dust, size: 7pt)[(must be +3 or +4)]])
     v(3pt)
     block(height: 14pt, spacing: 0pt, grid(columns: (auto, 1fr, 1fr), column-gutter: 5pt, align: bottom,
-      text(weight: 700, size: 8pt)[Specialisations #text(weight: 400, style: "italic", fill: dust, size: 7pt)[(+1 die)]], line(length: 100%, stroke: 0.5pt + ash), line(length: 100%, stroke: 0.5pt + ash)))
+      text(weight: 700, size: 8pt)[Specialisations #text(weight: 400, style: "italic", fill: dust, size: 7pt)[(+1 die)]], fline(0.5pt + ash), fline(0.5pt + ash)))
     v(4pt)
     note[
       *Sōma* Athletics · Brawl · Fight · Endure · Survival \
@@ -242,15 +263,15 @@
     v(1pt)
     for i in range(9) {
       block(height: 15.5pt, spacing: 0pt, grid(columns: (1fr, 14pt), align: bottom,
-        line(length: 100%, stroke: 0.5pt + ash), align(right, pad(bottom: 1pt, cb()))))
+        fline(0.5pt + ash), align(right, pad(bottom: 1pt, cb()))))
     }
     v(3pt)
     text(size: 6.6pt, style: "italic", fill: dust)[*Burn* a tag: +1 Power on a success, ignoring the cap. Recover it in downtime or at a milestone.]
 
     sec([Tychē Points])
     grid(columns: (44pt, 44pt, 1fr), column-gutter: 7pt,
-      stack(spacing: 2.5pt, box(width: 100%, height: 30pt, stroke: 0.9pt + ink, fill: field-bg, radius: 2pt), align(center, lbl[Tychē])),
-      stack(spacing: 2.5pt, box(width: 100%, height: 30pt, stroke: 0.6pt + dust, fill: field-bg, radius: 2pt), align(center, lbl[Refresh])),
+      stack(spacing: 2.5pt, box(width: 100%, height: 30pt, stroke: 0.9pt + ink, fill: field-bg, radius: 2pt, ff("text", h: 30pt)), align(center, lbl[Tychē])),
+      stack(spacing: 2.5pt, box(width: 100%, height: 30pt, stroke: 0.6pt + dust, fill: field-bg, radius: 2pt, ff("text", h: 30pt)), align(center, lbl[Refresh])),
       text(size: 6.8pt)[
         *Spend 1:* Invoke (reroll all, or +2 after rolling) · Declare a minor fact · Resist harder (cost 0). \
         *Earn:* accept a meaningful compel on any tag, Belief or Instinct, or compel yourself (+1; refuse = pay 1) · MVP vote (+1 next session). A reroll never refunds a paid cost. \
@@ -262,18 +283,18 @@
 #for (l, hint) in (([World], [Belief]), ([Other], [Belief · a PC]), ([Self], [Belief])) {
   block(height: 14pt, spacing: 0pt, grid(columns: (40pt, 52pt, 1fr), align: bottom,
     text(weight: 700, size: 8.5pt, l), pad(bottom: 1pt, text(size: 6.5pt, style: "italic", fill: dust, hint)),
-    line(length: 100%, stroke: 0.5pt + ash)))
+    fline(0.5pt + ash)))
 }
 #block(height: 14pt, spacing: 0pt, grid(columns: (40pt, 52pt, 1fr, 12pt, 40pt, 52pt, 1fr), align: bottom,
-  text(weight: 700, size: 8.5pt)[Goal], pad(bottom: 1pt, text(size: 6.5pt, style: "italic", fill: dust)[this session]), line(length: 100%, stroke: 0.5pt + ash), [],
-  text(weight: 700, size: 8.5pt)[Instinct], pad(bottom: 1pt, text(size: 6.5pt, style: "italic", fill: dust)[when … I …]), line(length: 100%, stroke: 0.5pt + ash)))
+  text(weight: 700, size: 8.5pt)[Goal], pad(bottom: 1pt, text(size: 6.5pt, style: "italic", fill: dust)[this session]), fline(0.5pt + ash), [],
+  text(weight: 700, size: 8.5pt)[Instinct], pad(bottom: 1pt, text(size: 6.5pt, style: "italic", fill: dust)[when … I …]), fline(0.5pt + ash)))
 
 #grid(columns: (1fr, 1fr), column-gutter: 14pt,
   {
     sec([Statuses], sub: [harmful and helpful])
     for i in range(4) {
       block(height: 19pt, spacing: 0pt, grid(columns: (1fr, auto), column-gutter: 8pt, align: bottom,
-        pad(bottom: 6pt, line(length: 100%, stroke: 0.5pt + ash)), tiers()))
+        pad(bottom: 6pt, fline(0.5pt + ash)), tiers()))
     }
     v(2pt)
     note[*Stacking:* new harm of the same kind sets the status one tier above the higher of the two. *Tier 6:* Taken Out. Apply only the highest harmful and highest helpful status. *Record* each status's scope and what ends it; it applies only within that scope.]
@@ -288,7 +309,7 @@
       block(height: 14.5pt, spacing: 0pt, grid(columns: (11pt, 44pt, 1fr), column-gutter: 4pt, align: bottom,
         text(font: display-font, size: 10pt, fill: blood, weight: 700, str(n)),
         wbox(h: 13pt, label: [pool]),
-        line(length: 100%, stroke: 0.5pt + ash)))
+        fline(0.5pt + ash)))
     }
   })
 
@@ -307,7 +328,7 @@
     v(3pt)
     for i in range(7) {
       block(height: 16pt, spacing: 0pt, grid(columns: (1fr, 14pt, 14pt, 30pt), column-gutter: 3pt, align: bottom,
-        if i == 0 { pline[Free:] } else { line(length: 100%, stroke: 0.5pt + ash) },
+        if i == 0 { pline[Free:] } else { fline(0.5pt + ash) },
         align(center, pad(bottom: 1pt, cb())), align(center, pad(bottom: 1pt, cb())),
         align(center, box(width: 22pt, wbox(h: 12pt)))))
     }
@@ -321,17 +342,17 @@
       block(height: 17pt, spacing: 0pt, grid(columns: (18pt, 50pt, 1fr), align: bottom,
         text(font: display-font, size: 10.5pt, fill: blood, weight: 700, t),
         pad(bottom: 1pt, text(size: 6.5pt, style: "italic", fill: dust, hint)),
-        line(length: 100%, stroke: 0.5pt + ash)))
+        fline(0.5pt + ash)))
     }
     wline(label: [Link to a PC])
 
     sec([Experience])
     grid(columns: (auto, auto, 1fr, auto, auto), column-gutter: 5pt, align: horizon,
       text(weight: 700, size: 8.5pt)[XP],
-      grid(columns: 6, column-gutter: 3.5pt, ..range(6).map(_ => box(width: 11pt, height: 11pt, stroke: 0.6pt + ink, fill: field-bg))),
+      grid(columns: 6, column-gutter: 3.5pt, ..range(6).map(_ => box(width: 11pt, height: 11pt, stroke: 0.6pt + ink, fill: field-bg, ff("check", w: 11pt, h: 11pt)))),
       text(size: 6.5pt, style: "italic", fill: dust)[\= 1 Advance],
       text(weight: 700, size: 7.5pt)[Advances],
-      box(width: 24pt, height: 15pt, stroke: 0.8pt + ink, fill: field-bg))
+      box(width: 24pt, height: 15pt, stroke: 0.8pt + ink, fill: field-bg, ff("text", h: 15pt)))
     v(3pt)
     note[*End of session, +1 per yes:* hit your playbook trigger (2 with lethal stakes or a listed Danger) · accomplished your Goal (+2) · a Belief drove a meaningful decision (max 1) · your Instinct caused trouble or saved the day · you faced a compelled tag or Scar. \
     *Advance:* +1 skill (pyramid) · +3 to a pool or +1 Edge (max 3) · new ability · new tag, or rewrite a tag · new Specialisation · +1 Refresh (max 3 + 1 per 3 Advances) · next Focus tier (3 Advances per tier) · +1 Effort Level (Level 2 at 3 Advances, Level 3 at 9) · Quick Recovery (once).]
@@ -354,8 +375,8 @@
     v(3pt)
     for i in range(8) {
       block(height: 16pt, spacing: 0pt, grid(columns: (1fr, 18pt, 1fr), column-gutter: 5pt, align: bottom,
-        if i == 0 { pline[Signature:] } else { line(length: 100%, stroke: 0.5pt + ash) },
-        wbox(h: 12pt), line(length: 100%, stroke: 0.5pt + ash)))
+        if i == 0 { pline[Signature:] } else { fline(0.5pt + ash) },
+        wbox(h: 12pt), fline(0.5pt + ash)))
     }
     wline(label: [Always carried (0)])
     v(4pt)
@@ -371,7 +392,7 @@
     v(3pt)
     for i in range(3) {
       block(height: 16pt, spacing: 0pt, grid(columns: (1fr, 18pt, 1.2fr), column-gutter: 5pt, align: bottom,
-        line(length: 100%, stroke: 0.5pt + ash), wbox(h: 12pt), line(length: 100%, stroke: 0.5pt + ash)))
+        fline(0.5pt + ash), wbox(h: 12pt), fline(0.5pt + ash)))
     }
     v(3pt)
     note[*Use:* an action, usually no roll. It makes Power equal to its tier, spent only on its listed Effects. *Over the limit:* at scene end the GM gains 1 Woe per extra cypher and may roll Volatile (d12): 1–4 one fires · 5–8 one is ruined · 9–12 nothing yet.]
@@ -380,13 +401,13 @@
     for k in range(2) {
       block(width: 100%, spacing: 4pt, stroke: 0.55pt + dust, radius: 2pt, fill: field-bg.transparentize(40%), inset: (x: 5pt, y: 4pt), {
         grid(columns: (1fr, auto), column-gutter: 8pt, align: bottom,
-          stack(spacing: 2pt, line(length: 100%, stroke: 0.5pt + ash), lbl(size: 5.2pt)[Name]),
+          stack(spacing: 2pt, fline(0.5pt + ash), lbl(size: 5.2pt)[Name]),
           [#cb() #text(size: 7pt, weight: 700)[★ Attuned] #text(size: 6pt, style: "italic", fill: dust)[(−1 Refresh)]])
         v(8pt)
         grid(columns: (1.5fr, 22pt, 1fr), column-gutter: 6pt, align: bottom,
-          stack(spacing: 2pt, line(length: 100%, stroke: 0.5pt + ash), lbl(size: 5.2pt)[Tags · ability]),
+          stack(spacing: 2pt, fline(0.5pt + ash), lbl(size: 5.2pt)[Tags · ability]),
           stack(spacing: 2pt, wbox(h: 11pt), align(center, lbl(size: 5.2pt)[1 in d12])),
-          stack(spacing: 2pt, line(length: 100%, stroke: 0.5pt + ash), lbl(size: 5.2pt)[Quirk tag]))
+          stack(spacing: 2pt, fline(0.5pt + ash), lbl(size: 5.2pt)[Quirk tag]))
       })
     }
     text(size: 6.4pt, style: "italic", fill: dust)[*Depletion:* after each use roll d12; on the rating or lower it is depleted until restored.]
@@ -405,7 +426,7 @@
   {
     text(font: display-font, size: 9.5pt, fill: ink, weight: 700)[Checks]
     v(1pt)
-    grid(columns: 6, column-gutter: 4pt, ..range(6).map(_ => box(width: 13pt, height: 13pt, stroke: 0.6pt + ink, fill: field-bg)))
+    grid(columns: 6, column-gutter: 4pt, ..range(6).map(_ => box(width: 13pt, height: 13pt, stroke: 0.6pt + ink, fill: field-bg, ff("check", w: 13pt, h: 13pt))))
     v(4pt)
     text(size: 6.5pt)[*Earn:* take −1 on your own roll because of a tag or Scar for 1 Check, or 2 if the penalty makes it fail. 1 free each Players' Turn. \
     *Spend 1:* recover from a condition or status · downtime clock · research or craft · restore a burned tag · attune an artifact · pursue your Goal.]

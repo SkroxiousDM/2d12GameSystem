@@ -153,7 +153,7 @@
 }
 
 // full-page chapter divider; the chapter's content starts on the next page
-#let chapter(title, blurb, epigraph: none, numbered: true, label-text: none) = {
+#let chapter(title, blurb, epigraph: none, numbered: true, label-text: none, ref-label: none) = {
   pagebreak(weak: true, to: if print-mode { "odd" } else { none })
   page(fill: dark-bg, header: none, footer: none, margin: (x: 2.2cm, top: 2.6cm, bottom: 0cm))[
     #set text(fill: on-dark)
@@ -164,7 +164,10 @@
       align(center, text(font: display-font, size: 11pt, fill: brass, tracking: 0.35em, weight: 700, upper(label-text)))
       v(14pt)
     }
-    #heading(level: 1, numbering: if numbered { "I" } else { none }, outlined: true, title)
+    #{
+      let h = heading(level: 1, numbering: if numbered { "I" } else { none }, outlined: true, title)
+      if ref-label != none [#h#label(ref-label)] else { h }
+    }
     #v(14pt)
     #align(center, ornament-rule(width: 55%))
     #v(16pt)

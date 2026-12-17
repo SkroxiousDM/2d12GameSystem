@@ -48,8 +48,14 @@ def slug(text):
     return value
 
 
+# Parts that exist only in the PDF: print sheets and the closing note.
+PDF_ONLY = {'chapter-9-appendix-c-printable-game-aids.typ', 'authors-note.typ'}
+
+
 def chapter_plan(root_text):
-    """Return [(include_file, [art-fill lines that follow it])] in book order."""
+    """Return [(include_file, [art-fill lines that follow it])] in book order.
+
+    Parts in PDF_ONLY are left out; Pandoc can't read their page layout."""
     plan = []
     for line in root_text.splitlines():
         stripped = line.strip()
@@ -60,6 +66,7 @@ def chapter_plan(root_text):
             plan[-1][1].append(stripped)
     if not plan:
         raise SystemExit('No #include lines found in ' + ROOT_FILE)
+    plan = [entry for entry in plan if entry[0] not in PDF_ONLY]
     return plan
 
 

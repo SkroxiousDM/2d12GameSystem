@@ -6,6 +6,12 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Fixed — Web edition build (2026-12-17)
+
+- `web/build_html.py`: chapter references (`@chapter-descriptors[Chapter]` and the other two Step 5 links) now read "Chapter V" and link to the chapter page. The web `chapter()` accepts `ref-label`.
+- The web build had been failing on Appendix C (Printable Game Aids) and the Author's Note, which Pandoc can't read. Both are now left out of the web edition and stay PDF-only.
+- Built locally with Pandoc 3.7.0.2; the unit tests pass.
+
 ### Changed — Core Rules §3: Step 5 links to the character-option chapters (2026-12-16)
 
 - Character Creation at a Glance, step 5 (`chapter-2.3-character-creation.typ`): Descriptor, Playbook and Focus now point to Chapter V, Chapter VI and Chapter VII. The link to §3.1 is removed from that step.

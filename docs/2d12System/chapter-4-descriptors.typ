@@ -1,6 +1,6 @@
 #import "common.typ": *
 // CHAPTER — GENERIC DESCRIPTORS
-#chapter("Generic Descriptors", [Twenty-four setting-neutral adjectives open the sentence: "I am a [Descriptor]..." Six belong to each pool. Each one gives +2 to that pool, two double-sided tags and a suggested Instinct. Setting books add Descriptors written for their worlds.], epigraph: [The adjective of the character sentence.])
+#chapter("Generic Descriptors", [Twenty-four setting-neutral adjectives open the sentence: "I am a [Descriptor]..." Six belong to each pool. Each one gives +2 to that pool, two double-sided tags and a suggested Instinct. Setting books add Descriptors written for their worlds.], epigraph: [The adjective of the character sentence.], ref-label: "chapter-descriptors")
 
 == 1. Descriptor Rules <desc-descriptor-rules>
 Each Descriptor gives (Core Rules @core-sentence):

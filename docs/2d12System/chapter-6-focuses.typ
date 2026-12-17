@@ -3,7 +3,7 @@
 // =====================================================================
 //  CHAPTER — GENERIC FOCUSES
 // =====================================================================
-#chapter("Generic Focuses", [Twenty-four setting-neutral Focuses complete the sentence: "...who [Focus]." Each one has two fixed double-sided tags, a link to another player character, and tiered abilities with a choice at Tiers 2 and 3.], epigraph: [The verb of the character sentence.])
+#chapter("Generic Focuses", [Twenty-four setting-neutral Focuses complete the sentence: "...who [Focus]." Each one has two fixed double-sided tags, a link to another player character, and tiered abilities with a choice at Tiers 2 and 3.], epigraph: [The verb of the character sentence.], ref-label: "chapter-focuses")
 
 
 == 1. Focus Rules <foc-focus-rules>

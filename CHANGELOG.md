@@ -6,6 +6,11 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Changed — Core Rules §3: Step 5 links to the character-option chapters (2026-12-16)
+
+- Character Creation at a Glance, step 5 (`chapter-2.3-character-creation.typ`): Descriptor, Playbook and Focus now point to Chapter V, Chapter VI and Chapter VII. The link to §3.1 is removed from that step.
+- `chapter()` in `common.typ` takes an optional `ref-label`; the Descriptors, Playbooks and Focuses chapters set `chapter-descriptors`, `chapter-playbooks` and `chapter-focuses`. No visible change to the chapter pages. Compiled with Typst 0.15.0 (without the book fonts); CI rebuilds the PDF.
+
 ### Changed — Testament of Dust: setting book aligned with the core rulebook (2026-12-15)
 
 - Whole setting book (`docs/TestamentOfDust/`): rewritten to state only what the setting adds, using core tools wherever they cover the case, with Acheron as the benchmark for minimal setting rules. The skill renames (Ride, Old Lore, Science, Frontier, Occult) and Ill Omens are kept.

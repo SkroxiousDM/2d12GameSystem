@@ -48,8 +48,14 @@ def slug(text):
     return value
 
 
+# Parts that exist only in the PDF: print sheets and the closing note.
+PDF_ONLY = {'chapter-9-appendix-c-printable-game-aids.typ', 'authors-note.typ'}
+
+
 def chapter_plan(root_text):
-    """Return [(include_file, [art-fill lines that follow it])] in book order."""
+    """Return [(include_file, [art-fill lines that follow it])] in book order.
+
+    Parts in PDF_ONLY are left out; Pandoc can't read their page layout."""
     plan = []
     for line in root_text.splitlines():
         stripped = line.strip()
@@ -60,6 +66,7 @@ def chapter_plan(root_text):
             plan[-1][1].append(stripped)
     if not plan:
         raise SystemExit('No #include lines found in ' + ROOT_FILE)
+    plan = [entry for entry in plan if entry[0] not in PDF_ONLY]
     return plan
 
 
@@ -73,18 +80,41 @@ def fix_enum_starts(text):
                   lambda m: m.group(2) + m.group(1) + '. ', text)
 
 
-def prepare_source(work):
+CHAPTER_LABEL = re.compile(r'ref-label:\s*"([\w-]+)"')
+
+
+def chapter_labels(work, plan):
+    """Map each chapter `ref-label` to (roman number, source file).
+
+    Numbers follow the order of the root file's includes, as the page labels do;
+    a chapter with `numbered: false` takes no number and can't be referenced.
+    """
+    found, number = {}, 0
+    for include, _ in plan:
+        call = re.search(r'#chapter\((?:.|\n)*?\)\s*(?:\n|$)', (work / include).read_text(encoding='utf-8'))
+        if not call or 'numbered: false' in call.group(0):
+            continue
+        number += 1
+        label = CHAPTER_LABEL.search(call.group(0))
+        if label:
+            found[label.group(1)] = (ROMAN[number - 1], include)
+    return found
+
+
+def prepare_source(work, plan):
     shutil.copytree(SOURCE, work, ignore=shutil.ignore_patterns('drafts'))
     shutil.copy(WEB / 'common.typ', work / 'common.typ')
     shutil.copy(WEB / 'adversaries-common.typ', work / 'adversaries-common.typ')
+    chapters = chapter_labels(work, plan)
     numbers = {}
     for path in work.glob('*.typ'):
         numbers.update(heading_numbers(path.read_text(encoding='utf-8')))
     for path in work.glob('*.typ'):
         text = path.read_text(encoding='utf-8')
-        fixed = link_refs(fix_enum_starts(text), numbers)
+        fixed = link_refs(fix_enum_starts(text), numbers, {k: v[0] for k, v in chapters.items()})
         if fixed != text:
             path.write_text(fixed, encoding='utf-8')
+    return chapters
 
 
 def pandoc(work, typ_file):
@@ -126,18 +156,26 @@ def heading_numbers(text):
     return {label: number.rstrip('.') for number, label in HEADING_LABEL.findall(text)}
 
 
-def link_refs(text, numbers):
+def link_refs(text, numbers, chapters=None):
     """Turn `@label` cross-references into plain links Pandoc keeps intact.
 
     The PDF prints `@label` as "§" plus the heading's typed number, `@a[§§]`
     with its own sign and `@b[]` with none (see common.typ). Pandoc's Typst
     reader drops supplements and spacing for labels outside the chapter it is
     converting, so write the visible text here and leave a `WEBREF:` link for
-    resolve_refs() to point at the right chapter page.
+    resolve_refs() to point at the right chapter page. `chapters` maps a chapter's
+    `ref-label` to its Roman number; `@label` then reads "Chapter V" (or
+    `@label[Part]` reads "Part V") and links to that chapter's page.
     """
+    chapters = chapters or {}
     def convert(line):
         def replace(match):
             label, supplement = match.group(1), match.group(2)
+            if label in chapters:
+                sign = 'Chapter' if supplement is None else supplement
+                shown = (sign + ' ' if sign else '') + chapters[label]
+                end = ';' if line[match.end():match.end() + 1] in ('(', '[') else ''
+                return '#link("WEBREF:%s")[%s]%s' % (label, shown, end)
             if label not in numbers:
                 raise SystemExit('Cross-reference to unknown heading: @' + label)
             sign = '§' if supplement is None else supplement
@@ -148,10 +186,12 @@ def link_refs(text, numbers):
     return '\n'.join(convert(line) for line in text.split('\n'))
 
 
-def resolve_refs(body, homes, own_slug):
+def resolve_refs(body, homes, own_slug, chapter_homes=None):
     """Point each WEBREF link at its heading: same page, or ../<chapter>/#label."""
     def replace(match):
         label = match.group(1)
+        if chapter_homes and label in chapter_homes:
+            return 'href="../%s/"' % chapter_homes[label]
         if label not in homes:
             raise SystemExit('No web heading has the id ' + label)
         if homes[label] == own_slug:
@@ -201,7 +241,7 @@ def build(out, commit):
     plan = chapter_plan(root_text)
     with tempfile.TemporaryDirectory() as temporary:
         work = Path(temporary) / 'src'
-        prepare_source(work)
+        chapter_refs = prepare_source(work, plan)
         chapters, number = [], 0
         for position, (include, art_lines) in enumerate(plan):
             wrapper = '_web_chapter_%02d.typ' % position
@@ -228,9 +268,12 @@ def build(out, commit):
             for label in re.findall(r'<h[2-6] id="([^"]+)"', chapter['body']):
                 homes[label] = chapter['slug']
 
+        by_source = {chapter['source']: chapter['slug'] for chapter in chapters}
+        chapter_homes = {label: by_source[source] for label, (_, source) in chapter_refs.items()}
+
         art = set()
         for index, chapter in enumerate(chapters):
-            body = resolve_refs(chapter['body'], homes, chapter['slug'])
+            body = resolve_refs(chapter['body'], homes, chapter['slug'], chapter_homes)
             for src in re.findall(r'<img src="(art/[^"]+)"', body):
                 art.add(src)
             body = body.replace('<img src="art/', '<img loading="lazy" src="../art/')

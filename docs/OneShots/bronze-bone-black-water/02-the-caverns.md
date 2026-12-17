@@ -72,6 +72,7 @@ A high chamber north of the pools, reached by a stair of 12 steps (about 4 m ris
 - **The tablets.** Orzul's notes copy the three figures from the frieze and note the order, with a margin note in Orzul's hand. Reading them is a Discover at Standard 15, or no roll if he is beaten. This is the third hint.
 - **Talking.** Orzul is Human and can be talked to. His weakness is *the Court never answered him*. A party that shows him this can break his purpose with Empathy or Persuade at Standard 15 plus his Guard +1 (16). A success stops the rite, and the Thessk can still be fed by the Drogh.
 - **If Orzul falls.** The Drogh lose their leader. Brakk takes charge, and the Hollow stays dangerous until the party leaves.
+- **The cyphers.** Two cyphers lie on Orzul's table: a River-water vial and a Bone-and-bronze ward (`04-rewards-and-aftermath.md` §4.3). They are his, and taking them isn't greedy.
 
 **Exits.** D, 15 m south by the stair.
 
@@ -99,10 +100,10 @@ A long chamber about 12 m by 18 m, lined with five stone biers. The Blind Lanter
 
 ## 2.9 I. The chapel
 
-A small round chapel, about 10 m across, with a low altar and a ring of bronze lamps that have not been lit in a thousand years. A rope-sized shaft runs up through the ceiling to the hillside, 12 m above.
+A small round chapel, about 10 m across, with a low altar and a ring of bronze lamps that have not been lit in a thousand years. A narrow shaft runs up through the ceiling to the hillside, 12 m above.
 
 - **The altar.** The Night Mother's shrine. The party can leave an offering, take the lamps or do nothing. What it costs is in `04-rewards-and-aftermath.md`.
 - **The shaft.** A 15 m rope reaches the top. This is the way out that isn't the way in. The party can climb it at any time once they find it.
-- **If the clock is at 6.** The Thessk is loose, Orzul is feeding, and the way out is the only way to leave the Hollow safely. The party should hear the water rising behind them.
+- **If the clock is at 6.** Orzul has begun the feeding and the Thessk has surfaced in area D (`01-premise-and-approach.md` §1.6). The shaft is the only way out that avoids the drum cavern. The party hears the water rising below them.
 
 **Exits.** H, 10 m south. The shaft, 12 m up.

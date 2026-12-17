@@ -11,7 +11,7 @@ These steps describe the order of creation; the subsections below group rules by
 + Sketch your character concept: a role, an important experience, and something you want to explore.
 + Write your World Belief (@core-beliefs-goals-instincts).
 + Write your Self Belief (@core-beliefs-goals-instincts).
-+ Choose Descriptor, Playbook, and Focus (@core-sentence); complete pools, Edge, skills, tags, abilities, and starting resources (@core-pools-edge[§§]–@core-tags[], @core-starting-resources).
++ Choose Descriptor (@chapter-descriptors[Chapter]), Playbook (@chapter-playbooks[Chapter]), and Focus (@chapter-focuses[Chapter]); complete pools, Edge, skills, tags, abilities, and starting resources (@core-pools-edge[§§]–@core-tags[], @core-starting-resources).
 + Choose one Specialisation and two Knowledge Skills (@core-skill-pyramid), and name a starting circle and contact (@core-starting-resources).
 + Introduce the characters and agree on connections, including the link supplied by your Focus.
 + Write your Other Belief with the other player's agreement (@core-beliefs-goals-instincts).

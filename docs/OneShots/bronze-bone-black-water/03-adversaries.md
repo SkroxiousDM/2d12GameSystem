@@ -99,13 +99,13 @@ Use scout and warband groups in the den and the finale in any mix. The Thessk al
 
 **Changing the party mid-session.** If a character drops out or joins, change one group at the next scene, not mid-conflict.
 
-**Smaller parties.** At 3 or 4 characters, say the clock aloud when it fills, and let the party know when the Hollow wakes. Count Brakk and Orzul as actors.
+**Smaller parties.** At 3 or 4 characters, use the table as written and add no groups. Brakk and Orzul count as actors toward the cap of party size + 1.
 
-**Larger parties.** At 6 or 7 characters, check actors: the cap is party size + 1, and minion groups don't add actors beyond their group.
+**Larger parties.** At 6 or 7 characters, the cap is 7 or 8 actors. Each minion group counts as one actor, so the table stays under the cap.
 
 ## 3.3 Notes for the GM
 
 - **Thessk.** It stays in area D. It reaches the party only through the clock (1.6) or if someone enters the water. It is never a roaming hunter.
 - **Drogh.** They are human once and can be talked to. A party that offers Brakk food, or a way out for the tribe, can end area E without a fight. That is the intended alternative.
-- **The Hush.** They are bound, and nothing frees them. They hold the tomb as long as the shrine stands. Doing so costs nothing, and the party can't stop it.
+- **The Hush.** They are bound to the shrine, and the party can't free them. They hold the tomb for as long as the shrine stands, so the party must get past them or leave the lantern.
 - **Module H.** Orzul Venn's True Name is optional. If you don't use Module H, treat it as a weakness tag the party can Discover.

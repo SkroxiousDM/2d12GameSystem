@@ -67,7 +67,7 @@
 
 // chapter divider: an h1 (lifted into the page title by build_html.py)
 // followed by the blurb and epigraph
-#let chapter(title, blurb, epigraph: none, numbered: true, label-text: none) = [
+#let chapter(title, blurb, epigraph: none, numbered: true, label-text: none, ref-label: none) = [
   #heading(level: 1, if numbered { title } else { [WEBUNNUMBERED #title] })
   #web-box("chapter-blurb", [#emph(blurb) #if epigraph != none [\ #epigraph]])
 ]

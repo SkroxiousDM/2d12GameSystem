@@ -45,6 +45,8 @@ python3 -m unittest discover -s web -p 'test_*.py'
 | `chapter(title, blurb, epigraph: …)` | Page title, chapter label (Chapter I…, or Appendix when `numbered: false`) and the blurb above an "In this chapter" list |
 | `== Heading` and lower | Headings with anchor links. A labelled heading uses its label (`#core-running-dry-statuses`); others get one from the text, such as `#supplementary-effects` |
 | `@label` cross-references | Links that read like the PDF ("§10.6", "§§7.1–7.3"), pointing to the right chapter page |
+| Chapter `ref-label` | `@label[Chapter]` in the source reads "Chapter V" and links to that chapter's page |
+| Appendix C (Printable Game Aids) and the Author's Note | Left out; they are PDF-only (`PDF_ONLY` in `build_html.py`) |
 | Tables | HTML tables, with the first row as the header |
 | `sidebar(title)[…]` | Dark box, `rb-sidebar` |
 | `statblock(…)` | Bordered card, `rb-statblock` |

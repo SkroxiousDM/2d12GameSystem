@@ -46,7 +46,7 @@ A hollow dead oak stands on the hill above the stream. Roots have grown over a s
 
 A cave about 30 m by 24 m (10 by 8 squares). Two pools lie in the floor, joined by a stone causeway. The stream runs into the larger pool. A frieze runs around the walls.
 
-- **The pools.** The Truth *The Pools Are Fed* holds. Anyone who enters the water, or kneels at the edge to drink or scry, draws the Thessk. A character who falls in takes *wounded −3* from its tentacles (or the harm on its card, if you prefer) and the party starts the finale.
+- **The pools.** The Truth *The Pools Are Fed* holds. Anyone who enters the water, or kneels at the edge to drink or scry, draws the Thessk. A character in the water takes the Thessk's Harm from a successful Attack outside a conflict: *wounded −X*, where X is the Power of that Attack (Adversaries §2). The party can then start the finale conflict.
 - **The sacrifice ledge.** A flat shelf at the edge of the large pool. Drogh leave their captives here. At clock 5, black water rises to *black water 2* over the lower floor.
 - **The frieze.** A band of carvings shows the same three figures as the door in C: a sinking sun, a black circle and a single star. A Discover at Standard 15 reads them in order. This is the second hint.
 - **Who is here.** At clock 0 to 1, the cave is empty. At clock 2, a Drogh patrol (scouts) crosses it every few minutes. At clock 4, Brakk leads a hunt through it. At clock 6, the Thessk surfaces and attacks, with the encounter in `03-adversaries.md` §3.2.

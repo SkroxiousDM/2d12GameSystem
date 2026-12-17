@@ -1,5 +1,5 @@
 import unittest
-from build_html import chapter_plan, fix_enum_starts, heading_numbers, link_refs, resolve_refs, slug, split_title
+from build_html import chapter_plan, fix_enum_starts, chapter_labels, heading_numbers, link_refs, resolve_refs, slug, split_title
 
 
 class BuildHtmlTests(unittest.TestCase):
@@ -43,6 +43,16 @@ class BuildHtmlTests(unittest.TestCase):
         homes = {'adv-bolt': 'adversaries', 'core-setup': 'core-rules'}
         self.assertEqual(resolve_refs(body, homes, 'adversaries'),
                          '<a href="#adv-bolt">§7.12</a> <a\nhref="../core-rules/#core-setup">§10.2</a>')
+
+    def test_link_refs_reads_chapter_labels(self):
+        chapters = {'chapter-focuses': 'VII'}
+        self.assertEqual(link_refs('Focus (@chapter-focuses[Chapter]) @chapter-focuses', {}, chapters),
+                         'Focus (#link("WEBREF:chapter-focuses")[Chapter VII]) #link("WEBREF:chapter-focuses")[Chapter VII]')
+
+    def test_resolve_refs_points_to_chapter_page(self):
+        body = '<a href="WEBREF:chapter-focuses">Chapter VII</a>'
+        self.assertEqual(resolve_refs(body, {}, 'core-rules', {'chapter-focuses': 'generic-focuses'}),
+                         '<a href="../generic-focuses/">Chapter VII</a>')
 
     def test_slug(self):
         self.assertEqual(slug('Cyphers & Artifacts'), 'cyphers-artifacts')

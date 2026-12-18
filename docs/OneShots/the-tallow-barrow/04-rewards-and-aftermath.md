@@ -10,7 +10,11 @@
 
 ## 4.2 The Counterweight
 
-A pale lump of god-salt, the size of two fists. It's a Module G conduit. **PLAYTEST:** while it is carried, the bearer's spells cast in sight of still water are Risky 1 lower, to a minimum of Risky 1. Each time the bearer uses it, they gain *thirsty*, a condition that only drinking clears. At the third mark it becomes the Weakness tag *the salt is all I can see*. Giving it up clears it at the next refresh.
+A pale lump of god-salt, the size of two fists. It's a Module A artifact (Module A.2).
+
+> **★ The Counterweight** (god-salt) — *Tags:* salt of a dead god. *Ability:* spells you cast within sight of still water are Risky 1 lower, to a minimum of Risky 1 (Module G.3). *Depletion:* 1 in d12 (it starts to dissolve; dry it in the sun for a day to restore it). *Quirk:* *thirsty*.
+
+It must be attuned and costs 1 Refresh while attuned (Module A.2). In the Karuun Barrows, *The Veil Is Thin* makes spells Risky 3, so the Counterweight brings them down to Risky 2 near still water. **PLAYTEST**
 
 If the party took the Counterweight without a swap, the Drinker is loose (§4.3).
 

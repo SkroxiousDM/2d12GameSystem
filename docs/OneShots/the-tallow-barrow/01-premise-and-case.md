@@ -37,9 +37,9 @@ The Drinker can't cross its threshold. It can, though, move the Candle-Father fr
 
 **Lead-ins.** Scene 6 has two lead-ins: Scene 4 (the guild tally) and Scene 5 (the drowned diggers). Scenes 4 and 5 each have two: Scene 3 and each other.
 
-**Floating clue.** Clue 5, *the Counterweight is a lock*. It is the clue the case can't do without. If the party misses it in Scenes 4 and 5, place it at the first place they look next: Brannoch, a drowned digger's last lucid words, the guild tally, or a Saint who speaks.
+**Floating clue.** Clue 5, *the Counterweight is a lock*. It is the clue the case can't do without. If the party misses it in Scenes 4 and 5, place it at the first place they look next: Brannoch, a drowned digger's last lucid words, the guild tally, or the Eldest Saint.
 
-**Leveraged clue.** The Saints answer questions only from someone who carries their flame (Scene 4).
+**Leveraged clue.** The Eldest Saint answers questions only from someone who carries a Saint's flame (Scene 4).
 
 **Pipe clues.** The diggers' tally-sticks count days by the water's height on the gallery wall (Scene 3). It pays off as the case clock. Corvane Hesk asks the party to weigh anything they bring out (Scene 1). It pays off at the bronze pan.
 

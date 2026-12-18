@@ -15,7 +15,7 @@ Three powers hold the barrow, and each fears the others. The **lost diggers** li
 | Setting | Acheron. The Karuun Barrows, the tomb-fields of the old empire (Acheron `01-the-world.md` §1.4). |
 | Party | 5 beginner characters built on the six generic Playbooks. No pregenerated characters. |
 | Length | One session, 4 to 6 hours. **PLAYTEST** |
-| Rules | Core Rules, the generic Playbooks, **Module F (Inquiry and Revelation)**. Module G (Spellcraft) and Module E (Factions) are optional. |
+| Rules | Core Rules, the generic Playbooks, **Module F (Inquiry and Revelation)**. Module A (Cyphers and Artifacts), Module G (Spellcraft) and Module E (Factions) are optional. |
 | Magic | *Magic Is Hungry*, raised to Risky 3 by *The Veil Is Thin at the Karuun Barrows* (Acheron `03-sorcery-configuration.md` §3.1). |
 | Scale | Distances are metric. Prices use Cheap, Fair and Dear (Acheron `04-equipment-and-treasure.md`). |
 

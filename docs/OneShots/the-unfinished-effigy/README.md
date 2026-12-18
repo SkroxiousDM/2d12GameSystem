@@ -1,8 +1,10 @@
-# Corpse Astray: The Salt-Heir's Grief
+# The Unfinished Effigy
 
 **Status:** Draft v0.1 for author review. Nothing here is approved, built or merged. Anything marked **PLAYTEST** is a proposal, not an operative rule.
 
 A one-shot for the Acheron setting (`docs/Acheron/`) and the 2d12 System, converted from *Corpse Astray*, the introductory adventure in *Swords of the Serpentine* (Pelgrane Press, pp. 370–405). The plot and structure are adapted; the text is new. Five beginner characters reach Vael Orrun on a river-trader that has just beaten off reavers, and find that somebody is buying the city's dead by the cartload.
+
+The title is the effigy of his mother that Antel carves in his front yard and never finishes. Uxorioth keeps him a perfectionist, and as long as the effigy isn't perfect, nothing else is ready either.
 
 A grieving stonecarver's son, Antel Varo, means to build a *fleshtangle* from stolen corpses and set it on his mother's salt-merchant family. A failing Karuun-era spirit rides inside him and is trying to stop him. A Gutter Guild thief named Donastra is trying to hurry him. If nobody intervenes, the thing will crawl through the drowned districts to the Salt Terraces and kill everyone in its way.
 
@@ -25,7 +27,7 @@ A grieving stonecarver's son, Antel Varo, means to build a *fleshtangle* from st
 | `02-scenes.md` | Seven scenes, from the reaver attack on the river to the aftermath |
 | `03-adversaries.md` | Adversary cards, the fleshtangle as a phased boss, and encounter scaling for 3 to 7 characters |
 | `04-rewards-and-aftermath.md` | Rewards, the Flayed Ledger, consequences and playtest notes |
-| `corpse-astray-feedback-sheet.md` | Playtest feedback sheet |
+| `the-unfinished-effigy-feedback-sheet.md` | Playtest feedback sheet |
 
 ## The scenes
 

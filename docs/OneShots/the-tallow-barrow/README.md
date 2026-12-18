@@ -27,6 +27,7 @@ Three powers hold the barrow, and each fears the others. The **lost diggers** li
 | `02-scenes.md` | Seven scenes, from the barrow-mouth to the way out |
 | `03-adversaries.md` | Adversary cards, the Drinker as a phased boss, and encounter scaling for 3 to 7 characters |
 | `04-rewards-and-aftermath.md` | Rewards, the Counterweight, consequences and playtest notes |
+| `the-tallow-barrow-feedback-sheet.md` | Playtest feedback sheet |
 
 ## The scenes
 

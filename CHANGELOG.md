@@ -6,6 +6,14 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ## [Unreleased]
 
+### Added — The Tallow Barrow: Acheron one-shot (2026-12-18)
+
+- Added `docs/OneShots/the-tallow-barrow/`: a README and four Markdown sections for an Acheron one-shot set in the Karuun Barrows, for five beginner characters, over 4 to 6 hours.
+- Investigation runs on Module F (Inquiry and Revelation), with the case clock *The Dark Comes Up*. Module G (Spellcraft) and Module E (Factions) are optional. The layout follows *The Unfinished Effigy*.
+- Three powers hold the barrow and fear one another: the lost diggers in the dark, the Wick-Saints in the light and the Drinker in the water. The Candle-Father is a false boss, and the treasure on the threshold is the lock.
+- Original work, all rights reserved like the rest of the repository. It was written independently and takes no text, names, maps or rewards from any published adventure (`04-rewards-and-aftermath.md` §4.5).
+- Every number is PLAYTEST. Borrowed Dead Kind Specials on non-Dead cards, the Counterweight's conduit effect and the Wick-Saints' shared True Name are open for review. No core rules or setting source files changed. Every section is below 28,000 bytes.
+
 ### Fixed — Web edition build (2026-12-17)
 
 - `web/build_html.py`: chapter references (`@chapter-descriptors[Chapter]` and the other two Step 5 links) now read "Chapter V" and link to the chapter page. The web `chapter()` accepts `ref-label`.

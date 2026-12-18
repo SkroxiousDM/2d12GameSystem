@@ -12,7 +12,7 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 - Investigation runs on Module F (Inquiry and Revelation), with the case clock *The Dark Comes Up*. Module G (Spellcraft) and Module E (Factions) are optional. The layout follows *The Unfinished Effigy*.
 - Three powers hold the barrow and fear one another: the lost diggers in the dark, the Wick-Saints in the light and the Drinker in the water. The Candle-Father is a false boss, and the treasure on the threshold is the lock.
 - Original work, all rights reserved like the rest of the repository. It was written independently and takes no text, names, maps or rewards from any published adventure (`04-rewards-and-aftermath.md` §4.5).
-- Every number is PLAYTEST. Borrowed Dead Kind Specials on non-Dead cards, the Counterweight's conduit effect and the Wick-Saints' shared True Name are open for review. No core rules or setting source files changed. Every section is below 28,000 bytes.
+- Every number is PLAYTEST. Rulings settled in review: a card may take a Special from another Kind's package at its listed cost (cross-Kind Specials, `03-adversaries.md`); the Counterweight is a ★ Module A artifact (§4.2); each Wick-Saint has its own True Name, written for the Eldest Saint; the Drinker is a Spirit run as Bound dead, following *The Unfinished Effigy*. Module A is now listed as optional. No core rules or setting source files changed. Every section is below 28,000 bytes.
 
 ### Fixed — Web edition build (2026-12-17)
 

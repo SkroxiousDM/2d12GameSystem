@@ -8,7 +8,7 @@ Format loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 
 ### Added — The Tallow Barrow: Acheron one-shot (2026-12-18)
 
-- Added `docs/OneShots/the-tallow-barrow/`: a README and four Markdown sections for an Acheron one-shot set in the Karuun Barrows, for five beginner characters, over 4 to 6 hours.
+- Added `docs/OneShots/the-tallow-barrow/`: a README, four Markdown sections and an A4 playtest feedback sheet for an Acheron one-shot set in the Karuun Barrows, for five beginner characters, over 4 to 6 hours.
 - Investigation runs on Module F (Inquiry and Revelation), with the case clock *The Dark Comes Up*. Module G (Spellcraft) and Module E (Factions) are optional. The layout follows *The Unfinished Effigy*.
 - Three powers hold the barrow and fear one another: the lost diggers in the dark, the Wick-Saints in the light and the Drinker in the water. The Candle-Father is a false boss, and the treasure on the threshold is the lock.
 - Original work, all rights reserved like the rest of the repository. It was written independently and takes no text, names, maps or rewards from any published adventure (`04-rewards-and-aftermath.md` §4.5).

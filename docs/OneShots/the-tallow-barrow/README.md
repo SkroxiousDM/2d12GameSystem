@@ -54,5 +54,3 @@ That's about 4 hours 20 minutes at the table, with an hour of slack inside the 6
 ## Licence
 
 Copyright © 2026 SkroxiousDM. All rights reserved, as for the rest of the repository (`README.md`, License).
-
-> **Author note, remove before publication.** This one-shot was written from scratch. It doesn't use the text, names, maps, factions, monsters, hooks, tells or rewards of any published adventure. Its design ideas are general ones: a site whose occupants fear one another, a false boss hiding the real threat, and a threshold that works as a lock. See `04-rewards-and-aftermath.md` §4.5 for the check.

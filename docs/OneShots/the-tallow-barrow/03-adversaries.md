@@ -4,6 +4,8 @@
 
 These cards use the core format and Rank table (Adversaries §2–§3) and the Acheron Dead Kind package (Acheron `05-bestiary.md`). Ordinary adversaries have no pools. Their sorcery is a priced Special, not Module G.
 
+**Cross-Kind Specials.** A card may take a Special from another Kind's package, core or Acheron, at its listed Woe cost, timing and procedure. Name the source package on the card. It counts toward the Rank's Special limit as usual (Adversaries §3, Step 5). **PLAYTEST**
+
 The site holds one monster type per power. Most of the session's fights are with living people: the diggers, and the drowned diggers who are still alive.
 
 ## 3.1 Cards
@@ -41,7 +43,8 @@ Role: Bulwark — uses the core Bulwark ability.
 Specials: Dread (0 Woe)
 Tell: one candle gutters, and every Saint in the hall turns toward it.
 Wants: the light kept burning.
-Note: a Saint whose candle is snuffed is Taken Out. A character carrying a Saint's flame isn't attacked (§2.4). As Bound dead, the Saints share one True Name, written by the GM (Module H.1). Without Module H, treat it as an ordinary weakness tag the PCs can Discover. **PLAYTEST**
+Note: a Saint whose candle is snuffed is Taken Out. A character carrying a Saint's flame isn't attacked (§2.4). As Bound dead, each Saint has its own True Name (Module H.1: no two creatures share one). Write one only for the Eldest Saint and for any other Saint a PC goes after. Without Module H, treat it as an ordinary weakness tag the PCs can Discover.
+True Name of the Eldest Saint (GM-only, optional, Module H; sample): *I always keep the last candle lit* (7 words). **PLAYTEST**
 
 ### Drowned Diggers — Human · Minion group · Brute   Threat 3
 Grit 3 · Guard +0 · Shrugs (Bodies) · Armour 0
@@ -50,7 +53,7 @@ Harm: *wounded −1* (bare hands, dragging)
 Power tags: *the Drinker's hands*, *feel no fear* · Weakness tags: *answer to their names*, *must stay in the water*
 Kind: Human, but they have no Morale while the Drinker holds them. Calling one by name and holding them above the water ends the hold.
 Role: Brute — **Heavy Hitter.** First successful Attack each exchange gets +1 Power.
-Specials: Clutching Hands (1 Woe; Dead Kind package, borrowed)
+Specials: Clutching Hands (1 Woe; cross-Kind, from the Dead Kind package)
 Tell: they all breathe in at once.
 Wants: nothing of their own.
 Note: they're alive. Killing them is a choice the table should see coming.
@@ -71,13 +74,14 @@ Grit 8 · Guard +2 · Shrugs 2 · Armour 0
 Attack +4 · Defend +3 · Feint +3 · Maneuver +6 · Other +4
 Harm: *drained −3* (it drinks through the skin)
 Power tags: *it is in the water*, *eleven centuries hungry*, *it drank a god* · Weakness tags: *held by the scale*, *slow in the light*
-Kind: Spirit
+Kind: **PLAYTEST.** A Spirit, run as Bound dead (Acheron `05-bestiary.md`), as for Uxorioth in *The Unfinished Effigy*: thinks, Feints, can be talked to but not frightened, no Morale. Held by *held by the scale*.
 Role: Controller — uses the core Controller ability.
 Specials (Phased Boss, Adversaries §9):
 - Dread (0 Woe, passive). When it is first seen, one character who can see it takes *rattled −1*. Resist normally.
 - Drink (2 Woe, Start). After a successful Attack, the target also takes *parched −1*, which only drinking clears. Drinking the floodwater clears it and makes that character a drowned digger at the end of the scene, unless they Resist.
-- Drag Under (3 Woe, Half; Dead Kind package, borrowed). Create a Truth: *The Water Rises Through the Floor*.
+- Drag Under (3 Woe, Half; Dead Kind package). Create a Truth: *The Water Rises Through the Floor*.
 Tell: every candle in the room leans toward the door.
+True Name (GM-only, optional, Module H; sample): *I always drink until the well is dry* (8 words). Without Module H, treat it as a weakness tag the party can Discover.
 Wants: to drink, and to keep drinking.
 Note: while the candle ring burns, invoke *slow in the light* freely. If the ring goes out, the Drinker's Maneuver rises to +8. If a matching counterweight goes back into the pan, the door closes and the Drinker is cut in half at the threshold. It is Taken Out.
 

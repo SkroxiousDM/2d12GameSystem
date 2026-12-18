@@ -90,7 +90,7 @@ Long halls lit with cold blue flame. Niches hold tallow-wrapped corpses, and som
 
 In play, a character who lights a candle from a Saint's flame and carries it can walk among the Saints unharmed. If the candle goes out, or the bearer attacks a Saint, the pass ends.
 
-**Leveraged clue: the Saints speak.** A Saint answers questions only from someone who carries its flame. It answers in the guild's dry way, by weight and measure. It gives the floating clue: *the salt in the pan weighs exactly what holds the door. Take it and the door is open.*
+**Leveraged clue: the Eldest Saint speaks.** The **Eldest Saint**, the oldest of the guild's masters, answers questions only from someone who carries a Saint's flame. It answers in the guild's dry way, by weight and measure. It gives the floating clue: *the salt in the pan weighs exactly what holds the door. Take it and the door is open.*
 
 **Insight.**
 

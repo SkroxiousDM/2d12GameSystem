@@ -5,7 +5,7 @@
 #columns(2, gutter: 6mm)[
 Use this module when magic should feel like a craft: something learned in parts, worked through a brew, a circle or a knotted cord, and never quite safe. Every spell is built from three parts: an #strong[Element] (what it touches), an #strong[Art] (what it does) and a #strong[Conduit] (how it is worked). Players combine them on the spot, or cast a #strong[rote], a written spell that is slightly easier to cast.
 
-The module adds no new Effects. Every spell resolves through a normal roll, normal Effects and normal complications. It replaces the Arcana Adept's Domain (G.1) and adds three optional costs (G.8). Tech Adepts, Weird Focuses and other casters keep their own rules.
+The module adds no new Effects. Every spell resolves through a normal roll, normal Effects and normal complications. It replaces the Arcana Adept's Domain (G.1), adds three optional costs (G.8) and one optional patron Favour (G.10). Tech Adepts, Weird Focuses and other casters keep their own rules.
 
 // PLAYTEST: the whole module is a proposal. Rote benefits, the Magic Truth ratings and the optional costs need testing.
 
@@ -128,7 +128,7 @@ You can buy off a backlash with Woe, mitigate it with surplus Power or Resist it
 
 === G.7 Limits <mod-spell-limits>
 - A spell buys only the Effects its Art permits, at the normal cost.
-- A spell grants no free Power, Weal or Tychē Points beyond its Element's Tag Power.
+- A spell grants no free Power, Weal or Tychē Points beyond its Element's Tag Power. A Blessing (G.10) is the one exception: it carries its own listed Power.
 - Spells can't undo being Taken Out or raise the dead. A spell that claims to is a plot device, not a rule.
 - A Truth above scene scale needs a ritual or a clock, as for any Create (@core-effects).
 
@@ -136,6 +136,16 @@ You can buy off a backlash with Woe, mitigate it with surplus Power or Resist it
 Use any, all or none. Each replaces nothing in G.4; it adds a price.
 
 #strong[Corruption.] Each caster has a 6-box Corruption track. Mark 1 box when you take a backlash you didn't buy off or reduce to none. At 3 boxes, the player and GM agree a #strong[corruption tag] that shows the craft's mark (#emph[frost follows her]). It's an additional double-sided tag (@core-tags): it can supply Power when relevant or be compelled (@core-tyche-points). It stays when the track clears. At 6 boxes, take a Pneuma Scar (@core-tier-6-scars) and clear the track. Each downtime stay (Module D) clears 1 box; without Module D, a week of rest does.
+
+#strong[Vow.] Use with Corruption. A caster with marked boxes may swear a Vow to clear them faster. It adds no currency; it spends the Goal you would write anyway (Module D.2).
+
+// PLAYTEST: the Vow's 3-box clear and the cost of losing your free Goal. Track how often Vows break, and whether casters always keep one running.
+- #strong[Swear it.] During a downtime stay (Module D), before a witness who can hold you to it: a temple, a patron or an elder witch. Spend 1 Check; no roll is needed. Without Module D, swear it during a week of rest.
+- #strong[It is your Goal.] The Vow is the Goal you write for the next expedition (@core-beliefs-goals-instincts): a concrete deed with a recognisable completion point that advances a Belief. It takes your Goal slot, so you write no other.
+- #strong[Pledge the boxes.] Clear up to 3 marked boxes at once, in place of the stay's usual 1. Mark them #emph[pledged] instead of erasing them. Pledged boxes count as clear while the Vow stands.
+- #strong[Keep it.] When the Goal is accomplished, the pledged boxes stay clear for good.
+- #strong[Break it.] If you abandon the Vow, knowingly act against it, or rewrite it as a Goal that no longer fits, every pledged box is marked again. If that brings the track to 6, take a Pneuma Scar (@core-tier-6-scars) and clear the track, as usual. If the fiction makes the Vow impossible through no fault of yours, the witness or the GM may release you, and the boxes stay clear.
+- #strong[One at a time.] A caster has one Vow. Swear a new one only after the last is kept, released or broken.
 
 #strong[Debt.] A spirit, patron or older witch pays the Pneuma price for you. Record a favour you owe them (Module E.7); without Module E, record the Truth #emph[Owes a Debt to the Bramble Mother] until it's settled. A creditor never pays for a spell against itself.
 
@@ -152,5 +162,39 @@ Use any, all or none. Each replaces nothing in G.4; it adds a price.
 - #strong[Backlash.] The GM states a moderate Weariness backlash: #emph[drained −2]. Wren spends 1 surplus Power to reduce it to minor, and takes #emph[winded −1]. Under the optional Corruption cost she'd also mark 1 box, because she didn't reduce it to none.
 - #strong[Afterward.] Wren has spent 1 Pneuma. Her last 1 Power becomes Weal. #emph[winded −1] recovers normally.
 
-#strong[Sources.] Module G adapts the Element, Art and Conduit structure and the list of dangers from #link("https://levikornelsen.itch.io/witchery")[Witchery: A System of Magic for Tabletop Roleplaying]."Some text is from Witchery by Levi Kornelsen; used with permission."
+=== G.10 Patron Favour (Optional) <mod-spell-patron-favour>
+// PLAYTEST: the whole option is a proposal. Check how often casters hold Favour, whether it makes Magic Is Hungry and Magic Is Wild trivial for patron casters, and whether the Blessing's 2 Power is too generous.
+Use this option when a caster's power comes from a patron: a god, a spirit, an order or an elder witch. It adds no pool and no currency. #strong[Favour] is a yes-or-no standing: you hold it or you don't.
+
+#strong[The patron.] Record the patron as a character Truth (@core-establishing-recording):
+- Its name, 2 or 3 #strong[tenets] (short, observable conduct, such as #emph[never refuse a hungry guest]) and 2 or 3 Elements it holds, its #strong[domain].
+- A #strong[patron tag]: an additional double-sided tag (@core-tags), like the corruption tag in G.8 (#emph[Sworn to the Bramble Mother]). It can supply Power when relevant or be compelled (@core-tyche-points).
+
+Tenets are not Beliefs. Breaking one costs Favour, and never earns or costs a Tychē Point. Acting against a Belief still carries no automatic penalty (@core-reviewing-beliefs-instincts).
+
+#strong[Gaining Favour.] Accept a compel on your patron tag whose complication follows from a tenet. If you don't hold Favour, gain it, in addition to the Tychē Point. Compelling yourself counts. Refusing the compel pays the usual Tychē Point and gains no Favour. Record Favour as a Truth: #emph[In Favour of the Bramble Mother], scoped to the patron's domain and ending when it is spent or lost.
+
+#strong[Holding Favour.] While you hold Favour, your spells in the patron's domain aren't Risky: the GM calls no Risk die for them, whatever the Magic Truth says (G.3). Apply this before other changes, such as Blood Price (G.8). The GM may still spend 1 Woe to make the roll Risky 1 (@core-risky-rolls). Complications on the dice still cause backlash; only the independent Risk die is removed.
+
+#strong[Spending Favour: a Blessing.] Before rolling, spend Favour on a spell in the patron's domain that the GM would set at Hard 18 or lower. The spell succeeds automatically (@core-outcomes):
+- Pay the usual Pneuma price. No roll, no Risk die and no backlash.
+- The spell generates 2 Power plus its Element's Tag Power. Buy Effects with it as normal.
+- In a scripted conflict, it keeps its permissions, stakes and assigned turn.
+- The Favour ends.
+
+A spell above Hard 18 can't be a Blessing, but holding Favour still removes its Risk die.
+
+#strong[Faltering.] When you would knowingly act against a tenet at a moment that matters, the GM says so before you commit, and you may choose. If you do, you lose Favour at once. You can't regain it until you accomplish a Goal that makes amends, one that the GM and player agree.
+
+#strong[Limits.]
+- Favour grants no Tychē Points, Weal or Woe, and it doesn't clear Corruption.
+- One patron at a time. Favour applies only to spells in that patron's domain.
+- A Debt (G.8) owed to your own patron doesn't change any of this.
+
+#strong[Open rulings.]
+- Whether a downtime endeavour, such as tending a shrine, can also earn Favour.
+- Whether a table should cap how many Blessings a caster can have per session.
+- Whether a patron's tag counts toward the tag cap. This draft treats it as additional, like the corruption tag.
+
+#strong[Sources.] Module G adapts the Element, Art and Conduit structure and the list of dangers from #link("https://levikornelsen.itch.io/witchery")[Witchery: A System of Magic for Tabletop Roleplaying]."Some text is from Witchery by Levi Kornelsen; used with permission." G.8's Vow and G.10 adapt the ideas of the Cultist's Favour in #emph[Tales of Argosa] (Pickpocket Press) and of temple vows in #emph[Witches of the Wenderweald] (Odinson Games).
 ]

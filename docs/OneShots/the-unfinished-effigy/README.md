@@ -2,7 +2,7 @@
 
 **Status:** Draft v0.1 for author review. Nothing here is approved, built or merged. Anything marked **PLAYTEST** is a proposal, not an operative rule.
 
-A one-shot for the Acheron setting (`docs/Acheron/`) and the 2d12 System, converted from *Corpse Astray*, the introductory adventure in *Swords of the Serpentine* (Pelgrane Press, pp. 370–405). The plot and structure are adapted; the text is new. Five beginner characters reach Vael Orrun on a river-trader that has just beaten off reavers, and find that somebody is buying the city's dead by the cartload.
+A one-shot for the Acheron setting (`docs/Acheron/`) and the 2d12 System. Five beginner characters reach Vael Orrun on a river-trader that has just beaten off reavers, and find that somebody is buying the city's dead by the cartload.
 
 The title is the effigy of his mother that Antel carves in his front yard and never finishes. Uxorioth keeps him a perfectionist, and as long as the effigy isn't perfect, nothing else is ready either.
 
@@ -49,24 +49,3 @@ A grieving stonecarver's son, Antel Varo, means to build a *fleshtangle* from st
 - **Adversaries.** All cards follow the core format (Adversaries §2–§3). Ordinary adversaries have no pools; their sorcery is a priced Special.
 - **Beginners.** Scene 1 is a teaching fight. Tell the players up front that their pools refresh before Scene 3 (§2.1).
 
-## Conversion notes
-
-| *Swords of the Serpentine* | This conversion |
-|---|---|
-| Eversink, the Tangle, Alderhall | Vael Orrun, the Chisel Rows (a sinking stonecutters' district), the Salt Terraces |
-| Ancient Nobility, the Valori | The salt-houses; House Varo |
-| Church of Denari, Inquisitors | The Silent Chapter of Hethra |
-| Small god Uxorioth | Uxorioth, a nearly forgotten Karuun-era spirit and Antel's patron (Debt, Module G.8) |
-| Zelgrieb's Notebook of Dissection | The Flayed Ledger of Zelgrieb, a Karuun binding-hunter's grimoire |
-| Pirates of Min | River reavers out of the Salt Kingdoms |
-| Investigative abilities, core leads | Skills and core clues (Module F.1) |
-| Health and Morale, Mooks, Refresh tokens | Shared Disposition, minion groups, statuses; no tokens |
-| Corruption, Spheres | Module G Corruption track; Elements Blood and Shade |
-| Wealth awards | Cheap, Fair and Dear rewards |
-| Advancement points | XP (Core Rules §12) |
-
-## Credits
-
-Adapted from *Corpse Astray*, *Swords of the Serpentine* by Kevin Kulp and Emily Dresner, published by Pelgrane Press. Plot and structure are used as a basis for a private conversion; no text is reproduced. Module G adapts material from *Witchery* by Levi Kornelsen, as credited in the core rulebook.
-
-> **Editorial query:** confirm the publication status and licence position before this conversion leaves the repository or appears on the website. *Swords of the Serpentine* content is not Open Game Content.

@@ -1,4 +1,4 @@
-# Corpse Astray: Playtest Feedback Sheet
+# The Unfinished Effigy: Playtest Feedback Sheet
 
 **Status:** Draft v0.1 for author review. Nothing here is approved or merged.
 

@@ -72,7 +72,7 @@ Fill this in during and right after the session. The GM keeps the log in Part B.
 | Something drinks through the water; the drowned diggers are its hands | | | |
 | The Counterweight is a lock; the statue is worked from below | | | |
 
-If the last clue floated, where did it land? Brannoch / Merrit / guild tally / a Saint / other:
+If the last clue floated, where did it land? Brannoch / Merrit / guild tally / the Eldest Saint / other:
 
 ### B4. Insight (Module F.2–F.3)
 
@@ -121,10 +121,10 @@ Did anyone find the guild tally's weight (§2.4)? Yes / No. Did anyone find the 
 
 | Question | What happened | Verdict |
 |---|---|---|
-| Borrowed Dead Kind Specials on the drowned diggers and the Drinker | | |
-| The Counterweight's conduit effect and *thirsty* cost (§4.2) | | |
-| The Wick-Saints' shared True Name | | |
-| The Drinker as a Spirit, not Dead | | |
+| Cross-Kind Specials: Clutching Hands on the drowned diggers | | |
+| The Counterweight as a Module A artifact: Risky 1 lower, depletion, *thirsty* quirk (§4.2) | | |
+| The Wick-Saints' True Names: one each, the Eldest Saint's written | | |
+| The Drinker as a Spirit run as Bound dead | | |
 
 ## Part C: Player sheet
 

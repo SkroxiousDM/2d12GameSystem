@@ -141,15 +141,17 @@ Ratings and Threat stay the same at every party size. Add or remove whole groups
 
 | Encounter | Budget | 3 PCs | 4 PCs | 5 PCs (baseline) | 6 PCs | 7 PCs |
 |---|---|---|---|---|---|---|
-| Scene 1 Reavers | Standard | Precia + 1 group (8), +1 group reinforcement | Precia + Kossos (10), +1 group | Precia + Kossos + 1 group (13), +1 group | same + 1 group (16) | same (16), +1 group |
+| Scene 1 Reavers | Standard | Precia + 1 group (8), +1 group reinforcement | Precia + Kossos (10), +1 group | Precia + Kossos + 1 group (13), +1 group | same as 5 (13), +1 group reinforcement (16) | Precia + Kossos + 2 groups (16), +1 group |
 | Scene 3 Corpse-takers | Easy | 1 hireling group (3) | same | same | 2 groups (6) | same |
-| Scene 5 Mock House | Standard | Donastra + Lugo (8) | Donastra + Lugo + 1 group (11) | Donastra + Lugo + 2 groups (14) | same + 1 group (17) | same (17) |
-| Scene 5, clock 4+ | Hard | add 1 group | add 1 group | add 1 group (17) | add 1 group | add 1 group |
+| Scene 5 Mock House | Standard | Donastra + Lugo (8) | Donastra + Lugo + 1 group (11) | Donastra + Lugo + 2 groups (14) | same as 5 (14) | same + 1 group (17) |
+| Scene 5, clock 4+ | Hard | add 1 group | add 1 group | add 1 group (17) | add 1 group (17) | add 1 group (20) |
 | Scene 6 Fleshtangle | Standard | Fleshtangle (8) | Fleshtangle (8) | Fleshtangle + Donastra or 1 group (11–13) | Fleshtangle + Donastra (13) + 1 group | same (16) |
 
 **Scene 1 reinforcements.** The second wave arrives at the end of the first exchange (Adversaries reinforcement rules). The source's goal is a fight that doesn't drag: two waves, then the captain. If the party is struggling, let the reinforcement stay on the barge.
 
 **Beginners.** Scene 1 sits at Standard for 5 characters with the reinforcement pushing toward Hard. That's intended: their pools refresh after it. Scene 6 is Standard because it has lethal stakes. **PLAYTEST:** watch whether 5 beginners can bring down a Great phased boss before it uses Rise Again.
+
+**Six characters.** **PLAYTEST.** Scene 1 and Scene 5 use the 5-character layout. The sixth character adds actions on the party's side, so the opposition does not grow. Scene 1 totals 16 with the reinforcement (P + 2, a notch under Hard) and Scene 5 totals 14 (P), or 17 (P + 3) at clock 4 or more. Scene 3 uses two hireling groups (6, within Easy at ½P = 7).
 
 **Changing the party mid-session.** If a character drops out or joins, change one group at the next scene, not mid-conflict.
 

@@ -36,6 +36,15 @@ The reavers' captain is **Precia Coin-Tongue**, an exile from Vael Orrun with a 
 
 **Overboard.** A character knocked overboard makes an Athletics action at Standard 15 to catch the rail. On a failure they are in the water and take *chilled −1*; getting back aboard is a further Athletics action at Easy 12 in calm weather, Hard 18 in a storm. A character with a heavy armour tag has the weakness *sinks like a stone* while swimming. Nameless reavers who go overboard are gone.
 
+**Complications.** *Suggested, not rules.* When a roll below gives Success with Complication, Failure with Complication or Critical Failure, or when a Risky die or the GM's Woe adds one, pick a row or invent one. Name the danger before the roll. State the concrete consequence and its severity before the player chooses a response (Core Rules §2.5–2.6). A Critical Failure is always major. A complication can't cancel a purchased Effect, and it can't make a core clue unreachable.
+
+| Roll | Named danger | Minor (1 Woe) | Moderate (2 Woe) | Major (3 Woe) |
+|---|---|---|---|---|
+| Stealth, Easy 12 (start unseen) | A reaver spots you | One reaver sees you and the surprise is lost | The reavers shout a warning and Precia targets you first | Kossos cuts you off from the crew |
+| Athletics, Standard 15 (catch the rail) | Going over | A small item goes into the river | You are in the water (*chilled −1*, per the Overboard rule) | Something in the water takes hold of you |
+| Athletics, Easy 12 or Hard 18 (back aboard) | Current and weight | You surface downstream and lose a round | You come up beside the *Squandered Hope* | Gear is lost to the river |
+| Persuade, Intimidate, Deceive or Empathy (captives) | The captive learns what you want | The captive starts bargaining | The captive gives a false lead | Crew see you hurt a prisoner and Barran's trust drops |
+
 **If the party loses.** They are Taken Out, not dead (Core Rules §6.4). The reavers set the survivors back aboard the plundered *Shining Coin*, load it with every corpse from both crews and let it sail on. They don't say why.
 
 **Treasure and prize.** The barge's hold is empty. The reavers buried their takings on a reed-island. A hard-to-read map on Precia is a hook for another session. If the barge is taken, Captain Barran sails it to port and every hand gets a Fair share at the end of the adventure. The barge belongs to the salt-house that owns the *Shining Coin*.
@@ -132,6 +141,15 @@ Help the players sum up, if needed:
 
 The scene ends when the party knows the corpse-takers were false and decides where to go. A party that spends a Tychē Point or uses a Contact Insight to know Donastra or Antel already should be rewarded. A tavern night is a good chance for a refresh opportunity (Module F.4), and for Donastra's people to start a brawl if the case clock is at 2 or more.
 
+**Complications.** *Suggested, not rules.* When a roll below gives Success with Complication, Failure with Complication or Critical Failure, or when a Risky die or the GM's Woe adds one, pick a row or invent one. Name the danger before the roll. State the concrete consequence and its severity before the player chooses a response (Core Rules §2.5–2.6). A Critical Failure is always major. A complication can't cancel a purchased Effect, and it can't make a core clue unreachable.
+
+| Roll | Named danger | Minor (1 Woe) | Moderate (2 Woe) | Major (3 Woe) |
+|---|---|---|---|---|
+| Intimidate or Persuade (hirelings) | They bolt or shout | One slips away with the cart | The harbour-reeve moves to protect his bribe | The hirelings call the quay and the party looks like the aggressors |
+| Notice or Empathy (spot the fakes) | They see you looking | They load faster | They leave before you learn more | A watcher on the quay is signalled |
+| Lore or Investigate (the Mock House) | Gossip travels | A rumour reaches the Rows that strangers are asking | A false location mixes in | The question is overheard (tick the case clock 1 segment) |
+| Arcana (a dead hireling's ghost) | The dead man is furious | He begs you not to carry his body | He gives the names but fights your approach | He lashes out and the body you carry becomes the one the Mock House wants |
+
 ## 2.4 Scene 4: Into the Chisel Rows
 
 **Type:** Montage or Alternate · **Lead-in:** Scene 3 · **Lead-out:** Scene 5
@@ -145,4 +163,12 @@ A character may follow the false corpse-takers' boat. Make it a Stealth action a
 ### Montage
 
 If nobody is following the boat, run one round of shared narration, as in Scene 2. Prompts: a cutpurse, a flooded alley, a moneylender who won't take no, a guild toll, a carver who wants to sell an effigy, a tavern too good to pass. The Mock House is easy to find once you're in the Rows; everybody knows it.
+
+**Complications.** *Suggested, not rules.* When a roll below gives Success with Complication, Failure with Complication or Critical Failure, or when a Risky die or the GM's Woe adds one, pick a row or invent one. Name the danger before the roll. State the concrete consequence and its severity before the player chooses a response (Core Rules §2.5–2.6). A Critical Failure is always major. A complication can't cancel a purchased Effect, and it can't make a core clue unreachable.
+
+| Roll | Named danger | Minor (1 Woe) | Moderate (2 Woe) | Major (3 Woe) |
+|---|---|---|---|---|
+| Stealth, Standard 15 (follow the boat) | They look back | You lose the boat for a canal or two | You are noticed (the scene's own failure: clock +1 and *Ambush at the Canal Stair*) | The party is split |
+
+The montage has no rolls. If a table wants one, use *a cutpurse* (a small item goes missing), *a flooded alley* (gear is soaked) or *a guild toll* (you pay more) as the complication prompts. Treat them as hooks, not required rolls.
 

@@ -1,0 +1,63 @@
+diff --git a/docs/OneShots/the-unfinished-effigy/02-scenes.md b/docs/OneShots/the-unfinished-effigy/02-scenes.md
+index 323c936..12e7989 100644
+--- a/docs/OneShots/the-unfinished-effigy/02-scenes.md
++++ b/docs/OneShots/the-unfinished-effigy/02-scenes.md
+@@ -30,7 +30,7 @@ The reavers' captain is **Precia Coin-Tongue**, an exile from Vael Orrun with a
+ 
+ - **Intent.** Reavers: kill the crew and take the hold. Party: drive the reavers off the deck.
+ - **Where are you?** Ask each player where they stand and how close to the reavers. A character who wants to start unseen makes a Stealth action at Easy 12. On a success they begin with Gain Position for their first scripted action (Core Rules §2.4, §10.6).
+-- **Who fights.** See `03-adversaries.md` §3.2. At 5 characters, Precia, Kossos and one reaver group start on deck, with a second reaver group as a reinforcement at the end of the first exchange. Use the same layout at 6 characters. The sixth character adds no adversaries.
++- **Who fights.** See `03-adversaries.md` §3.2. At 4 to 6 characters, Precia and Kossos start on deck, with one reaver group as a reinforcement at the end of the first exchange. The fifth and sixth characters add no adversaries.
+ - **Teaching fight.** Tell the players before the first volley: *this fight is a lesson; your pools refresh before Scene 3.* Narratively, days pass on the river. Encourage them to spend Effort, burn tags and try Specials.
+ - **Captain down.** If Precia and Kossos are both Taken Out, the reaver groups flee at once (Adversaries §4, Human: Morale). The survivors on the barge cut the lines and run upriver.
+ 
+diff --git a/docs/OneShots/the-unfinished-effigy/03-adversaries.md b/docs/OneShots/the-unfinished-effigy/03-adversaries.md
+index b2ead69..36947ac 100644
+--- a/docs/OneShots/the-unfinished-effigy/03-adversaries.md
++++ b/docs/OneShots/the-unfinished-effigy/03-adversaries.md
+@@ -31,17 +31,17 @@ Tell: she salutes before she lunges.
+ Wants: style, the bounty off her head and a good story.
+ Note: she flirts through swordplay, using Feints and Maneuvers to disarm and trip. If someone is truly trying to kill her, she stops playing. If she goes overboard, she survives, somehow.
+ 
+-### Kossos, the First Mate — Human · Established · Brute   Threat 5
++### Kossos, the First Mate — Human · Established · Skirmisher   Threat 5
+ Grit 5 · Guard +1 · Shrugs 1 · Armour 1
+-Attack +4 · Defend +2 · Feint +0 · Maneuver +0 · Other +2
++Attack +2 · Defend +2 · Feint +0 · Maneuver +4 · Other +2
+ Harm: *battered −3* (iron-shod maul)
+-Power tags: *arms like hawsers*, *heavy maul*, *battered mail* · Weakness tags: *slow-witted*, *can't bear to be laughed at*
++Power tags: *arms like hawsers*, *shoulders through a crowd*, *battered mail* · Weakness tags: *slow-witted*, *can't bear to be laughed at*
+ Kind: Human (Morale, can be talked to)
+-Role: Brute — **Heavy Hitter.** First successful Attack each exchange gets +1 Power.
++Role: Skirmisher — **Hit and Run.** A successful Maneuver also removes 1 Disposition from the opponent.
+ Specials: Dirty Trick (1 Woe: a shove that sends someone staggering toward the rail)
+-Tell: he grins and spits on his palms.
++Tell: he spits on his palms and steps round to your open side.
+ Wants: to follow orders and break something.
+-Note: his mail gives him *sinks like a stone* if he goes in the water. Mockery in front of the crew invokes *can't bear to be laughed at*.
++Note: he fights by shoving, tripping and crowding people toward the rail, not by trading blows. His mail gives him *sinks like a stone* if he goes in the water. Mockery in front of the crew invokes *can't bear to be laughed at*. **PLAYTEST:** rebuilt from Brute to Skirmisher so that Scene 1 suits beginners; see §3.2.
+ 
+ ### Donastra's Hirelings — Human · Minion group · Skirmisher   Threat 3
+ Grit 3 · Guard +0 · Shrugs (Bodies) · Armour 0
+@@ -141,17 +141,17 @@ Ratings and Threat stay the same at every party size. Add or remove whole groups
+ 
+ | Encounter | Budget | 3 PCs | 4 PCs | 5 PCs (baseline) | 6 PCs | 7 PCs |
+ |---|---|---|---|---|---|---|
+-| Scene 1 Reavers | Standard | Precia + 1 group (8), +1 group reinforcement | Precia + Kossos (10), +1 group | Precia + Kossos + 1 group (13), +1 group | same as 5 (13), +1 group reinforcement (16) | Precia + Kossos + 2 groups (16), +1 group |
++| Scene 1 Reavers | Standard | Precia + 1 group (8), +1 group reinforcement | Precia + Kossos (10), +1 group | same as 4 (10), +1 group | same as 4 (10), +1 group | Precia + Kossos + 1 group (13), +1 group |
+ | Scene 3 Corpse-takers | Easy | 1 hireling group (3) | same | same | 2 groups (6) | same |
+ | Scene 5 Mock House | Standard | Donastra + Lugo (8) | Donastra + Lugo + 1 group (11) | Donastra + Lugo + 2 groups (14) | same as 5 (14) | same + 1 group (17) |
+ | Scene 5, clock 4+ | Hard | add 1 group | add 1 group | add 1 group (17) | add 1 group (17) | add 1 group (20) |
+ | Scene 6 Fleshtangle | Standard | Fleshtangle (8) | Fleshtangle (8) | Fleshtangle + Donastra or 1 group (11–13) | Fleshtangle + Donastra (13) + 1 group | same (16) |
+ 
+-**Scene 1 reinforcements.** The second wave arrives at the end of the first exchange (Adversaries reinforcement rules). The source's goal is a fight that doesn't drag: two waves, then the captain. If the party is struggling, let the reinforcement stay on the barge.
++**Scene 1 reinforcements.** The reaver group arrives at the end of the first exchange (Adversaries reinforcement rules). The source's goal is a fight that doesn't drag: the captain and her mate, then a wave over the rail. If the party is struggling, let the reinforcement stay on the barge.
+ 
+-**Beginners.** Scene 1 sits at Standard for 5 characters with the reinforcement pushing toward Hard. That's intended: their pools refresh after it. Scene 6 is Standard because it has lethal stakes. **PLAYTEST:** watch whether 5 beginners can bring down a Great phased boss before it uses Rise Again.
++**Beginners.** Scene 1 is a teaching fight. At 4 to 6 characters it totals 13 with the reinforcement (P + 1, P and P − 1), and Kossos is a Skirmisher, not a Brute, so that his hits don't decide the fight in one exchange. **PLAYTEST:** in simulation the party wins about three fights in four at 4 to 6 characters; see `docs/design/Rules Audit/simplicity-flow/effigy-scene-1-balance-notes.md`. Their pools refresh after it. Scene 6 is Standard because it has lethal stakes. **PLAYTEST:** watch whether 5 beginners can bring down a Great phased boss before it uses Rise Again.
+ 
+-**Six characters.** **PLAYTEST.** Scene 1 and Scene 5 use the 5-character layout. The sixth character adds actions on the party's side, so the opposition does not grow. Scene 1 totals 16 with the reinforcement (P + 2, a notch under Hard) and Scene 5 totals 14 (P), or 17 (P + 3) at clock 4 or more. Scene 3 uses two hireling groups (6, within Easy at ½P = 7).
++**Six characters.** **PLAYTEST.** Scene 1 uses the 4-character layout and Scene 5 uses the 5-character layout. The sixth character adds actions on the party's side, so the opposition does not grow. Scene 1 totals 13 with the reinforcement (P − 1) and Scene 5 totals 14 (P), or 17 (P + 3) at clock 4 or more. Scene 3 uses two hireling groups (6, within Easy at ½P = 7).
+ 
+ **Changing the party mid-session.** If a character drops out or joins, change one group at the next scene, not mid-conflict.
+ 

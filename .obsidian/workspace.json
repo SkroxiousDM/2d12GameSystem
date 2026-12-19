@@ -8,27 +8,27 @@
         "type": "tabs",
         "children": [
           {
-            "id": "87f15a16561be1d6",
-            "type": "leaf",
-            "state": {
-              "type": "typst-source",
-              "state": {
-                "file": "docs/2d12System/the-2d12-system-v2-core-rulebook.typ"
-              },
-              "icon": "file-type",
-              "title": "the-2d12-system-v2-core-rulebook"
-            }
-          },
-          {
             "id": "d0bb053ff464a65a",
             "type": "leaf",
             "state": {
-              "type": "typst-source",
+              "type": "markdown",
               "state": {
-                "file": "docs/2d12System/chapter-2.9-momentum-and-woe.typ"
+                "file": "docs/OneShots/the-unfinished-effigy/02.5-scenes.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
               },
-              "icon": "file-type",
-              "title": "chapter-2.9-momentum-and-woe"
+              "icon": "lucide-file",
+              "title": "02.5-scenes"
             }
           }
         ]
@@ -57,7 +57,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/OneShots/Aasiya_wandering_scholar.md",
+                "file": "docs/OneShots/the-unfinished-effigy/the-unfinished-effigy-feedback-sheet.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": true,
@@ -72,11 +72,35 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "Aasiya_wandering_scholar"
+              "title": "the-unfinished-effigy-feedback-sheet"
+            }
+          },
+          {
+            "id": "2319149d7db20f92",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "docs/OneShots/the-unfinished-effigy/02-scenes.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": true,
+                "backlinkOpts": {
+                  "collapseAll": false,
+                  "extraContext": false,
+                  "sortOrder": "alphabetical",
+                  "showSearch": false,
+                  "searchQuery": "",
+                  "backlinkCollapsed": false,
+                  "unlinkedCollapsed": true
+                }
+              },
+              "icon": "lucide-file",
+              "title": "02-scenes"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -241,44 +265,44 @@
       "bases:Create new base": false
     }
   },
-  "active": "93c8a2f3c66eeba5",
+  "active": "7b84c46cc61e5997",
   "lastOpenFiles": [
+    "docs/OneShots/the-unfinished-effigy/02-scenes.md",
+    "docs/OneShots/the-unfinished-effigy/02.5-scenes.md",
+    "docs/OneShots/Aasiya_wandering_scholar.md",
+    "docs/OneShots/the-unfinished-effigy/Player sheet.md",
+    "docs/OneShots/the-unfinished-effigy/the-unfinished-effigy-feedback-sheet.md",
+    "docs/OneShots/the-unfinished-effigy/README.md",
+    "docs/OneShots/the-unfinished-effigy/04-rewards-and-aftermath.md",
+    "docs/OneShots/the-unfinished-effigy/03-adversaries.md",
+    "docs/OneShots/the-unfinished-effigy/01-premise-and-case.md",
+    "docs/OneShots/the-tallow-barrow/01-premise-and-case.md",
+    "docs/OneShots/the-tallow-barrow/the-tallow-barrow-feedback-sheet.md",
+    "docs/OneShots/the-tallow-barrow/README.md",
+    "docs/OneShots/the-tallow-barrow/04-rewards-and-aftermath.md",
+    "docs/OneShots/the-tallow-barrow/03-adversaries.md",
+    "docs/OneShots/the-tallow-barrow/02-scenes.md",
+    "docs/OneShots/the-tallow-barrow",
+    "docs/OneShots/the-unfinished-effigy",
+    "docs/OneShots/fallen-star-the-cold-mercy/README.md",
+    "docs/OneShots/fallen-star-the-cold-mercy/06-source-licence.md",
+    "docs/OneShots/fallen-star-the-cold-mercy/05-adaptation-and-review.md",
+    "docs/OneShots/fallen-star-the-cold-mercy/04-table-aids.md",
+    "docs/OneShots/fallen-star-the-cold-mercy/01-bellwether-and-the-depot.md",
+    "docs/OneShots/fallen-star-the-cold-mercy/02-the-cinder-road.md",
+    "docs/OneShots/fallen-star-the-cold-mercy/03-mercy-mine.md",
+    "docs/OneShots/fallen-star-the-cold-mercy/00-read-first.md",
+    "docs/OneShots/fallen-star-the-cold-mercy",
+    "docs/2d12System/chapter-3-module-i-oracle.typ",
+    "changelog/2026-12-16-fallen-star-cold-mercy.md",
     "pdf/tod-2d12-character-sheet.pdf",
     "docs/design/tod-frontier-rules-alignment-design-note.md",
     "docs/OneShots/bronze-bone-black-water/bronze-bone-black-water-feedback-sheet.md",
-    "docs/OneShots/bronze-bone-black-water/04-rewards-and-aftermath.md",
-    "docs/OneShots/bronze-bone-black-water/README.md",
-    "docs/OneShots/bronze-bone-black-water/03-adversaries.md",
-    "docs/OneShots/bronze-bone-black-water/01-premise-and-approach.md",
-    "docs/OneShots/bronze-bone-black-water/02-the-caverns.md",
     "docs/OneShots/bronze-bone-black-water",
-    "file:C:/Users/SkroxiousDM/Downloads/Aasiya_wandering_scholar.md",
-    "docs/OneShots/Aasiya_wandering_scholar.md",
     "docs/2d12System/the-2d12-system-v2-core-rulebook.typ",
     "pdf/the-2d12-system-v2-core-rulebook-print-a4.pdf",
     "pdf/blank-adversary-cards.pdf",
     "docs/2d12System/blank-adversary-cards.typ",
-    "docs/2d12System/authors-note.typ",
-    "docs/2d12System/blank-adversary-card.typ",
-    "docs/AetasObscura/aetas-obscura-setting-bible/09-cult-of-mormo.md",
-    "docs/AetasObscura/aetas-obscura-setting-bible/11-locations-timeline-running-glossary.md",
-    "docs/AetasObscura/aetas-obscura-setting-bible/08-dagon-yith-apokryphon.md",
-    "docs/AetasObscura/aetas-obscura-setting-bible/README.md",
-    "docs/AetasObscura/aetas-obscura-setting-bible/10-historical-magi.md",
-    "docs/AetasObscura/aetas-obscura-setting-bible/05-concordat-and-seven-seals.md",
-    "docs/AetasObscura/aetas-obscura-setting-bible/07-twilight-courts-and-black-pharaoh.md",
-    "docs/AetasObscura/aetas-obscura-setting-bible/03-secret-history-nephilim.md",
-    "docs/AetasObscura/aetas-obscura-setting-bible/02-cosmology.md",
-    "docs/AetasObscura/aetas-obscura-setting-bible/06-sanguine-courts.md",
-    "docs/AetasObscura/aetas-obscura-setting-bible/04-secret-history-ages.md",
-    "docs/AetasObscura/aetas-obscura-setting-bible/01-premise-and-world.md",
-    "docs/AetasObscura/aetas-obscura-setting-bible",
-    "pdf/qr-sheet-core-resolution.pdf",
-    "pdf/qr-sheet-conflicts.pdf",
-    "docs/design/acheron-setting-design-note.md",
-    "docs/design/Rules Audit/simplicity-flow/true-names-pass1-notes.md",
-    "docs/design/Rules Audit/simplicity-flow/priority-1-action-sequence-notes.md",
-    "docs/design/Rules Audit/simplicity-flow/priority-1-action-sequence-addendum-notes.md",
     "docs/2d12System/art/playbooks/generic/06-adept.png",
     "docs/2d12System/art/playbooks/generic/06-adept.jpg",
     "docs/2d12System/art/playbooks/generic/05-explorator.png",

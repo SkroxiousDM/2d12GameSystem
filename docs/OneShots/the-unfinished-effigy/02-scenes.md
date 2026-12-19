@@ -30,7 +30,7 @@ The reavers' captain is **Precia Coin-Tongue**, an exile from Vael Orrun with a 
 
 - **Intent.** Reavers: kill the crew and take the hold. Party: drive the reavers off the deck.
 - **Where are you?** Ask each player where they stand and how close to the reavers. A character who wants to start unseen makes a Stealth action at Easy 12. On a success they begin with Gain Position for their first scripted action (Core Rules §2.4, §10.6).
-- **Who fights.** See `03-adversaries.md` §3.2. At 5 characters, Precia, Kossos and one reaver group start on deck, with a second reaver group as a reinforcement at the end of the first exchange.
+- **Who fights.** See `03-adversaries.md` §3.2. At 5 characters, Precia, Kossos and one reaver group start on deck, with a second reaver group as a reinforcement at the end of the first exchange. Use the same layout at 6 characters. The sixth character adds no adversaries.
 - **Teaching fight.** Tell the players before the first volley: *this fight is a lesson; your pools refresh before Scene 3.* Narratively, days pass on the river. Encourage them to spend Effort, burn tags and try Specials.
 - **Captain down.** If Precia and Kossos are both Taken Out, the reaver groups flee at once (Adversaries §4, Human: Morale). The survivors on the barge cut the lines and run upriver.
 
@@ -90,7 +90,7 @@ They want as many bodies as they can load into their canal-boat, fast. If the pa
 - **Empathy.** They're trying to sound like licensed corpse-takers and lying badly.
 - **Arcana.** The vision from Scene 1 comes back.
 
-They are a minion group (`03-adversaries.md`). They won't fight to the death. Threatened, they bluff, then give in and try to run later. They protect the cart and the boat, and they'll trade what they know to stay out of the harbour-reeve's cells.
+They are one minion group at 5 characters and two at 6 (`03-adversaries.md` §3.2). They won't fight to the death. Threatened, they bluff, then give in and try to run later. They protect the cart and the boat, and they'll trade what they know to stay out of the harbour-reeve's cells.
 
 ### Core clues
 
@@ -234,6 +234,8 @@ A failed stealth action ticks the case clock 1 segment and alerts the house (see
 **Lugo** is an old salt-pan labourer who keeps watch from the balcony with a bottle. He looks like a nosy neighbour. He spent his life in the Varo salt-pans for pennies and will help anything that hurts that family. See his card.
 
 **Invited in.** If Antel trusts the party, he gives them a tour, hirelings close behind, Uxorioth making dry remarks only the spirit-sighted can hear. He treats the merged dead like an old family friend and doesn't understand the party's reaction. Isn't it the perfect tool?
+
+**Who fights.** See `03-adversaries.md` §3.2. At 5 or 6 characters the house holds Donastra, Lugo and two hireling groups. At clock 4 or more, add one hireling group.
 
 **Fighting in.** If Lugo sees attackers he shouts, shoots once and retreats inside to bar the door. The hirelings send one group to the attic and cluster the rest at the door. If Antel is caught outside, the neighbours gather to defend him over a minute or two (a minion group of neighbours; use them only to block, never as a fight to the death). Antel trusts his Persuasion to get home, then goes down to wake the fleshtangle.
 

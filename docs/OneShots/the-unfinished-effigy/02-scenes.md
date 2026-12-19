@@ -30,7 +30,7 @@ The reavers' captain is **Precia Coin-Tongue**, an exile from Vael Orrun with a 
 
 - **Intent.** Reavers: kill the crew and take the hold. Party: drive the reavers off the deck.
 - **Where are you?** Ask each player where they stand and how close to the reavers. A character who wants to start unseen makes a Stealth action at Easy 12. On a success they begin with Gain Position for their first scripted action (Core Rules §2.4, §10.6).
-- **Who fights.** See `03-adversaries.md` §3.2. At 5 characters, Precia, Kossos and one reaver group start on deck, with a second reaver group as a reinforcement at the end of the first exchange. Use the same layout at 6 characters. The sixth character adds no adversaries.
+- **Who fights.** See `03-adversaries.md` §3.2. At 4 to 6 characters, Precia and Kossos start on deck, with one reaver group as a reinforcement at the end of the first exchange. The fifth and sixth characters add no adversaries.
 - **Teaching fight.** Tell the players before the first volley: *this fight is a lesson; your pools refresh before Scene 3.* Narratively, days pass on the river. Encourage them to spend Effort, burn tags and try Specials.
 - **Captain down.** If Precia and Kossos are both Taken Out, the reaver groups flee at once (Adversaries §4, Human: Morale). The survivors on the barge cut the lines and run upriver.
 
